@@ -38,6 +38,11 @@ non-India or desk-history items stay on cyber.cashlessconsumer.in.
 - Severity/claims can be corrected; cite the new evidence and `dateModified`.
 - Human review before anything is announced publicly; alerts only on real findings.
 
+## Automations (Zo)
+
+- **GSTN × MeduzaLocker hourly watcher** (automation `57a8dfed-27f1-437b-8634-574566fc3bbd`): updates `data/gstn-medusalocker-watch.json` hourly, commits/pushes; Telegram only on a real finding.
+- **Daily India Breach Claim Verification** (automation `4b9d621b-8491-4db8-baa4-d750f5820d47`, 08:30 IST, TokenRouter DS4.1 Flash): scans for new India-entity breach claims, scaffolds a baseline page from the template, registers it, pushes, and Telegrams only when it adds a page. State: `data/intake-state.json`.
+
 ## Structure
 
 ```

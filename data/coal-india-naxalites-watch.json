@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-18T10:52:00Z",
-  "last_checked_ist": "2026-12-18 16:22 IST",
+  "last_checked_utc": "2026-12-18T11:52:00Z",
+  "last_checked_ist": "2026-12-18 17:22 IST",
   "entries": [
+    {
+      "utc": "2026-12-18T11:52:00Z",
+      "ist": "2026-12-18 17:22 IST",
+      "status": "update",
+      "note": "Update: pacms.coalindia.in answering again — root 302 -> /ords/ -> Oracle APEX 'Application Express - Sign In' page (app 4550, HTTP 200, 21,526 bytes) from sandbox and India vantage; /manage_users.php and /login.php now HTTP 404 (were 302); the earlier 'Enterprise Login | PACMS' page no longer served; the 10:49-10:52 UTC HTTP 503 is gone; no public notice found. Telegram @naxalitescyberforce preview still ends at msg 144 (17 Dec 17:27 UTC); backup @naxalitescyberforce1 unchanged (msgs 1-2); no ransomware.live/RansomLook rows; no new official statement, advisory, exchange filing or mainstream coverage of the ten-entity claim; coal.gov.in 200, coalindia.in and nclcil.in 403 (baseline)."
+    },
     {
       "utc": "2026-12-18T10:52:00Z",
       "ist": "2026-12-18 16:22 IST",

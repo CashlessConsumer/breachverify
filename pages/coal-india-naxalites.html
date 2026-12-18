@@ -91,7 +91,7 @@
         change the verification: the breach claim remains unestablished.
       </p>
       <div class="stats">
-        <div class="stat-card"><div class="num">10</div><div class="label">coal entities named in the 17 Dec claim - CIL plus nine subsidiaries</div></div>
+        <div class="stat-card"><div class="num">10</div><div class="label">coal entities named in the 17 Dec claim - CIL, 8 subsidiaries and the NEC unit</div></div>
         <div class="stat-card"><div class="num">8 TB</div><div class="label">claimed exfiltrated - 1,577,695 invoices · 13,559 purchase orders · 'a domain controller we own'</div></div>
         <div class="stat-card"><div class="num">0</div><div class="label">Coal India, Ministry of Coal or CERT-In statements confirming a breach (18 Dec)</div></div>
         <div class="stat-card"><div class="num">L1</div><div class="label">captured claim · breach and scale not established</div></div>
@@ -189,6 +189,30 @@
               <td><strong>Not tested</strong></td>
               <td>We sent a GET only: at 07:58 UTC on 18 Dec pacms.coalindia.in served the PACMS login page (HTTP 200) and /manage_users.php returned HTTP 302; at 10:49-10:52 UTC it returned HTTP 503 (AWS ELB) from both sandbox and India vantage; at 11:49-11:52 UTC it 302-redirects to an Oracle APEX sign-in page (app 4550, HTTP 200) and /manage_users.php returns HTTP 404. We did not submit credentials or attempt a login; the URL's existence is not evidence the credential works.</td>
             </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Cyber claims, tested one by one</h3>
+      <p>This pass covers only the technical (cyber) assertions the channel has made, including the
+      Chinakuri claim because the channel framed it as an OT cyberattack. Statuses: company-confirmed
+      (on the record), not established, not tested, not supported.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Cyber claims tested one by one (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Cyber claim (NCF)</th><th scope="col">What is on the record</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td>Unauthorised entry into NCL project networks</td><td>NCL PRO (Business Upturn, 13 Dec): three networks (Nigahi, Khadia, Dudhichua) showed signs of unauthorised entry on 12 Dec; a team blocked outside contact; "data was not lost". The Singrauli SP denied a hack.</td><td><strong>Company-confirmed</strong> (narrow)</td></tr>
+            <tr><td>15 days inside the network (entry about 28 Nov)</td><td>No entry date has been disclosed; the only confirmed observation date is 12 Dec.</td><td>Not established</td></tr>
+            <tr><td>CCTV: live feeds, recording archive, operator consoles</td><td>Channel posted CCTV stills on 12 Dec (control rooms, gates, plant areas; timestamps 12 Dec) and a 204.8 MB "NCL All Camera .rar" card; screenshots cannot be authenticated and the archive is not downloadable from the preview.</td><td>Sample imagery shown &middot; unverified</td></tr>
+            <tr><td>30 network printers pushed bomb-threat notices as print jobs</td><td>Local press (ETV Bharat, 13 Dec) says threat text appeared on screens and computers/printers stopped; no printouts, device names or spool logs shown.</td><td>Not established</td></tr>
+            <tr><td>RFID gate control / boom barriers forced into fail-state; weighbridges choked</td><td>No public report of barrier or weighbridge failure; nothing posted.</td><td>Not established</td></tr>
+            <tr><td>Ransomware deployed on multiple hosts; file servers encrypted</td><td>No ransom note, encrypted-file sample or leak-site listing (ransomware.live and RansomLook list no such group or victim).</td><td>Not established</td></tr>
+            <tr><td>Data deleted</td><td>NCL PRO said data was not lost; no deletion evidence shown.</td><td>Not supported &middot; company contradicts</td></tr>
+            <tr><td>SAP production landscape, backend databases; 8 TB exfiltrated</td><td>NCL runs SAP ERP (PIB 2021; NCL posts). No file tree, count or size posted - only small file cards (largest 1.6 MB) and two CMPDIL contractor payroll images.</td><td>Not established (SAP use itself confirmed)</td></tr>
+            <tr><td>1,577,695 invoices; 13,559 purchase orders</td><td>Only files shown: invoices_ECL.csv 1.6 MB, purchase_orders_ECL.csv 5.8 KB. 1.58M CSV rows at 50-100 bytes/row would be about 79-158 MB; 5.8 KB holds tens to about 60 rows. The shown files cannot hold the claimed counts.</td><td>Not established &middot; sizes inconsistent</td></tr>
+            <tr><td>"A domain controller we own"</td><td>No AD screenshot, domain name or directory export shown.</td><td>Not established</td></tr>
+            <tr><td>admin/admin works on pacms.coalindia.in/manage_users.php</td><td>Not tested - no login attempted. Observed 18 Dec: PACMS PHP login 200 at 07:58 UTC; 503 at 10:49-10:52 UTC; from 11:44 UTC 302 to an Oracle APEX sign-in page (app 4550) and /manage_users.php now 404. Cause not published by Coal India.</td><td>Not tested</td></tr>
+            <tr><td>"We are still inside one other colliery"</td><td>Nothing shown or reported.</td><td>Not established</td></tr>
+            <tr><td>13 Dec Chinakuri No. 3 blast was an OT attack (VFD fault, CH4 readings clamped 0.65-0.92%)</td><td>Official preliminary assessment: methane build-up; court of inquiry ordered; private-operator staff arrested; no agency attributes the blast to a cyberattack.</td><td>Not supported</td></tr>
           </tbody>
         </table>
       </div>

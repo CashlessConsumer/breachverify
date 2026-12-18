@@ -1,0 +1,47 @@
+# BreachVerify repo — agent instructions
+
+Site: https://breachverify.cashlessconsumer.in/ · Repo: `CashlessConsumer/breachverify`
+Owner: **CyberOpsec** desk (CashlessConsumer). Sibling hub: https://cyber.cashlessconsumer.in/
+
+## What this repo is
+
+India-entity breach-claim verification pages. One claim per page under `pages/`,
+watcher log per claim under `data/<slug>-watch.json`, claims index in
+`data/claims.json` + the `#claims` table in `index.html`.
+
+**Scope: Indian entities only** (government/DPI, PSU banks, financial institutions,
+companies, universities, ISPs/telcos). CashlessConsumer's own audits/investigations and
+non-India or desk-history items stay on cyber.cashlessconsumer.in.
+
+## Workflow — read first
+
+1. Read `/home/workspace/Skills/breachverify/SKILL.md` (runbook + all `{{TOKENS}}`).
+2. Copy `templates/verification-page.html` → `pages/<slug>.html`; fill every token;
+   no `{{TOKEN}}` may remain.
+3. Copy `templates/watcher.json` → `data/<slug>-watch.json`; add baseline entry
+   (`"status": "baseline"`); `page` = canonical URL.
+4. Register: row in `index.html` `#claims` table · object in `data/claims.json` ·
+   `<url>` in `sitemap.xml` · line in `llms.txt` + block in `llms-full.txt`.
+5. Commit: `git -c user.name="srikanthlogic" -c user.email="code@srik.me" commit -m "<entity>: <claim> verification page"`; push `main`; confirm the live URL returns 200.
+
+## Non-negotiables
+
+- **Collapse rule:** the watcher log `<details class="watch-details">` stays closed
+  unless the watch JSON has an entry whose `status` is not `no change` and not
+  `baseline` (use `"status": "update"` for findings). Keep the template script as is.
+- Passive claim review only: GET/HEAD on public sources; leak sites over Tor GET only;
+  never probe the entity, never log in, never submit forms, never contact the group,
+  never download victim data (a single claim sample only if needed — never published),
+  never publish PII.
+- Every claim carries a claimbook level (L0–L5) and confirmed / inferred / not tested
+  labels; cite file paths, URLs, timestamps and hashes.
+- Severity/claims can be corrected; cite the new evidence and `dateModified`.
+- Human review before anything is announced publicly; alerts only on real findings.
+
+## Structure
+
+```
+index.html · pages/ · data/ · templates/ · css/ · js/ · images/
+sitemap.xml · robots.txt · llms.txt · llms-full.txt · 404.html · CNAME
+.github/workflows/deploy.yml   (copies pages css js data images 404.html index.html CNAME robots.txt sitemap.xml llms.txt llms-full.txt to _site)
+```

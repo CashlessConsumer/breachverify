@@ -1,0 +1,10 @@
+# https://breachverify.cashlessconsumer.in
+# All verification pages are public and crawlable.
+
+User-agent: *
+Allow: /
+
+# Structured summary for language models
+# llms.txt: https://breachverify.cashlessconsumer.in/llms.txt
+
+Sitemap: https://breachverify.cashlessconsumer.in/sitemap.xml

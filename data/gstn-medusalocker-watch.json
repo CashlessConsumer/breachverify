@@ -1,0 +1,33 @@
+{
+  "claim": "GSTN × MeduzaLocker (Bavacai) leak-site claim",
+  "page": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
+  "status": "unverified claim · DEMO stub · breach not established",
+  "last_checked_utc": "2026-12-18T04:20:00Z",
+  "last_checked_ist": "2026-12-18 09:50 IST",
+  "entries": [
+    {
+      "utc": "2026-12-18T04:20:00Z",
+      "ist": "2026-12-18 09:50 IST",
+      "status": "no change",
+      "note": "Trackers unchanged (description \"Data is being prepared for publication.\", data_size null); onion index 151 cards / 128 DEMO, GSTN card DEMO + $10000 USD stub, /company/basaxae/ 404 (1861 B); gst.gov.in HTTP 200; no GSTN/PIB/CERT-In/MoF statement, no media coverage."
+    },
+    {
+      "utc": "2026-12-18T03:50:00Z",
+      "ist": "2026-12-18 09:20 IST",
+      "status": "no change",
+      "note": "Publication-moment recheck: trackers unchanged (description same, data_size null); onion index 150 cards / 127 DEMO, GSTN card DEMO + $10000 USD stub, /company/basaxae/ 404; gst.gov.in HTTP 200; no GSTN/PIB/CERT-In/MoF statement, no media coverage."
+    },
+    {
+      "utc": "2026-12-18T03:21:00Z",
+      "ist": "2026-12-18 08:51 IST",
+      "status": "no change",
+      "note": "First hourly watcher run: trackers unchanged; onion index 151 cards / 128 DEMO, GSTN still DEMO/$10000; /company/basaxae/ 404 (1861 B); gst.gov.in 200; no official/news coverage; only SEO aggregator hookphish.com reposted the claim."
+    },
+    {
+      "utc": "2026-12-18T02:10:00Z",
+      "ist": "2026-12-18 07:40 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: listing exists (L1 captured) but is a DEMO stub; onion index 150 cards / 127 DEMO; /company/basaxae/ 404; ransomware.live medusalocker + RansomLook bavacai, both 2026-12-17; no official statement or coverage."
+    }
+  ]
+}

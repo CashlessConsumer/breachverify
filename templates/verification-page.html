@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<!--
+  breachverify.cashlessconsumer.in — verification page template
+  -------------------------------------------------------------
+  Copy this file to pages/<slug>.html and replace every {{TOKEN}}.
+  Author it with pages/-relative links (../css, ../js, ../data), as below.
+  The hourly watcher log is a <details> block, closed by default. Its script opens it
+  automatically ONLY when the watch JSON contains an entry whose status is not
+  "no change" and not "baseline". Keep that behaviour: no findings -> collapsed.
+  Registration checklist (also in Skills/breachverify/SKILL.md):
+   1. pages/<slug>.html (this template, filled)
+   2. data/<slug>-watch.json (templates/watcher.json copied; page field = canonical URL)
+   3. index.html: add one row in #claims table
+   4. data/claims.json: add the claim object
+   5. sitemap.xml: add <url>
+   6. llms.txt: add one line under Verifications
+  Never: download victim files beyond a claim sample, publish PII, contact the extortion group,
+  or probe the target. Passive claim review only. See https://cyber.cashlessconsumer.in/about.html
+-->
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="CashlessConsumer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{TITLE}} | BreachVerify · CashlessConsumer</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/{{SLUG}}.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CashlessConsumer · BreachVerify">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="https://breachverify.cashlessconsumer.in/pages/{{SLUG}}.html">
+<meta property="og:image" content="https://breachverify.cashlessconsumer.in/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="breachverify.cashlessconsumer.in — India breach-claim verification by CashlessConsumer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@logic">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "{{TITLE}}", "description": "{{DESCRIPTION}}", "url": "https://breachverify.cashlessconsumer.in/pages/{{SLUG}}.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "{{PUBLISHED}}", "dateModified": "{{PUBLISHED}}"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">◆</span> breachverify<span class="tld">.cashlessconsumer.in</span></a>
+    <span class="folio" aria-hidden="true">India breach-claim verification · CyberOpsec</span>
+    <nav class="links" id="primary-nav" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#claims">All verifications</a>
+      <a href="../index.html#method">Method</a>
+      <a href="https://cyber.cashlessconsumer.in/" target="_blank" rel="noopener">CyberOpsec ↗</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+  </div>
+</header>
+
+<details class="disclosure">
+  <summary>
+    <div class="inner">
+      <span class="ai-badge">Agentic work</span> We use standard / unablated GLM 5.3 Flash / DeepSeek 4.1 Flash with Zero Data Retention for our work <span class="dblink"><span class="chev" aria-hidden="true">▸</span> what this means</span>
+    </div>
+  </summary>
+  <div class="d-body">
+    <div class="inner">
+      <p>Everything on this site is <b>agentic cyber work</b>: AI agents running on
+      <b>Zo Computer</b> plan the probes, execute read-only scans, analyse the results and
+      draft the findings — using <b>standard / unablated GLM 5.3 Flash and DeepSeek 4.1 Flash</b>, run with <b>Zero Data Retention</b>. A human steers and monitors
+      every stage. No scan runs, no finding is disclosed and no text is published without human
+      review and sign-off.</p>
+      <p>The machine does the legwork at speed and scale; the intent, the ethics and the
+      accountability are human.</p>
+    </div>
+  </div>
+</details>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="inner">
+      <div class="crumb"><a href="../index.html">breachverify</a> / {{ENTITY_SHORT}} · {{GROUP_LABEL}}</div>
+      <span class="kicker">🛡️ Claim verification · {{VECTOR}}</span>
+      <h1>{{TITLE}}</h1>
+      <p class="lede">
+        {{LEDE}}
+      </p>
+      <p class="small" style="color:var(--muted);margin-top:14px">
+        <b>Watcher note:</b> an hourly watcher re-checks the trackers, the leak source and
+        official/media channels. Latest result and full log:
+        <a href="#watch">Watcher log</a>.
+      </p>
+      <div class="stats">
+        <div class="stat-card"><div class="num">{{STAT1_NUM}}</div><div class="label">{{STAT1_LABEL}}</div></div>
+        <div class="stat-card"><div class="num">{{STAT2_NUM}}</div><div class="label">{{STAT2_LABEL}}</div></div>
+        <div class="stat-card"><div class="num">{{STAT3_NUM}}</div><div class="label">{{STAT3_LABEL}}</div></div>
+        <div class="stat-card"><div class="num">{{STAT4_NUM}}</div><div class="label">{{STAT4_LABEL}}</div></div>
+      </div>
+      <div class="cta-row">
+        <a class="cta ghost" href="../index.html#claims">All breach verifications</a>
+        <a class="cta ghost" href="#watch">Hourly watcher log</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block"><div class="inner prose">
+    <div class="callout">
+      <div class="co-title">TL;DR</div>
+      <ul style="margin-bottom:0">
+        <li><strong>The claim:</strong> {{TLDR_CLAIM}}</li>
+        <li><strong>What the source actually shows:</strong> {{TLDR_SOURCE}}</li>
+        <li><strong>What we could not find:</strong> {{TLDR_NOTFOUND}}</li>
+        <li><strong>Our level:</strong> {{TLDR_LEVEL}}</li>
+        <li><strong>If you are a customer:</strong> {{TLDR_ADVICE}}</li>
+      </ul>
+    </div>
+  </div></section>
+
+  <section class="block alt" id="claim">
+    <div class="inner prose">
+      <h2>The claim, as posted</h2>
+      <p>{{CLAIM_PARA}}</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="What the claimant asserts (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Field</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><td>Source</td><td>{{CLAIM_SOURCE}}</td></tr>
+            <tr><td>Victim name on the board</td><td>{{ENTITY_FULL}}</td></tr>
+            <tr><td>Claim text</td><td>{{CLAIM_TEXT}}</td></tr>
+            <tr><td>Date claimed / first seen</td><td>{{CLAIM_DATE}}</td></tr>
+            <tr><td>Ransom demand / data size / domain</td><td>{{CLAIM_EVIDENCE}}</td></tr>
+            <tr><td>Publication state</td><td>{{CLAIM_STATE}}</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="source">
+    <div class="inner prose">
+      <h2>What the source actually shows</h2>
+      <p>{{SOURCE_PARA}}</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="verification">
+    <div class="inner prose">
+      <h2>Our verification</h2>
+      <p>We score claims, not vibes. The rubric is the same on every BreachVerify page:
+      <strong>L0</strong> rumour, <strong>L1</strong> captured (claim archived), <strong>L2</strong>
+      inventory-consistent, <strong>L3</strong> sample-verified, <strong>L4</strong> corroborated by
+      an independent source, <strong>L5</strong> published reporting.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Claim scores (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Claim</th><th scope="col">Asserted by</th><th scope="col">Level</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>{{VERIFY_CLAIM_1}}</td>
+              <td>{{VERIFY_BY_1}}</td>
+              <td><strong>{{VERIFY_LEVEL_1}}</strong></td>
+              <td>{{VERIFY_WHY_1}}</td>
+            </tr>
+            <tr>
+              <td>{{VERIFY_CLAIM_2}}</td>
+              <td>{{VERIFY_BY_2}}</td>
+              <td><strong>{{VERIFY_LEVEL_2}}</strong></td>
+              <td>{{VERIFY_WHY_2}}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>One line:</strong> {{ONE_LINE}}</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="watch">
+    <div class="inner prose">
+      <details class="watch-details" id="watch-details">
+        <summary>
+          <span class="watch-title">Hourly watcher log</span>
+          <span class="watch-summary" id="watch-summary">loading…</span>
+        </summary>
+        <div class="watch-body">
+          <p>A watcher re-checks the tracker APIs, the source, and official/news channels every hour,
+          and appends one line to the log below. It stays silent unless something new surfaces. The
+          machine-readable log is
+          <a href="../data/{{SLUG}}-watch.json">{{SLUG}}-watch.json</a>.</p>
+          <p class="small" id="watch-status" style="color:var(--muted)">Loading watcher log…</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Hourly watcher log (table, scrolls horizontally)">
+            <table id="watch-table">
+              <thead><tr><th scope="col">Checked (IST)</th><th scope="col">Checked (UTC)</th><th scope="col">Status</th><th scope="col">What was seen</th></tr></thead>
+              <tbody id="watch-body">
+                <tr><td colspan="4">Loading… If this stays empty, read the <a href="../data/{{SLUG}}-watch.json">JSON log</a>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <noscript><p class="small">JavaScript is off — read the <a href="../data/{{SLUG}}-watch.json">JSON log</a> directly.</p></noscript>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="block" id="limits">
+    <div class="inner prose">
+      <h2>What we did not do</h2>
+      <ul>
+        <li>We did not download any file from the listing beyond a claim sample — {{SAMPLE_LINE}}.</li>
+        <li>We did not contact the group or use any negotiation handle on the board.</li>
+        <li>We did not probe {{ENTITY_SHORT}}’s systems. This is a claim review of what the source and its
+        mirrors say. We sent ordinary GETs to the public home page only.</li>
+        <li>We published no personal data.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="settle">
+    <div class="inner prose">
+      <h2>What would actually settle it</h2>
+      <ol>
+        <li><strong>A sample, a file tree, or a size.</strong> {{SETTLE_1}}</li>
+        <li><strong>A statement from {{ENTITY_SHORT}}.</strong> {{SETTLE_2}}</li>
+        <li><strong>A CERT-In advisory or ministry statement.</strong> Not public by default; if one appears, it will be after remediation.</li>
+        <li><strong>Time.</strong> Placeholder cards either turn into published listings within days or sit as stubs.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="advice">
+    <div class="inner prose">
+      <h2>If you are a customer of {{ENTITY_SHORT}}</h2>
+      <div class="callout">
+        <div class="co-title">What this claim does and does not mean for you</div>
+        <ul style="margin-bottom:0">
+          <li>{{ADVICE_1}}</li>
+          <li><strong>The harm to watch is the phishing wave.</strong> Expect calls, SMS, WhatsApp or mail citing
+          “the {{ENTITY_SHORT}} data leak” — fake refunds, fake notices and re-verification requests. Go to the
+          official app or site by typing the address yourself.</li>
+          <li><strong>If one arrives:</strong> don’t click, and report it on
+          <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> or 1930.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="pays">
+    <div class="inner prose">
+      <h2>Who pays</h2>
+      <p>{{WHO_PAYS}}</p>
+    </div>
+  </section>
+
+  <section class="block" id="method">
+    <div class="inner prose">
+      <h2>Method &amp; sources</h2>
+      <p>Read-only claim verification, {{REVIEWED_DATE}} (IST). We fetched the tracker APIs and victim
+      records, read the source directly, and searched for official or media coverage. Full desk notes:
+      <code>{{DESK_NOTES}}</code>.</p>
+      <ul>
+        {{SOURCES}}
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <span class="f-brand"><span class="mark" aria-hidden="true">◆</span> breachverify<span>.cashlessconsumer.in</span> — India breach-claim verification</span>
+    <div class="f-links">
+      <a href="https://cashlessconsumer.in">cashlessconsumer.in</a>
+      <a href="https://x.com/logic" target="_blank" rel="noopener">@logic</a>
+      <a href="../index.html#method">Method &amp; Ethics</a>
+    </div>
+    <span class="f-note">Read-only claim verification · No PII published · Demo stub only, no download · Human-supervised agentic work · Reviewed 2026-12-18</span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  var src = "../data/{{SLUG}}-watch.json";
+  var body = document.getElementById("watch-body");
+  var status = document.getElementById("watch-status");
+  function cell(text, cls) {
+    var td = document.createElement("td");
+    if (cls) td.className = cls;
+    td.textContent = text;
+    return td;
+  }
+  function pillFor(st) {
+    var s = (st || "").toLowerCase();
+    if (s.indexOf("no change") !== -1) return "no change";
+    if (s.indexOf("baseline") !== -1) return "baseline";
+    return st || "update";
+  }
+  fetch(src, { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) {
+      if (!d || !Array.isArray(d.entries)) throw new Error("bad log");
+      if (status) {
+        while (status.firstChild) status.removeChild(status.firstChild);
+        var lb = document.createElement("b"); lb.textContent = "Last checked: ";
+        status.appendChild(lb);
+        status.appendChild(document.createTextNode((d.last_checked_ist || d.last_checked_utc || "—") + " · "));
+        var sb = document.createElement("b"); sb.textContent = "Status: ";
+        status.appendChild(sb);
+        status.appendChild(document.createTextNode(d.status || "—"));
+      }
+      body.innerHTML = "";
+      d.entries.forEach(function (e) {
+        var tr = document.createElement("tr");
+        tr.appendChild(cell(e.ist || "", "mono"));
+        tr.appendChild(cell(e.utc || "", "mono"));
+        var td = document.createElement("td");
+        var span = document.createElement("span");
+        var label = pillFor(e.status);
+        span.className = "pill " + (label === "no change" ? "ok" : label === "baseline" ? "info" : "warn");
+        span.textContent = label;
+        td.appendChild(span);
+        tr.appendChild(td);
+        tr.appendChild(cell(e.note || ""));
+        body.appendChild(tr);
+      });
+      var details = document.getElementById("watch-details");
+      var wsum = document.getElementById("watch-summary");
+      var lastchk = d.last_checked_ist || d.last_checked_utc || "—";
+      var findings = (d.entries || []).filter(function (en) {
+        var st = (en.status || "").toLowerCase();
+        return st.indexOf("no change") === -1 && st.indexOf("baseline") === -1;
+      });
+      if (wsum) {
+        wsum.textContent = findings.length
+          ? findings.length + " finding" + (findings.length > 1 ? "s" : "") + " · last checked " + lastchk
+          : "no findings · last checked " + lastchk;
+      }
+      if (details) { if (findings.length) details.open = true; else details.open = false; }
+    })
+    .catch(function (err) {
+      if (status) status.textContent = "Watcher log unavailable (" + err.message + ") — read {{SLUG}}-watch.json.";
+    });
+})();
+</script>
+</body>
+</html>

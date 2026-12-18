@@ -1,0 +1,15 @@
+{
+  "claim": "{{ENTITY_SHORT}} × {{GROUP_LABEL}} claim",
+  "page": "https://breachverify.cashlessconsumer.in/pages/{{SLUG}}.html",
+  "status": "unverified claim",
+  "last_checked_utc": "YYYY-MM-DDTHH:MM:00Z",
+  "last_checked_ist": "YYYY-MM-DD HH:MM IST",
+  "entries": [
+    {
+      "utc": "YYYY-MM-DDTHH:MM:00Z",
+      "ist": "YYYY-MM-DD HH:MM IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: one factual line — what the source shows, what was checked, what is missing."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "site": "https://breachverify.cashlessconsumer.in/",
+  "owner": "CyberOpsec — CashlessConsumer",
+  "updated": "2026-12-18",
+  "claims": [
+    {
+      "slug": "gstn-medusalocker",
+      "entity": "GSTN — Goods and Services Tax Network",
+      "country": "IN",
+      "claim_date": "2026-12-17",
+      "title": "GSTN on a MeduzaLocker leak site: one line, no data",
+      "claim": "MeduzaLocker (Bavacai) leak-site card: 'Data is being prepared for publication.'",
+      "level": "L1",
+      "verdict": "breach not established — DEMO stub card",
+      "page": "pages/gstn-medusalocker.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
+      "watch": "data/gstn-medusalocker-watch.json",
+      "status": "unverified claim · DEMO stub · breach not established",
+      "reviewed": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# breachverify.cashlessconsumer.in — full page summaries
+
+> Breach-claim verification for Indian entities by CashlessConsumer's CyberOpsec desk.
+> Read-only. No PII published. No system probed. Owned by CyberOpsec;
+> sibling site [cyber.cashlessconsumer.in](https://cyber.cashlessconsumer.in/).
+
+## Index — https://breachverify.cashlessconsumer.in/
+
+Breach claims about India, checked against the wire. One row per claim: claim date, entity,
+claim, our level (claimbook L0–L5), verification file. Scope: Indian entities — government,
+DPI, public-sector banks, financial institutions, companies, universities, ISPs and telecoms.
+Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
+official/news channels hourly; updates are written to the verification page.
+
+## GSTN × MeduzaLocker (Bavacai) — https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html
+
+17 Dec 2026 claim: a leak portal branding itself "MeduzaLocker Filestation" listed "Goods And
+Services Network Gstn" with one sentence — "Data is being prepared for publication." Read over
+Tor on 18 Dec: 150 victim cards, 127 DEMO stubs; the GSTN card carries the DEMO badge and a
+$10,000 placeholder label; /company/basaxae/ returns HTTP 404; no sample, size, domain or
+deadline. Trackers label the group medusalocker (ransomware.live) and bavacai (RansomLook) —
+same onion. No GSTN, PIB, CERT-In or ministry statement; no media coverage; gst.gov.in HTTP 200.
+Level: L1 captured; "GSTN was breached" not established. Hourly watcher log on the page
+(data/gstn-medusalocker-watch.json).

@@ -1,0 +1,29 @@
+# breachverify.cashlessconsumer.in
+
+> BreachVerify is CashlessConsumer's India breach-claim verification site, run by the
+> CyberOpsec desk. Every page checks a public breach claim about an Indian entity —
+> ransomware leak-site cards, tracker entries, screenshots, media reports — against the
+> evidence: what the claim says, what the source actually shows, the claimbook level
+> (L0 rumour → L5 published reporting), what is confirmed / inferred / not tested, what
+> remains unknown, an hourly watcher log, and what would settle it.
+>
+> Read-only claim review: no target system is probed, no extortion group is contacted,
+> no victim files are downloaded, no PII is published. All work is human-supervised AI
+> on Zo Computer. CashlessConsumer's own audits and investigations stay on
+> https://cyber.cashlessconsumer.in/.
+>
+> Seeds: [All verifications](https://breachverify.cashlessconsumer.in/#claims) ·
+> [Method](https://breachverify.cashlessconsumer.in/#method) ·
+> [Claims index (JSON)](https://breachverify.cashlessconsumer.in/data/claims.json) ·
+> [Sitemap](https://breachverify.cashlessconsumer.in/sitemap.xml) ·
+> [CyberOpsec hub](https://cyber.cashlessconsumer.in/)
+
+## Verifications — India-related breach claims, newest first
+
+- [GSTN on a MeduzaLocker leak site: one line, no data](https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html): the 17 Dec 2026 MeduzaLocker ("Bavacai") card "Goods And Services Network Gstn" — read over Tor: DEMO stub card ($10,000 placeholder), per-company page 404, 127 of 150 board cards stubs; no sample, no size, no deadline, no GSTN/CERT-In/ministry statement; L1 captured, breach not established; hourly watcher log.
+
+## For agents
+
+- [Claims index](https://breachverify.cashlessconsumer.in/data/claims.json) — one object per claim: entity, claim date, level, verdict, page, watch log
+- [Sitemap](https://breachverify.cashlessconsumer.in/sitemap.xml)
+- Contact: [@logic](https://x.com/logic) · [cashlessconsumer.in](https://cashlessconsumer.in)

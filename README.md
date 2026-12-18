@@ -74,6 +74,16 @@ with `"status": "update"`.
 - DNS: at the `cashlessconsumer.in` DNS manager, add
   `breachverify CNAME cashlessconsumer.github.io` (same mechanism as `cyber`).
 
+## Analytics
+
+Self-hosted GoatCounter on the CyberOpsec `ocitwo` node — a **separate site/database**
+from `cyber.cashlessconsumer.in`:
+
+- Dashboard: <https://ocitwo.hen-economy.ts.net/breachverify/> (sign in as `code@srik.me`; password in Zo `Services/goatcounter/admin.pass`)
+- Tracking: `https://ocitwo.hen-economy.ts.net/breachverify/count.js` → `.../breachverify/count`
+- Privacy: cookieless, aggregate-only; collects page path, referrer, country and an in-memory session. Individual pageviews, User-Agent, screen size, region and language are disabled; no IP address or User-Agent is stored. Every page footer discloses this.
+- The snippet and footer disclosure are in `templates/verification-page.html`, so new pages inherit them.
+
 ## Boundaries
 
 Read-only claim review only: no probing the entity, no logins/forms, no downloading

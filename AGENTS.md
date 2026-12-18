@@ -37,6 +37,7 @@ non-India or desk-history items stay on cyber.cashlessconsumer.in.
   labels; cite file paths, URLs, timestamps and hashes.
 - Severity/claims can be corrected; cite the new evidence and `dateModified`.
 - Human review before anything is announced publicly; alerts only on real findings.
+- **Analytics:** self-hosted GoatCounter at `https://ocitwo.hen-economy.ts.net/breachverify/` (separate from cyber). New pages inherit the snippet and footer analytics disclosure from `templates/verification-page.html` — keep both.
 
 ## Automations (Zo)
 

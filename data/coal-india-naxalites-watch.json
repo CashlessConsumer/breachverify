@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-18T12:52:00Z",
-  "last_checked_ist": "2026-12-18 18:22 IST",
+  "last_checked_utc": "2026-12-18T13:54:00Z",
+  "last_checked_ist": "2026-12-18 19:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-18T13:54:00Z",
+      "ist": "2026-12-18 19:24 IST",
+      "status": "update",
+      "note": "Update: first mainstream coverage — The Pioneer (Pioneer News Service, 18 Dec 13:10 UTC) reports the ten-entity 8 TB claim as unconfirmed, citing BreachVerify's review and repeating NCL's 'no data lost' and Singrauli SP's denial; no new facts. Telegram public previews for both @naxalitescyberforce and backup @naxalitescyberforce1 are no longer served (~13:49 UTC): t.me/s/ returns the generic 'Telegram: View @…' landing page with 0 message widgets (channel handles still resolve; consistent with channel made private / preview disabled, not confirmed deleted or renamed; control channel @durov preview still serves). X @TheThreatWire relay unchanged; no ransomware.live/RansomLook rows; no new official statement, advisory or exchange filing; pacms.coalindia.in 302 → /ords/f?p=4550:1 → Oracle APEX 'Application Express - Sign In' 200 (unchanged), /manage_users.php 404; coal.gov.in 200; coalindia.in and nclcil.in 403 (baseline)."
+    },
     {
       "utc": "2026-12-18T12:52:00Z",
       "ist": "2026-12-18 18:22 IST",

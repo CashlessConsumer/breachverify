@@ -4,6 +4,21 @@
   "updated": "2026-12-18",
   "claims": [
     {
+      "slug": "coal-india-naxalites",
+      "entity": "Coal India group — Ministry of Coal PSUs (CIL, NCL, ECL, SECL, WCL, MCL, CCL, BCCL, CMPDIL, NEC)",
+      "country": "IN",
+      "claim_date": "2026-12-17",
+      "title": "Coal India group: 'Naxalites Cyber Force' 8 TB claim, samples shown, breach not established",
+      "claim": "Telegram channel 'Naxalites Cyber Force': 8 TB exfiltrated from ten Ministry of Coal entities — 1,577,695 invoices, 13,559 purchase orders, 'a domain controller we own'; NCL claim posted 12–13 Dec 2026.",
+      "level": "L1",
+      "verdict": "claim captured — breach and scale not established",
+      "page": "pages/coal-india-naxalites.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
+      "watch": "data/coal-india-naxalites-watch.json",
+      "status": "unverified claim · breach not established",
+      "reviewed": "2026-12-18"
+    },
+    {
       "slug": "gstn-medusalocker",
       "entity": "GSTN — Goods and Services Tax Network",
       "country": "IN",

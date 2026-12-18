@@ -20,6 +20,7 @@
 
 ## Verifications — India-related breach claims, newest first
 
+- [Coal India group: 'Naxalites Cyber Force' 8 TB claim, samples shown, breach not established](https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html): the 13-17 Dec 2026 Telegram channel claim against 10 Ministry of Coal entities (CIL, NCL, ECL, SECL, WCL, MCL, CCL, BCCL, CMPDI, NEC) — 8 TB, 1,577,695 invoices, 13,559 purchase orders, 'a domain controller we own'; file screenshots and two CMPDIL contractor payroll samples shown; NCL confirms blocked unauthorised network access on 3 projects and says no data was lost; Singrauli SP denies hack; no Coal India/ministry/CERT-In statement, no tracker entry; L1 captured, breach not established; hourly watcher log.
 - [GSTN on a MeduzaLocker leak site: one line, no data](https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html): the 17 Dec 2026 MeduzaLocker ("Bavacai") card "Goods And Services Network Gstn" — read over Tor: DEMO stub card ($10,000 placeholder), per-company page 404, 127 of 150 board cards stubs; no sample, no size, no deadline, no GSTN/CERT-In/ministry statement; L1 captured, breach not established; hourly watcher log.
 
 ## For agents

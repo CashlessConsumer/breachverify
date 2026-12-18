@@ -359,6 +359,7 @@ td.mono { color: var(--fg-strong); }
 .table-wrap { overflow-x: auto; margin: 0 0 22px; border: 1px solid var(--line); border-radius: var(--radius); }
 /* anchored sections + on-page navigation */
 h2 { scroll-margin-top: 84px; position: relative; }
+section[id], details[id] { scroll-margin-top: 84px; }
 h2 .anchor { position: absolute; left: -1.1em; opacity: 0; text-decoration: none; color: var(--accent); font-weight: 400; }
 h2:hover .anchor { opacity: 1; }
 .mini-toc { border: 1px solid var(--line); border-radius: var(--radius); background: rgba(255,255,255,0.03); margin: 26px 0 30px; }

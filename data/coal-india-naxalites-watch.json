@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-18T22:48:00Z",
-  "last_checked_ist": "2026-12-19 04:18 IST",
+  "last_checked_utc": "2026-12-18T23:50:00Z",
+  "last_checked_ist": "2026-12-19 05:20 IST",
   "entries": [
+    {
+      "utc": "2026-12-18T23:50:00Z",
+      "ist": "2026-12-19 05:20 IST",
+      "status": "no change",
+      "note": "No change: Telegram public previews for @naxalitescyberforce and backup @naxalitescyberforce1 still return the generic 'Telegram: View @…' page with 0 message widgets (control @durov serves 20) — unchanged since 13:49 UTC, not confirmed deleted/renamed; no ransomware.live 'naxal*' group (449) or victim rows for 'coal india'/'northern coalfields'/'coalfields' (all 404 no victims), no RansomLook group (676) or search hit; no new official statement, advisory or exchange filing; no new mainstream coverage (The Pioneer piece unchanged, dateModified 13:10:41Z; news = Chinakuri blast toll/rescue only); X chatter only (no official CIL/NCL/Ministry/CERT-In post, @TheThreatWire relay status 2133693709677982018 unchanged); pacms.coalindia.in 302 → /ords/f?p=4550:1 → Oracle APEX 'Application Express - Sign In' 200 (21,522 B, 3 redirects, cookie jar), /manage_users.php 404, /login.php 404; coal.gov.in 200; coalindia.in and nclcil.in 403 (baseline)."
+    },
     {
       "utc": "2026-12-18T22:48:00Z",
       "ist": "2026-12-19 04:18 IST",

@@ -1,0 +1,15 @@
+{
+  "claim": "Staff Selection Commission (SSC) × MainlandGuest forum claim",
+  "page": "https://breachverify.cashlessconsumer.in/pages/ssc-mainlandguest.html",
+  "status": "unverified claim · breach not established",
+  "last_checked_utc": "2026-12-19T06:53:00Z",
+  "last_checked_ist": "2026-12-19 12:23 IST",
+  "entries": [
+    {
+      "utc": "2026-12-19T06:53:00Z",
+      "ist": "2026-12-19 12:23 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: MainlandGuest forum post (15-16 Dec 2026, reported by VECERT Analyzer and DailyDarkWeb) claims 25M SSC candidate records / 18M candidates + server access, with a 1,000-row 70-column sample; SSC statement 18 Dec: credentials changed, data movement restricted, candidate data on government-controlled servers, breach not confirmed; no CERT-In advisory found; ssc.gov.in timed out from Zo check."
+    }
+  ]
+}

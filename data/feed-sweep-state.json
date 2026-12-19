@@ -1,0 +1,95 @@
+{
+  "created_utc": "2026-12-18T09:15:00Z",
+  "owner": "CyberOpsec desk — breachverify feed sweep agent",
+  "last_run_utc": "2026-12-19T07:05:49Z",
+  "last_run_ist": "2026-12-19 12:35 IST",
+  "feeds_checked": [
+    {
+      "endpoint": "https://api.ransomware.live/v2/recentvictims",
+      "http": 200,
+      "rows": 100,
+      "in_rows": 2,
+      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing claims.json) and netrunner 'U*** F***' masked (existing intake candidate)."
+    },
+    {
+      "endpoint": "https://www.ransomlook.io/api/recent",
+      "http": 200,
+      "rows": 100,
+      "in_rows": 1,
+      "note": "window 2026-12-18 08:05 to 2026-12-19 04:18 UTC; Indian rows: LIC India repost 'banaoah' (existing page licindia-medusalocker) and Praveg 'Praveg' (intake queued); only post after intake's 03:45 run is USPS sample pack (not IN). No new Indian claims."
+    },
+    {
+      "endpoint": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json",
+      "http": 200,
+      "rows": 16072,
+      "in_rows": 0,
+      "note": "dataset stale: latest discovered 2025-06-16 20:30 UTC; no new posts."
+    },
+    {
+      "endpoint": "https://darkfield.orizon.one/feed.json",
+      "http": 200,
+      "rows": 0,
+      "in_rows": 0,
+      "note": "returned HTML gate page (not JSON) — skipped per runbook."
+    },
+    {
+      "endpoint": "https://www.ransomlook.io/api/search?q=<entity>",
+      "http": 200,
+      "rows": 0,
+      "in_rows": 0,
+      "note": "checked queued/candidate entities (jain electricals, praveg, kotak, happenstance, vakilsearch, welspun, rang tatva, dynamatic, newcon, bauer, tv9, real time data, vinitgloves, kompanero, gstn, lic india, netrunner): no new claims."
+    },
+    {
+      "endpoint": "web_search (news, day)",
+      "http": 200,
+      "rows": 3,
+      "in_rows": 1,
+      "note": "'India ransomware leak', 'India data breach claimed' + candidate follow-up; surfaced Staff Selection Commission × MainlandGuest forum claim — verified and published page ssc-mainlandguest."
+    }
+  ],
+  "seen": [
+    "gstn-medusalocker",
+    "coal-india-naxalites",
+    "licindia-medusalocker",
+    "kotak-medusalocker",
+    "happenstance-unlimited-education-tempest",
+    "vakilsearch-tempest",
+    "welspun-scarlettgroup",
+    "dynamatic-technologies-orova",
+    "kompanero-hyflock",
+    "newcon-builders-qilin",
+    "bauer-engineering-india-global-secret-group",
+    "tv9-naveena-thegentlemen",
+    "real-time-data-services-thegentlemen",
+    "vinitgloves-medusalocker",
+    "praveg-caves-jawai-medusalocker",
+    "bavacai:jain-electricals:bawafaa",
+    "bavacai:indian-client-tax-archive:badamak",
+    "bavacai:sales-shipping-archive:bawayah",
+    "netrunner:masked-IN:2026-12-17",
+    "ssc-mainlandguest"
+  ],
+  "queued": [],
+  "candidates": [
+    {
+      "key": "bavacai:rang-tatva-llp:babanau",
+      "tracker": "RansomLook group bavacai, post 'Rang Tatva LLP', 2026-12-18 08:05:20 UTC, link /company/babanau/",
+      "victim": "Rang Tatva LLP",
+      "group": "bavacai (MeduzaLocker)",
+      "url": "https://www.ransomlook.io/api/group/bavacai",
+      "why_ambiguous": "Description says textile processing company (digital printing/dyeing) with energy consumption reports for the 'Santosh Green Tex' facility; name and facility sound Indian but no country, domain, city or GSTIN is given.",
+      "first_seen_utc": "2026-12-18T08:05:20Z"
+    },
+    {
+      "key": "bavacai:bsp-equity-trade-documents:batafav",
+      "tracker": "RansomLook group bavacai, post 'BSP Equity Trade Documents', 2026-12-18 08:05:24 UTC, link /company/batafav/",
+      "victim": "unnamed (BSP equity trade documents)",
+      "group": "bavacai (MeduzaLocker)",
+      "url": "https://www.ransomlook.io/api/group/bavacai",
+      "why_ambiguous": "Description mentions BhavCopy NSE cash market files, approved securities lists, deal histories and BSP settlement account statements (Indian-market vocabulary) but names no client/broker or country; likely an Indian brokerage's archive — leave for human.",
+      "first_seen_utc": "2026-12-18T08:05:24Z"
+    }
+  ],
+  "last_result": "1 new page: ssc-mainlandguest (Staff Selection Commission × MainlandGuest forum claim, L1); no new feed claims — ransomware.live 2 IN rows both existing (GSTN; masked netrunner candidate), RansomLook 100 rows (LIC repost + Praveg, existing), RansomWatch stale, Darkfield gated; 2 ambiguous bavacai leads added to candidates (Rang Tatva LLP, BSP Equity Trade Documents).",
+  "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human."
+}

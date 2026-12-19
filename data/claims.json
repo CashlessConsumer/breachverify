@@ -34,6 +34,21 @@
       "reviewed": "2026-12-18"
     },
     {
+      "slug": "ssc-mainlandguest",
+      "entity": "Staff Selection Commission (SSC), Government of India",
+      "country": "IN",
+      "claim_date": "2026-12-15",
+      "title": "Staff Selection Commission: 'MainlandGuest' 25 million candidate-records claim, breach not established",
+      "claim": "Hacking-forum seller 'MainlandGuest': 'SELLING [INDIA] [GOV] Staff Selection Commission - 18M candidates · 25M accounts - FREE SAMPLE' — 25 million candidate records tied to CAPF 2026, 70-column sample, claimed server access (VECERT 15 Dec; DailyDarkWeb 16 Dec). SSC 18 Dec: credentials changed, data movement restricted; breach not confirmed.",
+      "level": "L1",
+      "verdict": "claim captured — breach not established",
+      "page": "pages/ssc-mainlandguest.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/ssc-mainlandguest.html",
+      "watch": "data/ssc-mainlandguest-watch.json",
+      "status": "unverified claim · breach not established",
+      "reviewed": "2026-12-19"
+    },
+    {
       "slug": "licindia-medusalocker",
       "entity": "LIC India — Life Insurance Corporation of India (licindia.com)",
       "country": "IN",

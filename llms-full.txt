@@ -12,6 +12,20 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## Staff Selection Commission (SSC) × MainlandGuest forum claim — https://breachverify.cashlessconsumer.in/pages/ssc-mainlandguest.html
+
+15-16 Dec 2026 claim: a hacking-forum seller "MainlandGuest" posted "SELLING [INDIA] [GOV] Staff
+Selection Commission - 18M candidates · 25M accounts - FREE SAMPLE", claiming 25 million candidate
+records tied to the CAPF 2026 exam cycle, a 70-column sample (file dated 15 Dec 2026) and server
+access. VECERT Analyzer reported the post on 15 Dec; DailyDarkWeb reported it on 16 Dec and said
+its analyst reviewed a 1,000-row sample covering North-East states that "looks consistent with
+genuine SSC data" but stressed the full claim is not independently verified. On 18 Dec 2026 the
+SSC said candidate data is stored only on government-controlled servers, that it changed access
+credentials and restricted data movement, and warned candidates about suspicious messages; it did
+not confirm the claim or a breach. No CERT-In advisory found; ssc.gov.in timed out from the Zo
+check. Level: L1 captured; "SSC was breached" not established. Hourly watcher log on the page
+(data/ssc-mainlandguest-watch.json).
+
 ## LIC India × MeduzaLocker (Bavacai) — https://breachverify.cashlessconsumer.in/pages/licindia-medusalocker.html
 
 9 Dec 2026 claim: the leak portal branding itself "MeduzaLocker Filestation" listed "Licindia" (licindia.com) — LIC

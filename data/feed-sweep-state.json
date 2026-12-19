@@ -1,22 +1,29 @@
 {
   "created_utc": "2026-12-18T09:15:00Z",
   "owner": "CyberOpsec desk — breachverify feed sweep agent",
-  "last_run_utc": "2026-12-19T14:58:35Z",
-  "last_run_ist": "2026-12-19 20:28 IST",
+  "last_run_utc": "2026-12-19T16:59:18Z",
+  "last_run_ist": "2026-12-19 22:29 IST",
   "feeds_checked": [
     {
       "endpoint": "https://api.ransomware.live/v2/recentvictims",
       "http": 200,
       "rows": 100,
       "in_rows": 2,
-      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked (existing candidate). Newest row 2026-12-19T09:24:47 UTC (non-IN) — no new IN."
+      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked (existing candidate). Newest row 2026-12-19T12:10:56 UTC (non-IN) — no new IN."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/recent",
       "http": 200,
       "rows": 100,
       "in_rows": 5,
-      "note": "window 2026-12-18 22:18 to 2026-12-19 14:18 UTC; Indian/India-indicator rows: LIC India repost 'banaoah' (existing page), Praveg (existing intake queue/seen), Jai Industries 10:19 UTC /company/bawayah/ (existing page), Emmbros Autocomp Ltd 10:19 UTC /company/bakatae/ (existing page), Kailash Trader and Broker 11:18 UTC /company/bagagac/ (existing candidate). Rest non-IN bavacai batch + falcon/metaencryptor/redwire/tempest/endzone/rhysida/cabal/barracuda items. New bavacai names verified non-IN: Medva GIS Ltd (Israel), One Budget Hotel (Cambodia/Thailand), Modern Beauty Supplies (Canada)."
+      "note": "window 2026-12-18 22:18 to 2026-12-19 16:20 UTC; Indian/India-indicator rows: LIC India repost 'banaoah' (existing page), Praveg (existing queue/seen), Jai Industries 10:19 UTC /company/bawayah/ (existing page), Emmbros Autocomp Ltd 10:19 UTC /company/bakatae/ (existing page), Kailash Trader and Broker 11:18 UTC /company/bagagac/ (existing candidate). Rest non-IN bavacai batch + qilin/barracuda/ven0m/metaencryptor/falcon/endzone/redwire/tempest/cabal/ransomhouse items. New bavacai names checked non-IN: Apex Footwear Limited (Bangladesh), Jobmongers (GB/UK), Modern Beauty Supplies (Canada), 1 Point Interactive / itsblossom.com (US), Thermo Group C.A. (Venezuela), FAS Automotive (Morocco), Robusta OOD (Italy/Bulgaria), Magnolia Silver Jewellery (Israel); Equity Chartered Accountants Ltd (baoatah, domain lawter.com) ambiguous — added to candidates."
+    },
+    {
+      "endpoint": "https://www.ransomlook.io/api/search?q=<entity>",
+      "http": 200,
+      "rows": 8,
+      "in_rows": 3,
+      "note": "checked candidates/queue + new names: Rang Tatva LLP, BSP Equity Trade Documents, Kailash Trader and Broker unchanged (single 2026-12-18/19 posts). New bavacai names Apex Footwear, Dexplo, 1 Point Interactive, Jobmongers, Equity Chartered Accountants single posts; no new Indian indicator beyond Equity Chartered Accountants (ambiguous candidate)."
     },
     {
       "endpoint": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json",
@@ -33,18 +40,11 @@
       "note": "redirects to /gate — skipped per runbook."
     },
     {
-      "endpoint": "https://www.ransomlook.io/api/search?q=<entity>",
-      "http": 200,
-      "rows": 4,
-      "in_rows": 3,
-      "note": "checked candidates/queue: Rang Tatva LLP, BSP Equity Trade Documents, Kailash Trader and Broker unchanged (single 2026-12-18/19 posts). New bavacai names Medva GIS Ltd, One Budget Hotel, Modern Beauty Supplies — single posts, all non-Indian per entity search."
-    },
-    {
-      "endpoint": "Zo web_search (news, time_range=day) — 'India ransomware leak', 'India data breach claimed'; entity checks for Medva GIS / One Budget Hotel / Modern Beauty",
+      "endpoint": "Zo web_search (news, time_range=day) — 'India ransomware leak', 'India data breach claimed'; entity checks for Equity Chartered Accountants / Apex Footwear / Jobmongers / 1 Point Interactive / Lawter",
       "http": null,
       "rows": 0,
       "in_rows": 0,
-      "note": "news results: existing coverage only — Bank of Maharashtra page, LIC BAVACAI claim, SSC claim, 2026 roundup; no new India claim today. Entity checks: Medva GIS (Tel Aviv, Israel), One Budget Hotel (Cambodia/Thailand), Modern Beauty Supplies (Calgary, Canada)."
+      "note": "news results: existing coverage only — LIC BAVACAI claim (DailyDarkWeb), Bank of Maharashtra, 2026 cyber-attacks roundup; no new India claim today. Entity checks: Apex Footwear (Dhaka, Bangladesh), Jobmongers (GB/UK), Equity Chartered Accountants (title matches UK EQ Chartered Accountants; domain lawter.com is US Lawter Inc, Harima Chemicals Group) — ambiguous candidate; 1 Point Interactive / itsblossom.com no India link."
     }
   ],
   "seen": [
@@ -100,9 +100,18 @@
       "url": "https://www.ransomlook.io/api/search?q=Kailash%20Trader",
       "why_ambiguous": "Name suggests an Indian/Nepali proprietorship, but card gives no domain, city, GSTIN or other identifier; DEMO stub with 'Data is being prepared for publication.' Search found only similarly named traders, no match. Leave for human.",
       "first_seen_utc": "2026-12-19T11:18:40Z"
+    },
+    {
+      "key": "bavacai:equity-chartered-accountants-ltd:baoatah",
+      "tracker": "RansomLook group bavacai, post 'Equity Chartered Accountants Ltd', 2026-12-19 11:18:38 UTC, link /company/baoatah/, description 'Organization with 150 emails extracted. Domain: lawter.com'",
+      "victim": "Equity Chartered Accountants Ltd",
+      "group": "bavacai (MeduzaLocker)",
+      "url": "https://www.ransomlook.io/api/search?q=Equity%20Chartered",
+      "why_ambiguous": "Name suggests a chartered accountancy firm (could be Indian; a similarly named UK firm EQ Chartered Accountants was claimed by Qilin in 2024) but the card's only identifier is domain lawter.com — US chemical company Lawter Inc (Harima Chemicals Group, tiny India presence). No Indian domain, city, GSTIN or other Indian identifier; title/domain mismatch. Leave for human.",
+      "first_seen_utc": "2026-12-19T11:18:38Z"
     }
   ],
-  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, 5 Indian/India-indicator rows all existing (LIC repost, Praveg, Jai Industries, Emmbros; Kailash Trader and Broker candidate); RansomWatch stale; Darkfield gated; candidate searches unchanged; bavacai batch extras verified non-IN (Medva GIS Israel, One Budget Hotel Cambodia/Thailand, Modern Beauty Canada); news search surfaced existing coverage only; no additional queue.",
+  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, 5 Indian/India-indicator rows all existing (LIC repost, Praveg, Jai Industries, Emmbros; Kailash Trader and Broker candidate); RansomWatch stale; Darkfield gated; candidate searches unchanged; bavacai batch extras verified non-IN (Apex Footwear Bangladesh, Jobmongers UK, Modern Beauty Canada, 1 Point Interactive US); Equity Chartered Accountants Ltd (domain lawter.com) added as ambiguous candidate; news search surfaced existing coverage only; no additional queue.",
   "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
   "telegram": {
     "attempted": false,

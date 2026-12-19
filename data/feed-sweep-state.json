@@ -1,22 +1,22 @@
 {
   "created_utc": "2026-12-18T09:15:00Z",
   "owner": "CyberOpsec desk — breachverify feed sweep agent",
-  "last_run_utc": "2026-12-19T08:55:08Z",
-  "last_run_ist": "2026-12-19 14:25 IST",
+  "last_run_utc": "2026-12-19T13:09:00Z",
+  "last_run_ist": "2026-12-19 18:39 IST",
   "feeds_checked": [
     {
       "endpoint": "https://api.ransomware.live/v2/recentvictims",
       "http": 200,
       "rows": 100,
       "in_rows": 2,
-      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing claims.json page) and netrunner 'U*** F***' masked (existing candidate). Newest row 2026-12-19T04:02 UTC — no new IN."
+      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked (existing candidate). Newest row 2026-12-19T04:02 UTC — no new IN."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/recent",
       "http": 200,
       "rows": 100,
-      "in_rows": 1,
-      "note": "window 2026-12-18 08:05 to 2026-12-19 08:18 UTC; only Indian rows: LIC India repost 'banaoah' (existing page licindia-medusalocker) and Praveg (existing intake queue). Newest posts non-IN (Turkish bavacai, USPS sample pack, Banlaw AU, UCA General Insurance, Stanley Black & Decker, Mercury Drug PH)."
+      "in_rows": 5,
+      "note": "window 2026-12-18 21:19 to 2026-12-19 13:19 UTC; Indian/India-indicator rows: LIC India repost 'banaoah' (existing page), Praveg (existing intake queue/seen), Jai Industries 10:19 UTC /company/bawayah/ (NEW page), Emmbros Autocomp Ltd 10:19 UTC /company/bakatae/ (NEW page), Kailash Trader and Broker 11:18 UTC /company/bagagac/ (DEMO stub, ambiguous -> candidate). Rest non-IN (bavacai batch posts, falcon/metaencryptor/redwire/tempest/endzone/rhysida/cabal items)."
     },
     {
       "endpoint": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json",
@@ -35,9 +35,16 @@
     {
       "endpoint": "https://www.ransomlook.io/api/search?q=<entity>",
       "http": 200,
-      "rows": 3,
-      "in_rows": 3,
-      "note": "checked candidates/queue: Rang Tatva LLP, BSP Equity Trade Documents, Jain Electricals — all unchanged (2026-12-18 08:05 posts), no new claims."
+      "rows": 6,
+      "in_rows": 4,
+      "note": "checked candidates/queue: Rang Tatva LLP, BSP Equity Trade Documents, Jain Electricals unchanged (2026-12-18 08:05 posts). Checked new names Jai Industries, Kailash Trader, Emmbros: only their 19 Dec posts, no earlier duplicate claims."
+    },
+    {
+      "endpoint": "Zo web_search (news, time_range=day) — 'India ransomware leak', 'India data breach claimed'; entity checks for Emmbros/Jai/Kailash",
+      "http": null,
+      "rows": 0,
+      "in_rows": 0,
+      "note": "news results: existing SSC coverage (page), old 2017 Reliance Jio/DoT item (not new); entity searches confirmed Emmbros Autocomp Ltd (Baddi, HP) and Jai Industries (Ahmedabad) Indian companies, Kailash Trader and Broker ambiguous; no official/CERT-In statements or news coverage for the two new cards."
     }
   ],
   "seen": [
@@ -60,7 +67,10 @@
     "bavacai:indian-client-tax-archive:badamak",
     "bavacai:sales-shipping-archive:bawayah",
     "netrunner:masked-IN:2026-12-17",
-    "ssc-mainlandguest"
+    "ssc-mainlandguest",
+    "emmbros-autocomp-bavacai",
+    "jai-industries-bavacai",
+    "bavacai:kailash-trader-and-broker:bagagac"
   ],
   "queued": [],
   "candidates": [
@@ -81,14 +91,23 @@
       "url": "https://www.ransomlook.io/api/group/bavacai",
       "why_ambiguous": "Description mentions BhavCopy NSE cash market files, approved securities lists, deal histories and BSP settlement account statements (Indian-market vocabulary) but names no client/broker or country; likely an Indian brokerage's archive — leave for human.",
       "first_seen_utc": "2026-12-18T08:05:24Z"
+    },
+    {
+      "key": "bavacai:kailash-trader-and-broker:bagagac",
+      "tracker": "RansomLook group bavacai, post 'Kailash Trader and Broker', 2026-12-19 11:18:40 UTC, link /company/bagagac/, description 'Data is being prepared for publication.'; onion index card DEMO $10000 USD; per-company page /company/bagagac/ HTTP 404 (1,861 B) at 12:57 UTC",
+      "victim": "Kailash Trader and Broker",
+      "group": "bavacai (MeduzaLocker)",
+      "url": "https://www.ransomlook.io/api/search?q=Kailash%20Trader",
+      "why_ambiguous": "Name suggests an Indian/Nepali proprietorship, but card gives no domain, city, GSTIN or other identifier; DEMO stub with 'Data is being prepared for publication.' Search found only similarly named traders, no match. Leave for human.",
+      "first_seen_utc": "2026-12-19T11:18:40Z"
     }
   ],
-  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, Indian rows only LIC India repost (existing page) and Praveg (existing intake queue); RansomWatch stale; Darkfield gated; candidate searches unchanged; news search skipped per runbook. No page added, no Telegram.",
+  "last_result": "2 new pages: jai-industries-bavacai (Jai Industries x MeduzaLocker/Bavacai, L1, DEMO ACCESS preview, page 1 of 99, 2 filenames, no file downloaded, breach not established) and emmbros-autocomp-bavacai (Emmbros Autocomp Ltd x MeduzaLocker/Bavacai, L1, DEMO stub on index, per-company page 404, breach not established). ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, 5 Indian/India-indicator rows (LIC repost and Praveg existing; Jai Industries + Emmbros Autocomp new pages; Kailash Trader and Broker candidate); RansomWatch stale; Darkfield gated; candidate searches unchanged; news search showed existing SSC coverage and old 2017 Jio item; no additional queue.",
   "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
   "telegram": {
     "attempted": true,
     "sent": false,
-    "error": "No Telegram binding for recipient 'CashlessConsumer'; connected account: logicc",
-    "note": "New page added (ssc-mainlandguest) so one message was attempted; delivery failed, not retried per tool instruction."
+    "error": "Failed to send Telegram message: No Telegram binding found for recipient 'CashlessConsumer'. Connected accounts: logicc. Do not retry — delivery failed.",
+    "note": "Two new pages added so one message was attempted via send_telegram_message recipient 'CashlessConsumer'; failed with no binding (connected account logicc). Not retried per tool instruction."
   }
 }

@@ -1,22 +1,22 @@
 {
   "created_utc": "2026-12-18T09:15:00Z",
   "owner": "CyberOpsec desk — breachverify feed sweep agent",
-  "last_run_utc": "2026-12-19T07:05:49Z",
-  "last_run_ist": "2026-12-19 12:35 IST",
+  "last_run_utc": "2026-12-19T08:55:08Z",
+  "last_run_ist": "2026-12-19 14:25 IST",
   "feeds_checked": [
     {
       "endpoint": "https://api.ransomware.live/v2/recentvictims",
       "http": 200,
       "rows": 100,
       "in_rows": 2,
-      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing claims.json) and netrunner 'U*** F***' masked (existing intake candidate)."
+      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing claims.json page) and netrunner 'U*** F***' masked (existing candidate). Newest row 2026-12-19T04:02 UTC — no new IN."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/recent",
       "http": 200,
       "rows": 100,
       "in_rows": 1,
-      "note": "window 2026-12-18 08:05 to 2026-12-19 04:18 UTC; Indian rows: LIC India repost 'banaoah' (existing page licindia-medusalocker) and Praveg 'Praveg' (intake queued); only post after intake's 03:45 run is USPS sample pack (not IN). No new Indian claims."
+      "note": "window 2026-12-18 08:05 to 2026-12-19 08:18 UTC; only Indian rows: LIC India repost 'banaoah' (existing page licindia-medusalocker) and Praveg (existing intake queue). Newest posts non-IN (Turkish bavacai, USPS sample pack, Banlaw AU, UCA General Insurance, Stanley Black & Decker, Mercury Drug PH)."
     },
     {
       "endpoint": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json",
@@ -27,24 +27,17 @@
     },
     {
       "endpoint": "https://darkfield.orizon.one/feed.json",
-      "http": 200,
+      "http": 307,
       "rows": 0,
       "in_rows": 0,
-      "note": "returned HTML gate page (not JSON) — skipped per runbook."
+      "note": "redirects to /gate — skipped per runbook."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/search?q=<entity>",
       "http": 200,
-      "rows": 0,
-      "in_rows": 0,
-      "note": "checked queued/candidate entities (jain electricals, praveg, kotak, happenstance, vakilsearch, welspun, rang tatva, dynamatic, newcon, bauer, tv9, real time data, vinitgloves, kompanero, gstn, lic india, netrunner): no new claims."
-    },
-    {
-      "endpoint": "web_search (news, day)",
-      "http": 200,
       "rows": 3,
-      "in_rows": 1,
-      "note": "'India ransomware leak', 'India data breach claimed' + candidate follow-up; surfaced Staff Selection Commission × MainlandGuest forum claim — verified and published page ssc-mainlandguest."
+      "in_rows": 3,
+      "note": "checked candidates/queue: Rang Tatva LLP, BSP Equity Trade Documents, Jain Electricals — all unchanged (2026-12-18 08:05 posts), no new claims."
     }
   ],
   "seen": [
@@ -90,7 +83,7 @@
       "first_seen_utc": "2026-12-18T08:05:24Z"
     }
   ],
-  "last_result": "1 new page: ssc-mainlandguest (Staff Selection Commission × MainlandGuest forum claim, L1); no new feed claims — ransomware.live 2 IN rows both existing (GSTN; masked netrunner candidate), RansomLook 100 rows (LIC repost + Praveg, existing), RansomWatch stale, Darkfield gated; 2 ambiguous bavacai leads added to candidates (Rang Tatva LLP, BSP Equity Trade Documents). Telegram delivery failed (no binding for CashlessConsumer; connected account logicc).",
+  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, Indian rows only LIC India repost (existing page) and Praveg (existing intake queue); RansomWatch stale; Darkfield gated; candidate searches unchanged; news search skipped per runbook. No page added, no Telegram.",
   "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
   "telegram": {
     "attempted": true,

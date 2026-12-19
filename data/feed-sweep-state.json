@@ -90,6 +90,12 @@
       "first_seen_utc": "2026-12-18T08:05:24Z"
     }
   ],
-  "last_result": "1 new page: ssc-mainlandguest (Staff Selection Commission × MainlandGuest forum claim, L1); no new feed claims — ransomware.live 2 IN rows both existing (GSTN; masked netrunner candidate), RansomLook 100 rows (LIC repost + Praveg, existing), RansomWatch stale, Darkfield gated; 2 ambiguous bavacai leads added to candidates (Rang Tatva LLP, BSP Equity Trade Documents).",
-  "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human."
+  "last_result": "1 new page: ssc-mainlandguest (Staff Selection Commission × MainlandGuest forum claim, L1); no new feed claims — ransomware.live 2 IN rows both existing (GSTN; masked netrunner candidate), RansomLook 100 rows (LIC repost + Praveg, existing), RansomWatch stale, Darkfield gated; 2 ambiguous bavacai leads added to candidates (Rang Tatva LLP, BSP Equity Trade Documents). Telegram delivery failed (no binding for CashlessConsumer; connected account logicc).",
+  "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
+  "telegram": {
+    "attempted": true,
+    "sent": false,
+    "error": "No Telegram binding for recipient 'CashlessConsumer'; connected account: logicc",
+    "note": "New page added (ssc-mainlandguest) so one message was attempted; delivery failed, not retried per tool instruction."
+  }
 }

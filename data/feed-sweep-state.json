@@ -1,29 +1,29 @@
 {
   "created_utc": "2026-12-18T09:15:00Z",
   "owner": "CyberOpsec desk — breachverify feed sweep agent",
-  "last_run_utc": "2026-12-19T18:54:42Z",
-  "last_run_ist": "2026-12-20 00:24 IST",
+  "last_run_utc": "2026-12-19T20:56:56Z",
+  "last_run_ist": "2026-12-20 02:26 IST",
   "feeds_checked": [
     {
       "endpoint": "https://api.ransomware.live/v2/recentvictims",
       "http": 200,
       "rows": 100,
       "in_rows": 2,
-      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked (existing candidate). 3 rows discovered after prior run's newest (12:10:56 UTC): Industrial Louvers (US/Barracuda 13:20 UTC), ExteNet Systems (US/Qilin 13:14 UTC), Savills PLC (GB/metaencryptor 12:10 UTC) — all non-IN."
+      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked (existing candidate). Newest row is 15:13 UTC 'Cens' (CH/ven0m) — non-IN; no new IN rows since prior run."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/recent",
       "http": 200,
       "rows": 100,
       "in_rows": 5,
-      "note": "window unchanged 2026-12-18 22:18 to 2026-12-19 16:20 UTC; same 5 Indian/India-indicator rows as prior run, all existing: LIC India repost 'banaoah' (page), Praveg (seen), Jai Industries 10:19 UTC /company/bawayah/ (page), Emmbros Autocomp Ltd 10:19 UTC /company/bakatae/ (page), Kailash Trader and Broker 11:18 UTC /company/bagagac/ (candidate). Rest bavacai batch + qilin/barracuda/ven0m/metaencryptor/falcon/endzone/redwire/tempest/cabal/ransomhouse items non-IN (incl. Prima Hak d.o.o., Save Direct UK, Thermo Group CA, Domcor, Dika Account, EuSiB, AROBS, Volkswagen, J. & G. Twist, Apex Footwear Bangladesh, Modern Beauty Canada, Magnolia Israel, etc.)."
+      "note": "window unchanged 2026-12-18 22:18 to 2026-12-19 16:20 UTC; same 5 Indian/India-indicator rows as prior run, all existing: LIC India repost 'banaoah' (page), Praveg (seen), Jai Industries 10:19 UTC /company/bawayah/ (page), Emmbros Autocomp Ltd 10:19 UTC /company/bakatae/ (page), Kailash Trader and Broker 11:18 UTC /company/bagagac/ (candidate). Rest of bavacai batch and other groups non-IN."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/search?q=<entity>",
       "http": 200,
-      "rows": 6,
-      "in_rows": 3,
-      "note": "checked candidates and new names: Rang Tatva LLP, BSP Equity Trade Documents, Kailash Trader and Broker, Equity Chartered Accountants Ltd unchanged (single 2026-12-18/19 posts); Prima Hak d.o.o. DEMO stub only; Dexplo blank description only; no new Indian indicator."
+      "rows": 4,
+      "in_rows": 0,
+      "note": "checked candidates: Rang Tatva LLP, BSP Equity Trade Documents, Kailash Trader and Broker, Equity Chartered Accountants Ltd unchanged (single 2026-12-18/19 posts); no new Indian indicator."
     },
     {
       "endpoint": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json",
@@ -44,7 +44,7 @@
       "http": null,
       "rows": 0,
       "in_rows": 0,
-      "note": "news results: existing coverage only — LIC/Bavacai claim (DailyDarkWeb), SSC 25M-candidate claim (ET Education), Bank of Maharashtra incident (BusinessLine), ET Now 2026 roundup; no new India claim."
+      "note": "news results: existing coverage only — SSC 25M-candidate claim (ET Education), Bank of Maharashtra incident, LIC/Bavacai chatter, 2026 cyber roundups; an Instagram reel mentions unverified SBI customer data-breach chatter (no source/evidence); no new India claim."
     }
   ],
   "seen": [
@@ -111,7 +111,7 @@
       "first_seen_utc": "2026-12-19T11:18:38Z"
     }
   ],
-  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate; 3 newer rows all non-IN); RansomLook: 100 rows, 5 Indian/India-indicator rows all existing (LIC repost, Praveg, Jai Industries, Emmbros; Kailash Trader and Broker candidate), window unchanged since prior run; RansomWatch stale; Darkfield gated; candidate searches unchanged; news search surfaced existing coverage only (LIC, SSC, Bank of Maharashtra, 2026 roundup); no pages, no queue changes.",
+  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, 5 Indian/India-indicator rows all existing (LIC repost, Praveg, Jai Industries, Emmbros; Kailash Trader and Broker candidate), window unchanged since prior run; RansomWatch stale; Darkfield gated; candidate searches unchanged; news search surfaced existing coverage only (SSC, Bank of Maharashtra, roundups) plus unverified SBI chatter; no pages, no queue changes.",
   "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
   "telegram": {
     "attempted": false,

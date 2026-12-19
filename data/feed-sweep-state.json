@@ -1,22 +1,22 @@
 {
   "created_utc": "2026-12-18T09:15:00Z",
   "owner": "CyberOpsec desk — breachverify feed sweep agent",
-  "last_run_utc": "2026-12-19T13:09:00Z",
-  "last_run_ist": "2026-12-19 18:39 IST",
+  "last_run_utc": "2026-12-19T14:58:35Z",
+  "last_run_ist": "2026-12-19 20:28 IST",
   "feeds_checked": [
     {
       "endpoint": "https://api.ransomware.live/v2/recentvictims",
       "http": 200,
       "rows": 100,
       "in_rows": 2,
-      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked (existing candidate). Newest row 2026-12-19T04:02 UTC — no new IN."
+      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked (existing candidate). Newest row 2026-12-19T09:24:47 UTC (non-IN) — no new IN."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/recent",
       "http": 200,
       "rows": 100,
       "in_rows": 5,
-      "note": "window 2026-12-18 21:19 to 2026-12-19 13:19 UTC; Indian/India-indicator rows: LIC India repost 'banaoah' (existing page), Praveg (existing intake queue/seen), Jai Industries 10:19 UTC /company/bawayah/ (NEW page), Emmbros Autocomp Ltd 10:19 UTC /company/bakatae/ (NEW page), Kailash Trader and Broker 11:18 UTC /company/bagagac/ (DEMO stub, ambiguous -> candidate). Rest non-IN (bavacai batch posts, falcon/metaencryptor/redwire/tempest/endzone/rhysida/cabal items)."
+      "note": "window 2026-12-18 22:18 to 2026-12-19 14:18 UTC; Indian/India-indicator rows: LIC India repost 'banaoah' (existing page), Praveg (existing intake queue/seen), Jai Industries 10:19 UTC /company/bawayah/ (existing page), Emmbros Autocomp Ltd 10:19 UTC /company/bakatae/ (existing page), Kailash Trader and Broker 11:18 UTC /company/bagagac/ (existing candidate). Rest non-IN bavacai batch + falcon/metaencryptor/redwire/tempest/endzone/rhysida/cabal/barracuda items. New bavacai names verified non-IN: Medva GIS Ltd (Israel), One Budget Hotel (Cambodia/Thailand), Modern Beauty Supplies (Canada)."
     },
     {
       "endpoint": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json",
@@ -35,16 +35,16 @@
     {
       "endpoint": "https://www.ransomlook.io/api/search?q=<entity>",
       "http": 200,
-      "rows": 6,
-      "in_rows": 4,
-      "note": "checked candidates/queue: Rang Tatva LLP, BSP Equity Trade Documents, Jain Electricals unchanged (2026-12-18 08:05 posts). Checked new names Jai Industries, Kailash Trader, Emmbros: only their 19 Dec posts, no earlier duplicate claims."
+      "rows": 4,
+      "in_rows": 3,
+      "note": "checked candidates/queue: Rang Tatva LLP, BSP Equity Trade Documents, Kailash Trader and Broker unchanged (single 2026-12-18/19 posts). New bavacai names Medva GIS Ltd, One Budget Hotel, Modern Beauty Supplies — single posts, all non-Indian per entity search."
     },
     {
-      "endpoint": "Zo web_search (news, time_range=day) — 'India ransomware leak', 'India data breach claimed'; entity checks for Emmbros/Jai/Kailash",
+      "endpoint": "Zo web_search (news, time_range=day) — 'India ransomware leak', 'India data breach claimed'; entity checks for Medva GIS / One Budget Hotel / Modern Beauty",
       "http": null,
       "rows": 0,
       "in_rows": 0,
-      "note": "news results: existing SSC coverage (page), old 2017 Reliance Jio/DoT item (not new); entity searches confirmed Emmbros Autocomp Ltd (Baddi, HP) and Jai Industries (Ahmedabad) Indian companies, Kailash Trader and Broker ambiguous; no official/CERT-In statements or news coverage for the two new cards."
+      "note": "news results: existing coverage only — Bank of Maharashtra page, LIC BAVACAI claim, SSC claim, 2026 roundup; no new India claim today. Entity checks: Medva GIS (Tel Aviv, Israel), One Budget Hotel (Cambodia/Thailand), Modern Beauty Supplies (Calgary, Canada)."
     }
   ],
   "seen": [
@@ -102,12 +102,11 @@
       "first_seen_utc": "2026-12-19T11:18:40Z"
     }
   ],
-  "last_result": "2 new pages: jai-industries-bavacai (Jai Industries x MeduzaLocker/Bavacai, L1, DEMO ACCESS preview, page 1 of 99, 2 filenames, no file downloaded, breach not established) and emmbros-autocomp-bavacai (Emmbros Autocomp Ltd x MeduzaLocker/Bavacai, L1, DEMO stub on index, per-company page 404, breach not established). ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, 5 Indian/India-indicator rows (LIC repost and Praveg existing; Jai Industries + Emmbros Autocomp new pages; Kailash Trader and Broker candidate); RansomWatch stale; Darkfield gated; candidate searches unchanged; news search showed existing SSC coverage and old 2017 Jio item; no additional queue.",
+  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, 5 Indian/India-indicator rows all existing (LIC repost, Praveg, Jai Industries, Emmbros; Kailash Trader and Broker candidate); RansomWatch stale; Darkfield gated; candidate searches unchanged; bavacai batch extras verified non-IN (Medva GIS Israel, One Budget Hotel Cambodia/Thailand, Modern Beauty Canada); news search surfaced existing coverage only; no additional queue.",
   "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
   "telegram": {
-    "attempted": true,
+    "attempted": false,
     "sent": false,
-    "error": "Failed to send Telegram message: No Telegram binding found for recipient 'CashlessConsumer'. Connected accounts: logicc. Do not retry — delivery failed.",
-    "note": "Two new pages added so one message was attempted via send_telegram_message recipient 'CashlessConsumer'; failed with no binding (connected account logicc). Not retried per tool instruction."
+    "note": "No new verification page this run — no Telegram message sent per runbook."
   }
 }

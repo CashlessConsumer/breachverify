@@ -4,6 +4,21 @@
   "updated": "2026-12-19",
   "claims": [
     {
+      "slug": "bank-of-maharashtra-cyber-disclosure",
+      "entity": "Bank of Maharashtra — public-sector bank, Pune (BSE 532525 · NSE MAHABANK; bankofmaharashtra.bank.in)",
+      "country": "IN",
+      "claim_date": "2026-12-19",
+      "title": "Bank of Maharashtra discloses a cyber security incident: three sentences, no scope given",
+      "claim": "SEBI LODR Regulation 30 exchange filing AX1/ISD/STEX/98/2026-27 (19 Dec 2026, signed 13:43 IST): 'a cyber security incident involving Bank of Maharashtra' — preliminary findings, expected no material impact on operation/business continuity, detailed assessment underway, remedial measures being implemented. Reported by @REDBOXINDIA post 2134218034516807691 and Mint, ET, NDTV Profit on 19 Dec 2026.",
+      "level": "L4",
+      "verdict": "incident confirmed by entity — scope not disclosed; data breach not established",
+      "page": "pages/bank-of-maharashtra-cyber-disclosure.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html",
+      "watch": "data/bank-of-maharashtra-cyber-disclosure-watch.json",
+      "status": "incident confirmed by entity · scope not disclosed · breach not established",
+      "reviewed": "2026-12-19"
+    },
+    {
       "slug": "jai-industries-bavacai",
       "entity": "Jai Industries — Ahmedabad woodworking & panel-processing machinery (jaiindustries.com; identity inferred)",
       "country": "IN",

@@ -12,6 +12,22 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## Bank of Maharashtra × cyber security incident disclosure (SEBI LODR Reg 30) — https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html
+
+19 Dec 2026: Bank of Maharashtra filed a Regulation 30 disclosure with BSE and NSE, letter
+AX1/ISD/STEX/98/2026-27, dated 19 Dec 2026, digitally signed 13:43:49 IST by Vishal Sethia,
+Company Secretary & Compliance Officer; PDF 205,988 bytes, sha256 23127fa0b9664327d74114b5cebecc3b8a427448d8da6de117977000527db2b3;
+top item on the bank's corporate-announcements page. Text: "we hereby inform you of a cyber security
+incident involving Bank of Maharashtra"; preliminary findings, bank taken necessary steps and "is
+expected not to have a material impact on Bank's operation / business continuity"; detailed assessment
+underway, remedial measures being implemented. No nature, systems, occurrence or detection time,
+customer-data impact or financial loss is given. Reported by @REDBOXINDIA (post 2134218034516807691,
+34.7K views) and Mint, The Economic Times, NDTV Profit on 19 Dec 2026. Checks 19 Dec 2026: bank home
+page no incident notice; ransomware.live "mahabank" no victims; RansomLook "maharashtra" no BoM post;
+no CERT-In advisory naming the bank; one tweet reply says "Facing logging issues @mahabank" (unverified
+anecdote). Level: L4 corroborated by the entity (with L5 reporting); incident confirmed, data breach
+not established. Hourly watcher log on the page (data/bank-of-maharashtra-cyber-disclosure-watch.json).
+
 ## Jai Industries × MeduzaLocker (Bavacai) — https://breachverify.cashlessconsumer.in/pages/jai-industries-bavacai.html
 
 19 Dec 2026 claim: the leak portal “MeduzaLocker Filestation” listed “Jai Industries”, which RansomLook

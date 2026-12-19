@@ -1,0 +1,15 @@
+{
+  "claim": "Bank of Maharashtra × cyber security incident disclosure (SEBI LODR Reg 30)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html",
+  "status": "incident confirmed by entity · scope not disclosed · breach not established",
+  "last_checked_utc": "2026-12-19T13:35:00Z",
+  "last_checked_ist": "2026-12-19 19:05 IST",
+  "entries": [
+    {
+      "utc": "2026-12-19T13:35:00Z",
+      "ist": "2026-12-19 19:05 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: Bank of Maharashtra Reg 30 filing AX1/ISD/STEX/98/2026-27 dated 19 Dec 2026, digitally signed 13:43:49 IST (PDF 205,988 B, sha256 23127fa0b9664327d74114b5cebecc3b8a427448d8da6de117977000527db2b3) — 'cyber security incident involving Bank of Maharashtra'; preliminary findings, no material impact on operation/business continuity expected, detailed assessment underway, remedial measures being implemented; no nature, systems, timing, customer-data impact or loss; no leak-site listing (ransomware.live/RansomLook), no CERT-In advisory, no customer notice on bank site; Mint/ET/NDTV Profit reported same day; @REDBOXINDIA post 2134218034516807691."
+    }
+  ]
+}

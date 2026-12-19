@@ -1,0 +1,15 @@
+{
+  "claim": "Jai Industries × MeduzaLocker (Bavacai) claim",
+  "page": "https://breachverify.cashlessconsumer.in/pages/jai-industries-bavacai.html",
+  "status": "unverified claim · DEMO ACCESS preview · breach not established",
+  "last_checked_utc": "2026-12-19T13:04:00Z",
+  "last_checked_ist": "2026-12-19 18:34 IST",
+  "entries": [
+    {
+      "utc": "2026-12-19T13:04:00Z",
+      "ist": "2026-12-19 18:34 IST",
+      "status": "baseline",
+      "note": "Baseline set from feed-sweep verification: RansomLook bavacai post 'Jai Industries' 2026-12-19 10:19 UTC, link /company/bawayah/ (same link posted 2026-12-18 08:05 UTC as 'Sales and Shipping Documentation Archive'); onion index 2026-12-19 12:57 UTC HTTP 200, 97,863 B, 151 cards / 116 DEMO, sha256 f60a6fbebf8a08bba97095a022a9e5f368c6522658c44f7ff2ca4da363d545f2; index card DEMO $10000 USD; per-company page /company/bawayah/ HTTP 200 4,265 B, sha256 3dc3ef8afbf709528610a8fd5630a779957902e9a9591461a1e10aa9f2c721da — DEMO ACCESS preview, page 1 of 99, two files visible Marketing/scanner.db-wal 414.4 KB and Marketing/scanner.db-shm 32.0 KB, no file downloaded; jaiindustries.com HTTP 200 42,573 B no breach notice; no official statement or news coverage."
+    }
+  ]
+}

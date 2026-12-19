@@ -4,6 +4,36 @@
   "updated": "2026-12-19",
   "claims": [
     {
+      "slug": "jai-industries-bavacai",
+      "entity": "Jai Industries — Ahmedabad woodworking & panel-processing machinery (jaiindustries.com; identity inferred)",
+      "country": "IN",
+      "claim_date": "2026-12-19",
+      "title": "Jai Industries on a MeduzaLocker leak site: invoices/e-way bills claim, a DEMO ACCESS preview, no proof shown",
+      "claim": "MeduzaLocker (Bavacai) leak-site card /company/bawayah/, RansomLook post 19 Dec 2026 10:19 UTC (same link posted 18 Dec as 'Sales and Shipping Documentation Archive'): archive of commercial invoices, delivery notes, goods receipt notes, e-way bills, certificates and inter-unit transfer challans. Live card: DEMO stub index; per-company page DEMO ACCESS preview, page 1 of 99, two SQLite log filenames in Marketing/, no file downloaded.",
+      "level": "L1",
+      "verdict": "claim captured — DEMO ACCESS preview, no sample content shown; breach not established",
+      "page": "pages/jai-industries-bavacai.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/jai-industries-bavacai.html",
+      "watch": "data/jai-industries-bavacai-watch.json",
+      "status": "unverified claim · DEMO ACCESS preview · breach not established",
+      "reviewed": "2026-12-19"
+    },
+    {
+      "slug": "emmbros-autocomp-bavacai",
+      "entity": "Emmbros Autocomp Ltd — automotive components manufacturer, Baddi, Himachal Pradesh (emmbros.com)",
+      "country": "IN",
+      "claim_date": "2026-12-19",
+      "title": "Emmbros Autocomp Ltd on a MeduzaLocker leak site: Infor OS docs claim, a DEMO stub, no evidence shown",
+      "claim": "MeduzaLocker (Bavacai) leak-site card /company/bakatae/, RansomLook post 19 Dec 2026 10:19 UTC: technical documentation, configuration files, certificates and API references for Infor OS server components (IDM workflows, MES services, microservices). Live card: DEMO stub on index ($10,000 placeholder), per-company page HTTP 404.",
+      "level": "L1",
+      "verdict": "claim captured — DEMO stub card, per-company 404; breach not established",
+      "page": "pages/emmbros-autocomp-bavacai.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/emmbros-autocomp-bavacai.html",
+      "watch": "data/emmbros-autocomp-bavacai-watch.json",
+      "status": "unverified claim · DEMO stub · breach not established",
+      "reviewed": "2026-12-19"
+    },
+    {
       "slug": "coal-india-naxalites",
       "entity": "Coal India group — Ministry of Coal PSUs (CIL, NCL, ECL, SECL, WCL, MCL, CCL, BCCL, CMPDIL, NEC)",
       "country": "IN",

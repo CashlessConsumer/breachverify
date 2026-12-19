@@ -1,0 +1,15 @@
+{
+  "claim": "Emmbros Autocomp Ltd × MeduzaLocker (Bavacai) claim",
+  "page": "https://breachverify.cashlessconsumer.in/pages/emmbros-autocomp-bavacai.html",
+  "status": "unverified claim · DEMO stub · breach not established",
+  "last_checked_utc": "2026-12-19T13:04:00Z",
+  "last_checked_ist": "2026-12-19 18:34 IST",
+  "entries": [
+    {
+      "utc": "2026-12-19T13:04:00Z",
+      "ist": "2026-12-19 18:34 IST",
+      "status": "baseline",
+      "note": "Baseline set from feed-sweep verification: RansomLook bavacai post 'Emmbros Autocomp Ltd' 2026-12-19 10:19 UTC, link /company/bakatae/; onion index 2026-12-19 12:57 UTC HTTP 200, 97,863 B, 151 cards / 116 DEMO, sha256 f60a6fbebf8a08bba97095a022a9e5f368c6522658c44f7ff2ca4da363d545f2; card on index is DEMO $10000 USD placeholder; per-company page /company/bakatae/ HTTP 404 1,861 B; emmbros.com HTTP 200 53,140 B no breach notice; no official statement or news coverage."
+    }
+  ]
+}

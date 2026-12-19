@@ -80,7 +80,7 @@ Self-hosted GoatCounter on the CyberOpsec `ocitwo` node — a **separate site/da
 from `cyber.cashlessconsumer.in`:
 
 - Dashboard: <https://ocitwo.hen-economy.ts.net/breachverify/> (sign in as `code@srik.me`; password in Zo `Services/goatcounter/admin.pass`)
-- Tracking: `https://ocitwo.hen-economy.ts.net/breachverify/count.js` → `.../breachverify/count`
+- Tracking: `https://stats.cashlessconsumer.in/breachverify/count.js` → `.../breachverify/count` (public Netlify proxy to the Funnel backend)
 - Privacy: cookieless, aggregate-only; collects page path, referrer, country and an in-memory session. Individual pageviews, User-Agent, screen size, region and language are disabled; no IP address or User-Agent is stored. Every page footer discloses this.
 - The snippet and footer disclosure are in `templates/verification-page.html`, so new pages inherit them.
 

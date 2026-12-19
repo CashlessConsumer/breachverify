@@ -71,12 +71,12 @@
       "title": "GSTN on a MeduzaLocker leak site: one line, no data",
       "claim": "MeduzaLocker (Bavacai) leak-site card: 'Data is being prepared for publication.'",
       "level": "L1",
-      "verdict": "breach not established — DEMO stub card",
+      "verdict": "breach not established — DEMO stub card, DEMO ACCESS preview (no samples verified)",
       "page": "pages/gstn-medusalocker.html",
       "url": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
       "watch": "data/gstn-medusalocker-watch.json",
-      "status": "unverified claim · DEMO stub · breach not established",
-      "reviewed": "2026-12-18"
+      "status": "unverified claim · DEMO preview page live (sheet names only, no samples) · breach not established",
+      "reviewed": "2026-12-20"
     },
     {
       "slug": "ssc-mainlandguest",

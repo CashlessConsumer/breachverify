@@ -1,8 +1,146 @@
 {
-  "last_run_utc": "2026-12-18T04:57:00Z",
+  "last_run_utc": "2026-12-19T03:45:00Z",
+  "last_run_ist": "2026-12-19 09:15 IST",
   "seen": [
     "gstn-medusalocker",
-    "coal-india-naxalites"
+    "coal-india-naxalites",
+    "licindia-medusalocker"
   ],
-  "queued": []
+  "queued": [
+    {
+      "slug": "kotak-medusalocker",
+      "entity": "Kotak (kotak.com)",
+      "group": "medusalocker",
+      "claim_date": "2026-12-06",
+      "source": "ransomware.live countryvictims/IN discovered 2026-12-06 22:12 UTC; 'Organization with 474 emails extracted. Domain: kotak.com'; claim_url .../company/basabah/",
+      "note": "Pre-window Indian financial-sector claim; not in claims.json. Queue for a run with capacity."
+    },
+    {
+      "slug": "happenstance-unlimited-education-tempest",
+      "entity": "HAPPENSTANCE + UNLIMITED EDUCATION",
+      "group": "tempest",
+      "claim_date": "2026-12-16",
+      "source": "ransomware.live countryvictims/IN discovered 2026-12-16 07:15 UTC; TMPST-007; 'Indian payment histories held — UPI addresses'",
+      "note": "Pre-window; possible PII sensitivity (UPI addresses) — human review before page."
+    },
+    {
+      "slug": "vakilsearch-tempest",
+      "entity": "VAKILSEARCH (vakilsearch.com)",
+      "group": "tempest",
+      "claim_date": "2026-12-16",
+      "source": "ransomware.live countryvictims/IN discovered 2026-12-16 07:17 UTC; TMPST-009",
+      "note": "Pre-window; legal-services company."
+    },
+    {
+      "slug": "welspun-scarlettgroup",
+      "entity": "Welspun (welspun.com)",
+      "group": "Scarlettgroup",
+      "claim_date": "2026-12-15",
+      "source": "ransomware.live countryvictims/IN discovered 2026-12-15 18:32 UTC",
+      "note": "Pre-window; large Indian conglomerate."
+    },
+    {
+      "slug": "dynamatic-technologies-orova",
+      "entity": "Dynamatic Technologies Limited (dynamatics.com)",
+      "group": "orova",
+      "claim_date": "2026-12-13",
+      "source": "ransomware.live countryvictims/IN discovered 2026-12-13 15:23 UTC",
+      "note": "Pre-window."
+    },
+    {
+      "slug": "kompanero-hyflock",
+      "entity": "Kompanero (kompanero.in)",
+      "group": "hyflock",
+      "claim_date": "2026-12-10",
+      "source": "ransomware.live countryvictims/IN discovered 2026-12-10 04:22 UTC",
+      "note": "Pre-window."
+    },
+    {
+      "slug": "newcon-builders-qilin",
+      "entity": "Newcon Builders (newconbuilders.com)",
+      "group": "qilin",
+      "claim_date": "2026-12-03",
+      "source": "ransomware.live countryvictims/IN discovered 2026-12-03 12:49 UTC",
+      "note": "Pre-window."
+    },
+    {
+      "slug": "bauer-engineering-india-global-secret-group",
+      "entity": "Bauer Engineering India Private (bauer-india.com)",
+      "group": "Global Secret Group",
+      "claim_date": "2026-12-04",
+      "source": "ransomware.live countryvictims/IN discovered 2026-12-04 19:22 UTC",
+      "note": "Pre-window."
+    },
+    {
+      "slug": "tv9-naveena-thegentlemen",
+      "entity": "TV9 Naveena (tv9.com)",
+      "group": "thegentlemen",
+      "claim_date": "2026-12-04",
+      "source": "ransomware.live countryvictims/IN discovered 2026-12-04 19:29 UTC",
+      "note": "Pre-window; media."
+    },
+    {
+      "slug": "real-time-data-services-thegentlemen",
+      "entity": "Real Time Data Services (myrealdata.in)",
+      "group": "thegentlemen",
+      "claim_date": "2026-11-30",
+      "source": "ransomware.live countryvictims/IN discovered 2026-11-30 08:22 UTC",
+      "note": "Pre-window; IT services."
+    },
+    {
+      "slug": "vinitgloves-medusalocker",
+      "entity": "Vinitgloves (vinitgloves.com)",
+      "group": "medusalocker",
+      "claim_date": "2026-11-04",
+      "source": "ransomware.live countryvictims/IN discovered 2026-11-04 22:25 UTC; 'Organization with 1029 emails extracted'",
+      "note": "Pre-window."
+    },
+    {
+      "slug": "praveg-caves-jawai-medusalocker",
+      "entity": "Praveg Caves Jawai (Pali, Rajasthan)",
+      "group": "medusalocker",
+      "claim_date": "2026-09-12",
+      "source": "ransomware.live countryvictims/IN discovered 2026-09-12 09:00 UTC",
+      "note": "Pre-window; hospitality."
+    }
+  ],
+  "candidates": [
+    {
+      "key": "bavacai:jain-electricals:bawafaa",
+      "tracker": "RansomLook group bavacai, post 'Jain Electricals', 2026-12-18 08:05:05 UTC; onion index card /company/bawafaa/ DEMO $10000, per-company page 404; not on ransomware.live (medusalocker) as of 19 Dec",
+      "victim": "Jain Electricals",
+      "group": "bavacai (MeduzaLocker)",
+      "url": "https://www.ransomlook.io/api/group/bavacai",
+      "why_ambiguous": "Card describes 'an Indian electricals business' (GST filings, bank challan receipts, credit memos, Tally exports, Panasonic distributor landing sheets) but gives no domain, city, GSTIN or address; several Indian firms trade as Jain Electricals (Indore, Chennai, Faridabad, Jalandhar, Panipat, Visakhapatnam). Identity unresolved — page would have to say so; leave for human.",
+      "first_seen_utc": "2026-12-18T08:05:05Z"
+    },
+    {
+      "key": "bavacai:indian-client-tax-archive:badamak",
+      "tracker": "RansomLook group bavacai, post 'Indian client tax and financial documents archive', 2026-12-18 08:04:31 UTC; onion index card /company/badamak/ DEMO $10000, per-company page 404",
+      "victim": "unnamed (client tax/financial documents archive)",
+      "group": "bavacai (MeduzaLocker)",
+      "url": "https://www.ransomlook.io/api/group/bavacai",
+      "why_ambiguous": "No named victim: description says a file-server dump of Indian clients' ITR filings, PAN cards, passports, OCI cards, bank passbooks, KYC forms, ROC compliance documents. Likely an accounting/tax firm's file server; possible PII sensitivity — human review before any page.",
+      "first_seen_utc": "2026-12-18T08:04:31Z"
+    },
+    {
+      "key": "bavacai:sales-shipping-archive:bawayah",
+      "tracker": "RansomLook group bavacai, post 'Sales and Shipping Documentation Archive', 2026-12-18 08:05:16 UTC; onion card /company/bawayah/ returns DEMO ACCESS page (p.1 of 99, up to 10 files per folder, 'Marketing/scanner.db-wal')",
+      "victim": "unnamed (sales/shipping documentation archive)",
+      "group": "bavacai (MeduzaLocker)",
+      "url": "https://www.ransomlook.io/api/group/bavacai",
+      "why_ambiguous": "Description references e-way bills and inter-unit transfer challans (Indian GST vocabulary) but names no entity or country; DEMO ACCESS listing only. Not clearly Indian — leave for human.",
+      "first_seen_utc": "2026-12-18T08:05:16Z"
+    },
+    {
+      "key": "netrunner:masked-IN:2026-12-17",
+      "tracker": "ransomware.live recentvictims 2026-12-17 20:46:52 UTC; victim 'U*** F***', country IN, domain u*******.c**, group netrunner, revenue 11M, 'Status: Locked, Exfiltrated'; RansomLook netrunner post 2026-12-17 21:02 UTC",
+      "victim": "U*** F*** (masked)",
+      "group": "netrunner",
+      "url": "https://www.ransomware.live/id/VSoqKiBGKioqQG5ldHJ1bm5lcg==",
+      "why_ambiguous": "Name and domain masked by the tracker ('U*** F***', u*******.c**); country IN; not identifiable to an Indian entity without further evidence. Candidate only.",
+      "first_seen_utc": "2026-12-17T20:46:52Z"
+    }
+  ],
+  "notes": "Daily intake 2026-12-19: published 1 page (licindia-medusalocker). Ransomware.live recentvictims (100 rows) had 2 IN: GSTN (existing) + netrunner masked candidate. RansomLook recent (100 posts, 12-18 08:04 to 12-19 03:17) + bavacai group: LIC India re-post 22:18 UTC (new in-window; published), Jain Electricals 08:05, unnamed Indian client tax archive 08:04, Sales and Shipping archive 08:05 -> candidates. Backlog: ransomware.live countryvictims/IN = 609 records; recent missed Indian claims queued above; many Oct-Nov IN records not enumerated."
 }

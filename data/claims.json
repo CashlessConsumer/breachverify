@@ -1,7 +1,7 @@
 {
   "site": "https://breachverify.cashlessconsumer.in/",
   "owner": "CyberOpsec — CashlessConsumer",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "claims": [
     {
       "slug": "coal-india-naxalites",
@@ -32,6 +32,21 @@
       "watch": "data/gstn-medusalocker-watch.json",
       "status": "unverified claim · DEMO stub · breach not established",
       "reviewed": "2026-12-18"
+    },
+    {
+      "slug": "licindia-medusalocker",
+      "entity": "LIC India — Life Insurance Corporation of India (licindia.com)",
+      "country": "IN",
+      "claim_date": "2026-12-09",
+      "title": "LIC India on a MeduzaLocker leak site: branch-records claim, a DEMO stub, no evidence shown",
+      "claim": "MeduzaLocker (Bavacai) leak-site card \"Licindia\" (licindia.com): branch back-office records — FBP purchase orders, GSTR-1 reconciliation spreadsheets, attendance registers, day books, sundry creditor lists, bank statements. Trackers: ransomware.live 2 Sep 2026; RansomLook 9 Dec 2026, re-posted 18 Dec 2026 (\"banaoah\").",
+      "level": "L1",
+      "verdict": "claim captured — DEMO stub card, breach not established",
+      "page": "pages/licindia-medusalocker.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/licindia-medusalocker.html",
+      "watch": "data/licindia-medusalocker-watch.json",
+      "status": "unverified claim · DEMO stub · breach not established",
+      "reviewed": "2026-12-19"
     }
   ]
 }

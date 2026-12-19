@@ -12,6 +12,19 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## LIC India × MeduzaLocker (Bavacai) — https://breachverify.cashlessconsumer.in/pages/licindia-medusalocker.html
+
+9 Dec 2026 claim: the leak portal branding itself "MeduzaLocker Filestation" listed "Licindia" (licindia.com) — LIC
+India branch back-office records: FBP purchase orders, monthly GST reconciliation spreadsheets (GSTR-1 filings),
+attendance registers, day books, sundry creditor lists, bank statements. RansomLook recorded the bavacai post on 9 Dec
+2026 06:15 UTC and re-posted the same card as "banaoah" on 18 Dec 2026 22:18 UTC; ransomware.live has carried
+"Licindia" since 2 Sep 2026 ("Organization with 9 emails extracted. Domain: licindia.com"). Read over Tor 19 Dec 2026:
+root index HTTP 200, 132 cards / 116 DEMO; the card is NOT on the index; /company/banaoah/ HTTP 200, 1,822 bytes — a
+DEMO stub reading "Data is being prepared for publication." No sample, size, domain or deadline; no LIC, IRDAI,
+CERT-In or PIB statement; no mainstream coverage (Orbitaley, NeuraCyb and Breachsense repeated the claim as
+unverified). licindia.in HTTP 200, no breach notice. Level: L1 captured; "LIC India was breached" not established.
+Hourly watcher log on the page (data/licindia-medusalocker-watch.json).
+
 ## GSTN × MeduzaLocker (Bavacai) — https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html
 
 17 Dec 2026 claim: a leak portal branding itself "MeduzaLocker Filestation" listed "Goods And

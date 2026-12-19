@@ -1,0 +1,15 @@
+{
+  "claim": "LIC India × MeduzaLocker (Bavacai) claim",
+  "page": "https://breachverify.cashlessconsumer.in/pages/licindia-medusalocker.html",
+  "status": "unverified claim · DEMO stub · breach not established",
+  "last_checked_utc": "2026-12-19T03:15:00Z",
+  "last_checked_ist": "2026-12-19 08:45 IST",
+  "entries": [
+    {
+      "utc": "2026-12-19T03:15:00Z",
+      "ist": "2026-12-19 08:45 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: RansomLook bavacai post 'Licindia' 9 Dec 06:15 UTC, re-post 'banaoah' 18 Dec 22:18 UTC; ransomware.live 'Licindia' since 2 Sep 2026 ('Organization with 9 emails extracted. Domain: licindia.com'); onion card /company/banaoah/ HTTP 200, 1,822 B stub 'Data is being prepared for publication', not on the 132-card index (116 DEMO); licindia.in HTTP 200 no breach notice; no LIC/IRDAI/CERT-In statement; coverage only Orbitaley/NeuraCyb/Breachsense and X reposts, all mark it unverified."
+    }
+  ]
+}

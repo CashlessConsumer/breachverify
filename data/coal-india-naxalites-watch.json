@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-19T04:50:00Z",
-  "last_checked_ist": "2026-12-19 10:20 IST",
+  "last_checked_utc": "2026-12-19T05:50:00Z",
+  "last_checked_ist": "2026-12-19 11:20 IST",
   "entries": [
+    {
+      "utc": "2026-12-19T05:50:00Z",
+      "ist": "2026-12-19 11:20 IST",
+      "status": "update",
+      "note": "Update: pacms.coalindia.in no longer resolves — NXDOMAIN at the authoritative coalindia.in nameservers (ns-1088.awsdns-08.org; Cloudflare and Google DoH return NXDOMAIN) from sandbox and India vantage (ocitwo) at 05:50–05:55 UTC; the host served 302 → Oracle APEX sign-in (HTTP 200) at 04:50 UTC. DNS A/CNAME record removed from the coalindia.in zone; no public notice found. Telegram @naxalitescyberforce and backup @naxalitescyberforce1 previews still return the generic \"Telegram: View @…\" page (0 message widgets; control @durov serves 20); no ransomware.live \"naxal*\" group (449) or victim rows for \"coal india\"/\"northern coalfields\"/\"coalfields\", no RansomLook group (676) or search hit; no new official statement, advisory or exchange filing; no new mainstream coverage (The Pioneer piece unchanged, dateModified 13:10:41Z); X chatter only (no official CIL/NCL/Ministry/CERT-In post); coal.gov.in 200, coalindia.in and nclcil.in 403 (baseline)."
+    },
     {
       "utc": "2026-12-19T04:50:00Z",
       "ist": "2026-12-19 10:20 IST",

@@ -1,29 +1,29 @@
 {
   "created_utc": "2026-12-18T09:15:00Z",
   "owner": "CyberOpsec desk — breachverify feed sweep agent",
-  "last_run_utc": "2026-12-20T11:15:00Z",
-  "last_run_ist": "2026-12-20 16:45 IST",
+  "last_run_utc": "2026-12-20T13:00:00Z",
+  "last_run_ist": "2026-12-20 18:30 IST",
   "feeds_checked": [
     {
       "endpoint": "https://api.ransomware.live/v2/recentvictims",
       "http": 200,
       "rows": 100,
       "in_rows": 2,
-      "note": "IN rows unchanged: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked (existing candidate). Newest row 2026-12-20 06:30 UTC Bolttech Syntax (SG) plus MC Real Estate Investments, GoJitsu, ISCKSA, NAZIH GROUP, CIRSA (ES) — non-IN; no new IN rows."
+      "note": "IN rows unchanged: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked domain u*******.c** (existing candidate). Newest row 2026-12-20 06:30 UTC Bolttech (Syntax, SG) — non-IN; no new IN rows."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/recent",
       "http": 200,
       "rows": 100,
       "in_rows": 1,
-      "note": "window 2026-12-18 22:18 to 2026-12-20 03:08 UTC; only India-indicator row: LIC India repost 'banaoah' (existing page). Newest 03:08 UTC Brady (shiba, US) non-IN; no new Indian rows in recent 100 — MeduzaLocker's 200+ victim spree pushed two Indian cards (Iti 18 Dec, Zebu 17 Dec) out of the window; both found via targeted search + Breach House India index and built."
+      "note": "window 2026-12-18 22:18 to 2026-12-20 03:08 UTC (unchanged since previous run); only India-indicator row: LIC India repost 'banaoah' (existing page). Newest 03:08 UTC Brady (shiba, US) non-IN; bavacai batch rows (ven0m CH, 2027 dataleaks, Thermo Group VE etc.) non-IN; no new Indian rows."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/search?q=<entity>",
       "http": 200,
-      "rows": 7,
-      "in_rows": 2,
-      "note": "candidates unchanged: Rang Tatva LLP, BSP Equity Trade Documents, Kailash Trader and Broker, Equity Chartered Accountants Ltd, Praveg (2 duplicate posts); queries 'bavagac'/'Iti' and 'Zebu Share' returned two new Indian MeduzaLocker cards outside the recent window: Iti (/company/bavagac/, 18 Dec) and Zebu Share And Wealth Managements (/company/bawauag/, 17 Dec) — both built as pages; 'Nitin' (/company/bagagac/, personal name) added as candidate."
+      "rows": 17,
+      "in_rows": 7,
+      "note": "candidate queries unchanged: Rang Tatva LLP (/company/babanau/), BSP Equity Trade Documents (/company/batafav/), Kailash Trader and Broker (/company/bagagac/), Equity Chartered Accountants Ltd (/company/baoatah/), Praveg (/company/baqafah/, 2 posts), Nitin (/company/bagagac/) — all existing candidates; no new hits."
     },
     {
       "endpoint": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json",
@@ -40,11 +40,11 @@
       "note": "redirects to /gate — skipped per runbook."
     },
     {
-      "endpoint": "https://breach.house/country/IN (surfaced via news search)",
+      "endpoint": "https://breach.house/country/IN",
       "http": 200,
-      "rows": 0,
-      "in_rows": 2,
-      "note": "India country index showed two new medusalocker DEMO $10000 stub cards not in the recent-100 windows: 'Iti' (18 Dec, India/Telecommunications, /company/bavagac/) and 'Zebu Share And Wealth Managements' (17 Dec, Finance/Legal/Insurance, /company/bawauag/); 'Nitin' (17 Dec, personal name) noted as candidate."
+      "rows": 9,
+      "in_rows": 9,
+      "note": "India index cards: Iti (existing page), GSTN (existing page), Kotak (existing seen), Jain Electricals (existing seen), Emmbros (existing page), Zebu (existing page), Rang Tatva LLP + Kailash Trader + Nitin (existing candidates), J&G Twist UK (non-IN) — no new Indian cards."
     }
   ],
   "seen": [
@@ -125,11 +125,11 @@
       "first_seen_utc": "2026-12-17T13:14:51Z"
     }
   ],
-  "last_result": "2 new pages: iti-medusalocker (L1 captured, ITI Limited identity inferred, MeduzaLocker 'Iti' DEMO stub /company/bavagac/) and zebu-share-wealth-medusalocker (L1 captured, Zebu Share and Wealth Managements, MeduzaLocker DEMO stub /company/bawauag/) — both 17–18 Dec cards fell outside the rolling 100-row feed windows and were found via targeted RansomLook search + Breach House India index; ransomware.live recent 100 rows 2 IN (existing GSTN page; masked netrunner candidate); RansomLook recent 100 rows 1 India-indicator (LIC repost existing); RansomWatch stale; Darkfield gated; onion not re-readable over Tor at check (SOCKS5 host unreachable 9060/9150); no queued claims resolved.",
+  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows (GSTN existing page; masked netrunner existing candidate); RansomLook: 100 rows, 1 India-indicator (LIC repost existing); RansomWatch stale; Darkfield gated; Breach House India index unchanged; candidate searches unchanged; news search skipped per runbook (no new feed rows).",
   "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
   "telegram": {
-    "attempted": true,
-    "sent": true,
-    "note": "One message sent for the two new pages via the single connected Telegram account (recipient 'CashlessConsumer' binding not found; sent without recipient param — connected account logicc)."
+    "attempted": false,
+    "sent": false,
+    "note": "No new verification page this run — no Telegram message."
   }
 }

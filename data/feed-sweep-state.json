@@ -1,8 +1,8 @@
 {
   "created_utc": "2026-12-18T09:15:00Z",
-  "owner": "CyberOpsec desk — breachverify feed sweep agent",
-  "last_run_utc": "2026-12-20T02:58:08Z",
-  "last_run_ist": "2026-12-20 08:28 IST",
+  "owner": "CyberOpsec desk \u2014 breachverify feed sweep agent",
+  "last_run_utc": "2026-12-20T04:56:00Z",
+  "last_run_ist": "2026-12-20 10:26 IST",
   "feeds_checked": [
     {
       "endpoint": "https://api.ransomware.live/v2/recentvictims",
@@ -16,14 +16,14 @@
       "http": 200,
       "rows": 100,
       "in_rows": 6,
-      "note": "window 2026-12-18 22:18 to 2026-12-20 03:08 UTC; all Indian/India-indicator rows existing: LIC India repost 'banaoah' (page), Praveg (seen), Jai Industries 10:19 UTC /company/bawayah/ (page), Emmbros Autocomp Ltd 10:19 UTC /company/bakatae/ (page), Kailash Trader and Broker 11:18 UTC /company/bagagac/ (candidate), Equity Chartered Accountants Ltd /company/baoatah/ (candidate). Code-titled bavacai batch (bahakai, balagai, banarai, barafai, etc.) verified non-IN (Israel, Tanzania, Italy/Bulgaria, Brazil, Morocco, Colombia, UK, Venezuela, Czechia, Spain, Thailand, US). Newest 2026-12-20 03:08 UTC post Brady (shiba, US) non-IN; 00:11 UTC batch (ven0m Swiss, sanguis, qilin FR, 2027 dataleaks UK/IQVIA/Chiomenti) non-IN."
+      "note": "window 2026-12-18 22:18 to 2026-12-20 03:08 UTC; all Indian/India-indicator rows existing: LIC India repost 'banaoah' (page), Praveg /company/baqafah/ (seen), Jai Industries /company/bawayah/ (page), Emmbros Autocomp Ltd /company/bakatae/ (page), Kailash Trader and Broker /company/bagagac/ (candidate), Equity Chartered Accountants Ltd /company/baoatah/ (candidate). Same 100-row window as last sweep; newest 2026-12-20 03:08 UTC post Brady (shiba, US) non-IN; no new posts."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/search?q=<entity>",
       "http": 200,
       "rows": 6,
       "in_rows": 0,
-      "note": "checked candidates: Rang Tatva LLP, BSP Equity Trade Documents, Kailash Trader and Broker, Equity Chartered Accountants Ltd, Praveg — unchanged single/duplicate posts, no new Indian indicator."
+      "note": "checked candidates: Rang Tatva LLP, BSP Equity Trade Documents, Kailash Trader and Broker, Equity Chartered Accountants Ltd, Praveg \u2014 unchanged single/duplicate posts, no new Indian indicator."
     },
     {
       "endpoint": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json",
@@ -37,14 +37,14 @@
       "http": 307,
       "rows": 0,
       "in_rows": 0,
-      "note": "redirects to /gate — skipped per runbook."
+      "note": "redirects to /gate \u2014 skipped per runbook."
     },
     {
       "endpoint": "Zo web_search (news, time_range=day)",
       "http": null,
-      "rows": 0,
+      "rows": 20,
       "in_rows": 0,
-      "note": "skipped per runbook — feeds yielded no new rows."
+      "note": "'India ransomware leak' and 'India data breach claimed' \u2014 results were existing SSC coverage/Instagram repost and non-IN items (Chiomenti IT, Deloitte US, Kmart/Aldi AU, DraftKings US); no new Indian claim."
     }
   ],
   "seen": [
@@ -89,7 +89,7 @@
       "victim": "unnamed (BSP equity trade documents)",
       "group": "bavacai (MeduzaLocker)",
       "url": "https://www.ransomlook.io/api/group/bavacai",
-      "why_ambiguous": "Description mentions BhavCopy NSE cash market files, approved securities lists, deal histories and BSP settlement account statements (Indian-market vocabulary) but names no client/broker or country; likely an Indian brokerage's archive — leave for human.",
+      "why_ambiguous": "Description mentions BhavCopy NSE cash market files, approved securities lists, deal histories and BSP settlement account statements (Indian-market vocabulary) but names no client/broker or country; likely an Indian brokerage's archive \u2014 leave for human.",
       "first_seen_utc": "2026-12-18T08:05:24Z"
     },
     {
@@ -107,15 +107,15 @@
       "victim": "Equity Chartered Accountants Ltd",
       "group": "bavacai (MeduzaLocker)",
       "url": "https://www.ransomlook.io/api/search?q=Equity%20Chartered",
-      "why_ambiguous": "Name suggests a chartered accountancy firm (could be Indian; a similarly named UK firm EQ Chartered Accountants was claimed by Qilin in 2024) but the card's only identifier is domain lawter.com — US chemical company Lawter Inc (Harima Chemicals Group, tiny India presence). No Indian domain, city, GSTIN or other Indian identifier; title/domain mismatch. Leave for human.",
+      "why_ambiguous": "Name suggests a chartered accountancy firm (could be Indian; a similarly named UK firm EQ Chartered Accountants was claimed by Qilin in 2024) but the card's only identifier is domain lawter.com \u2014 US chemical company Lawter Inc (Harima Chemicals Group, tiny India presence). No Indian domain, city, GSTIN or other Indian identifier; title/domain mismatch. Leave for human.",
       "first_seen_utc": "2026-12-19T11:18:38Z"
     }
   ],
-  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, 6 India-indicator rows all existing (LIC repost, Praveg, Jai Industries, Emmbros, Kailash Trader candidate, Equity Chartered candidate), newest 03:08 UTC Brady (US) non-IN; RansomWatch stale; Darkfield gated; candidate searches unchanged; news search skipped per runbook; no pages, no queue changes.",
-  "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
+  "last_result": "no new Indian claims \u2014 ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, 6 India-indicator rows all existing (LIC repost, Praveg, Jai Industries, Emmbros, Kailash Trader candidate, Equity Chartered candidate), same window newest 03:08 UTC Brady (US) non-IN; RansomWatch stale; Darkfield gated; candidate searches unchanged; news search surfaced existing/non-IN only; no pages, no queue changes.",
+  "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) \u2014 also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
   "telegram": {
     "attempted": false,
     "sent": false,
-    "note": "No new verification page this run — no Telegram message sent per runbook."
+    "note": "No new verification page this run \u2014 no Telegram message sent per runbook."
   }
 }

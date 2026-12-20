@@ -1,29 +1,29 @@
 {
   "created_utc": "2026-12-18T09:15:00Z",
   "owner": "CyberOpsec desk — breachverify feed sweep agent",
-  "last_run_utc": "2026-12-19T22:55:25Z",
-  "last_run_ist": "2026-12-20 04:25 IST",
+  "last_run_utc": "2026-12-20T00:56:59Z",
+  "last_run_ist": "2026-12-20 06:26 IST",
   "feeds_checked": [
     {
       "endpoint": "https://api.ransomware.live/v2/recentvictims",
       "http": 200,
       "rows": 100,
       "in_rows": 2,
-      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked (existing candidate). Newest row 2026-12-19 15:13 UTC 'Cens' (CH/ven0m) non-IN; window unchanged since prior run, no new IN rows."
+      "note": "IN rows: 'Goods And Services Network Gstn' (medusalocker, existing page) and netrunner 'U*** F***' masked (existing candidate). Newest row 2026-12-19 20:36 UTC 'JMCO Full Festivals' (CH/ven0m) non-IN; no new IN rows."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/recent",
       "http": 200,
       "rows": 100,
       "in_rows": 5,
-      "note": "window unchanged 2026-12-18 22:18 to 2026-12-19 16:20 UTC; same 5 Indian/India-indicator rows as prior run, all existing: LIC India repost 'banaoah' (page), Praveg (seen), Jai Industries 10:19 UTC /company/bawayah/ (page), Emmbros Autocomp Ltd 10:19 UTC /company/bakatae/ (page), Kailash Trader and Broker 11:18 UTC /company/bagagac/ (candidate). Thermo Group, C.A. matched 'income tax' but is Venezuelan (C.A.), non-IN. Rest of bavacai batch and other groups non-IN."
+      "note": "window 2026-12-18 22:18 to 2026-12-20 00:11 UTC; all Indian/India-indicator rows existing: LIC India repost 'banaoah' (page), Praveg (seen), Jai Industries 10:19 UTC /company/bawayah/ (page), Emmbros Autocomp Ltd 10:19 UTC /company/bakatae/ (page), Kailash Trader and Broker 11:18 UTC /company/bagagac/ (candidate). Also in window: Equity Chartered Accountants Ltd (existing candidate). Thermo Group, C.A. (Venezuelan, income-tax text) and BTEE Airport Leak (Swiss) non-IN keyword hits. Newest 2026-12-20 00:11 UTC posts (ven0m Swiss, sanguis Spain, qilin FR, 2027 dataleaks UK/IQVIA/Chiomenti) non-IN."
     },
     {
       "endpoint": "https://www.ransomlook.io/api/search?q=<entity>",
       "http": 200,
-      "rows": 4,
+      "rows": 5,
       "in_rows": 0,
-      "note": "checked candidates: Rang Tatva LLP, BSP Equity Trade Documents, Kailash Trader and Broker, Equity Chartered Accountants Ltd unchanged (single 2026-12-18/19 posts); no new Indian indicator."
+      "note": "checked candidates: Rang Tatva LLP, BSP Equity Trade Documents, Kailash Trader and Broker, Equity Chartered Accountants Ltd, Praveg — unchanged single/duplicate posts, no new Indian indicator."
     },
     {
       "endpoint": "https://raw.githubusercontent.com/joshhighet/ransomwatch/main/posts.json",
@@ -111,7 +111,7 @@
       "first_seen_utc": "2026-12-19T11:18:38Z"
     }
   ],
-  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, 5 Indian/India-indicator rows all existing (LIC repost, Praveg, Jai Industries, Emmbros; Kailash Trader and Broker candidate), window unchanged since prior run; RansomWatch stale; Darkfield gated; candidate searches unchanged; news search skipped per runbook; no pages, no queue changes.",
+  "last_result": "no new Indian claims — ransomware.live: 100 rows, 2 IN rows all existing (GSTN page; masked netrunner candidate); RansomLook: 100 rows, 5 Indian/India-indicator rows all existing (LIC repost, Praveg, Jai Industries, Emmbros; Kailash Trader and Broker candidate), newest 00:11 UTC posts non-IN; RansomWatch stale; Darkfield gated; candidate searches unchanged; news search skipped per runbook; no pages, no queue changes.",
   "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
   "telegram": {
     "attempted": false,

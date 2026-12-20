@@ -1,10 +1,16 @@
 {
-  "last_run_utc": "2026-12-19T03:45:00Z",
-  "last_run_ist": "2026-12-19 09:15 IST",
+  "last_run_utc": "2026-12-20T03:32:00Z",
+  "last_run_ist": "2026-12-20 09:02 IST",
   "seen": [
     "gstn-medusalocker",
     "coal-india-naxalites",
-    "licindia-medusalocker"
+    "licindia-medusalocker",
+    "bank-of-maharashtra-cyber-disclosure",
+    "jai-industries-bavacai",
+    "emmbros-autocomp-bavacai",
+    "ssc-mainlandguest",
+    "wockhardt-ransomware",
+    "bank-of-india-kenya-app"
   ],
   "queued": [
     {
@@ -140,7 +146,16 @@
       "url": "https://www.ransomware.live/id/VSoqKiBGKioqQG5ldHJ1bm5lcg==",
       "why_ambiguous": "Name and domain masked by the tracker ('U*** F***', u*******.c**); country IN; not identifiable to an Indian entity without further evidence. Candidate only.",
       "first_seen_utc": "2026-12-17T20:46:52Z"
+    },
+    {
+      "key": "bank-of-maharashtra-cyber-disclosure:update-2026-12-19",
+      "tracker": "Pune City Police Cyber Crime Cell FIR + media, 19 Dec 2026: Rs 92.54 crore siphoned from Bank of Maharashtra corporate accounts between 14–17 Dec 2026 via alleged weaknesses in the bank's internet banking platform — ~Rs 3.5 cr from a BCCI-linked account, ~Rs 88 cr from the Chief Minister Gram Sadak Yojana account (Pune Police Commissioner Amitesh Kumar); reported by ET, India Today, NDTV Profit, mid-day (19 Dec 2026); @TimesNow post 2134476380138074602.",
+      "victim": "Bank of Maharashtra (EXISTING page — not a new slug)",
+      "group": "n/a — police-reported cyber fraud, not a leak-site claim",
+      "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19",
+      "why_ambiguous": "Update to the existing L4 page pages/bank-of-maharashtra-cyber-disclosure.html (published 19 Dec, verdict 'incident confirmed by entity — scope not disclosed; data breach not established'). If the police account holds, the incident may be unauthorised fund transfers via internet banking rather than/in addition to a data breach; the page and its watch log would need human-reviewed revision (dateModified bump). High public interest — flagged in Telegram for human review.",
+      "first_seen_utc": "2026-12-19T18:30:00Z"
     }
   ],
-  "notes": "Daily intake 2026-12-19: published 1 page (licindia-medusalocker). Ransomware.live recentvictims (100 rows) had 2 IN: GSTN (existing) + netrunner masked candidate. RansomLook recent (100 posts, 12-18 08:04 to 12-19 03:17) + bavacai group: LIC India re-post 22:18 UTC (new in-window; published), Jain Electricals 08:05, unnamed Indian client tax archive 08:04, Sales and Shipping archive 08:05 -> candidates. Backlog: ransomware.live countryvictims/IN = 609 records; recent missed Indian claims queued above; many Oct-Nov IN records not enumerated."
+  "notes": "Daily intake 2026-12-20: published 2 pages — wockhardt-ransomware (L4, Wockhardt Ltd Reg 30 filing 7 Dec 2026, BSE PDF sha256 f5fb98f0…) and bank-of-india-kenya-app (L4, Bank of India Reg 30 disclosure 19 Dec 2026, Kenya mobile app unauthorised access attempt). Found via web_search + x_search; the 02:58 UTC feed sweep had already covered the leak-site feeds. ransomware.live recentvictims 100 rows / 2 IN (GSTN existing page + masked netrunner candidate); countryvictims/IN newest 2026-12-17; RansomLook recent 100 rows (18 Dec 22:18 → 20 Dec 03:08 UTC) had no new Indian rows (Kailash Trader and Broker, Equity Chartered Accountants remain candidates in feed-sweep-state.json). New candidate added: Bank of Maharashtra Rs 92.54 crore police-reported cyber fraud (19 Dec) — an update to the existing page, flagged for human review in Telegram. Backlog queued (12 pre-window claims) unchanged."
 }

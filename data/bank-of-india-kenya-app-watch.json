@@ -1,0 +1,15 @@
+{
+  "claim": "Bank of India × Kenya mobile app unauthorised access disclosure (SEBI LODR Reg 30)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-india-kenya-app.html",
+  "status": "incident confirmed by entity · scope not disclosed · breach not established",
+  "last_checked_utc": "2026-12-20T03:20:00Z",
+  "last_checked_ist": "2026-12-20 08:50 IST",
+  "entries": [
+    {
+      "utc": "2026-12-20T03:20:00Z",
+      "ist": "2026-12-20 08:50 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: Bank of India Reg 30 disclosure dated 19 Dec 2026 (signed Usha Ramsinghani, Company Secretary, as ET Legal World names her) — unauthorised access attempt on its mobile application in Kenya, hosted on third-party cloud infrastructure and connected to the bank's dedicated and separate IT infrastructure; 'its operation has been temporarily suspended and necessary investigation has been initiated ... we have put on hold CBS operations of Kenya Center' as a precaution; no material impact on domestic operations, financial performance or business continuity; no nature/extent, data-impact statement, cause, attribution, detection time or restoration timeline; filing PDF not retrieved (quotes from ET Legal World and NDTV Profit, 19 Dec); bankofindia.bank.in GET HTTP 403 (bot protection); no ransomware.live/RansomLook listing on 20 Dec 2026; no CERT-In advisory or customer notice found."
+    }
+  ]
+}

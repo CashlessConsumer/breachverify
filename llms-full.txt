@@ -28,6 +28,41 @@ no CERT-In advisory naming the bank; one tweet reply says "Facing logging issues
 anecdote). Level: L4 corroborated by the entity (with L5 reporting); incident confirmed, data breach
 not established. Hourly watcher log on the page (data/bank-of-maharashtra-cyber-disclosure-watch.json).
 
+## Bank of India × Kenya mobile app unauthorised access disclosure (SEBI LODR Reg 30) — https://breachverify.cashlessconsumer.in/pages/bank-of-india-kenya-app.html
+
+19 Dec 2026: Bank of India disclosed to BSE and NSE, under SEBI LODR Regulation 30, an
+unauthorised access attempt on its mobile banking application in Kenya, hosted on third-party
+cloud infrastructure and connected to the bank's dedicated and separate IT infrastructure. Filing
+dated 19 Dec 2026, signed by Usha Ramsinghani, Company Secretary (as ET Legal World names her;
+PDF not directly retrieved — text as quoted by ET Legal World, 19 Dec 2026): "Upon detection of
+this, its operation has been temporarily suspended and necessary investigation has been
+initiated. As a matter of abundant precaution, we have put on hold CBS operations of Kenya
+Center." The bank said the incident had no material impact on domestic operations, financial
+performance or business continuity, and that core business functions continued normally. No
+nature or extent, timing, data-impact statement, attribution or restoration timeline given.
+Reported by ET Legal World and NDTV Profit on 19 Dec 2026. Checks 20 Dec 2026: ransomware.live
+and RansomLook no Bank of India listing; bankofindia.bank.in / .co.in HTTP 403 to a plain GET
+(bot protection, notice not tested); no CERT-In advisory found. Level: L4 corroborated by the
+entity (with L5 reporting); incident confirmed, data breach not established. Hourly watcher log
+on the page (data/bank-of-india-kenya-app-watch.json).
+
+## Wockhardt × ransomware attack disclosure (SEBI LODR Reg 30) — https://breachverify.cashlessconsumer.in/pages/wockhardt-ransomware.html
+
+7 Dec 2026: Wockhardt Limited filed a Regulation 30 disclosure with BSE (532300) and NSE
+(WOCKPHARMA), letter WOCK/SEC/PIT/2026-27/050, dated 7 Dec 2026, digitally signed 17:43:31 IST
+by Rashmi Mamtura, Company Secretary; BSE PDF 488,842 bytes, sha256
+f5fb98f00e42b8aedec505f201cf6c7d77d7f4fceb5cd1ffae4248e38a2355eb. Text: "the Company has identified
+a cybersecurity incident involving a ransomware attack"; response protocols initiated,
+containment and restoration of affected systems with cybersecurity experts, business continuity
+focus. No systems, attack or detection date, cause, data-impact statement, record count, ransom
+demand, attribution, restoration timeline or CERT-In report given. Reported by Business Standard
+(15 Dec 2026), Medical Dialogues (19 Dec 2026), UpGuard (8 Dec) and Kopexa; an 18 Dec follow-up
+letter (incident-awareness date) was reported by @myAlerts_in but not directly retrieved. Checks
+20 Dec 2026: ransomware.live searchvictims and RansomLook search "wockhardt" no victims/posts;
+wockhardt.com HTTP 200 no breach notice; no CERT-In advisory found. Level: L4 corroborated by
+the entity (with L5 reporting); ransomware incident confirmed, data breach not established.
+Hourly watcher log on the page (data/wockhardt-ransomware-watch.json).
+
 ## Jai Industries × MeduzaLocker (Bavacai) — https://breachverify.cashlessconsumer.in/pages/jai-industries-bavacai.html
 
 19 Dec 2026 claim: the leak portal “MeduzaLocker Filestation” listed “Jai Industries”, which RansomLook

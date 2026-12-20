@@ -1,0 +1,15 @@
+{
+  "claim": "Wockhardt × ransomware attack disclosure (SEBI LODR Reg 30)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/wockhardt-ransomware.html",
+  "status": "incident confirmed by entity · scope not disclosed · breach not established",
+  "last_checked_utc": "2026-12-20T03:20:00Z",
+  "last_checked_ist": "2026-12-20 08:50 IST",
+  "entries": [
+    {
+      "utc": "2026-12-20T03:20:00Z",
+      "ist": "2026-12-20 08:50 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: Wockhardt Reg 30 filing WOCK/SEC/PIT/2026-27/050 dated 7 Dec 2026, digitally signed 17:43:31 IST (Rashmi Mamtura, Company Secretary), BSE PDF 488,842 B, sha256 f5fb98f00e42b8aedec505f201cf6c7d77d7f4fceb5cd1ffae4248e38a2355eb — 'cybersecurity incident involving a ransomware attack'; response protocols initiated, containment and restoration with external experts, business continuity focus; no systems, attack/detection date, cause, data-impact statement, record count, ransom demand, attribution, restoration timeline or CERT-In report; 18 Dec follow-up letter reported by @myAlerts_in not directly retrieved; no ransomware.live/RansomLook listing on 20 Dec 2026; wockhardt.com HTTP 200 (237,304 B) no breach notice; Business Standard 15 Dec, Medical Dialogues 19 Dec."
+    }
+  ]
+}

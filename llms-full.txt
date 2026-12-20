@@ -12,6 +12,41 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## ITI Limited × MeduzaLocker ("Iti") stub card — https://breachverify.cashlessconsumer.in/pages/iti-medusalocker.html
+
+18 Dec 2026: the MeduzaLocker ("Bavacai") leak portal listed "Iti" — ransomware.live victim
+page SXRpQG1lZHVzYWxvY2tlcg records discovery 18 Dec 2026 01:10 UTC, estimated attack date
+18 Dec 2026, sector Government & Defense, claim text "Data is being prepared for publication.";
+RansomLook bavacai post "bavagac" discovered 18 Dec 2026 22:18:18 UTC, link /company/bavagac/,
+misp_uuid 9bb01288-af86-565c-9788-fbe88bfc7318. Breach House's India index lists "Iti"
+(medusalocker, Telecommunications, country India, 101-1000 employees) with DEMO badge,
+$10000 USD placeholder and the same one-line text; ThreatCluster records it still listed
+20 Dec 2026 00:59 UTC. The onion card /company/bavagac/ was not re-read directly over Tor at
+check time (SOCKS5 connection failed on ports 9060 and 9150). Identity as ITI Limited —
+Government of India telecom PSU under the Department of Telecommunications, ITI Bhavan,
+Dooravaninagar, Bengaluru 560016 (itiltd.in; CIN L32202KA1950GOI000640) — is inferred from the
+card name and sector tags; the card gives no domain or city. itiltd.in timed out from the Zo
+vantage; web search shows the official site, no breach notice reported. No ITI Limited,
+Department of Telecommunications or CERT-In statement; no news coverage. Level: L1 captured;
+DEMO stub, breach not established. Hourly watcher log on the page
+(data/iti-medusalocker-watch.json).
+
+## Zebu Share and Wealth Managements × MeduzaLocker stub card — https://breachverify.cashlessconsumer.in/pages/zebu-share-wealth-medusalocker.html
+
+17 Dec 2026: RansomLook's bavacai (MeduzaLocker) feed records a post titled "Zebu Share And
+Wealth Managements", discovered 17 Dec 2026 13:14:14 UTC, link /company/bawauag/, misp_uuid
+d8424ef2-d05f-525a-8ba8-703cb05aa71e, description "Data is being prepared for publication."
+Breach House's India index lists the same card (medusalocker, Finance / Legal / Insurance,
+country India, 17 Dec 2026, DEMO $10000 USD, onion link /company/bawauag/). The onion card was
+not re-read directly over Tor at check time (SOCKS5 connection failed on ports 9060 and 9150).
+The name matches Zebu Share and Wealth Managements Pvt Ltd — discount stock broker, registered
+office Erode and headquarters Chennai, Tamil Nadu; CIN U67120TZ2013PTC019704; SEBI
+INZ000174634; zebuetrade.com. Public site zebuetrade.com returned HTTP 200 (7,681 bytes, title
+"Discount Stock Broker India - Trade Smart with Zebu | Zebu") with no breach notice visible.
+No Zebu, SEBI or CERT-In statement; no news coverage. Level: L1 captured; DEMO stub, breach
+not established. Hourly watcher log on the page
+(data/zebu-share-wealth-medusalocker-watch.json).
+
 ## Bank of Maharashtra × cyber security incident disclosure (SEBI LODR Reg 30) — https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html
 
 19 Dec 2026: Bank of Maharashtra filed a Regulation 30 disclosure with BSE and NSE, letter

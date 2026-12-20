@@ -4,6 +4,36 @@
   "updated": "2026-12-20",
   "claims": [
     {
+      "slug": "iti-medusalocker",
+      "entity": "ITI Limited — Government of India telecom PSU, Bengaluru (itiltd.in; identity inferred)",
+      "country": "IN",
+      "claim_date": "2026-12-18",
+      "title": "ITI Limited on a MeduzaLocker leak site: 'Iti' stub card, no data or proof shown",
+      "claim": "MeduzaLocker (Bavacai) leak-site card “Iti” at /company/bavagac/: DEMO stub, $10,000 USD placeholder, “Data is being prepared for publication.” ransomware.live victim page discovered 18 Dec 2026 01:10 UTC, sector Government & Defense; RansomLook bavacai post “bavagac” 18 Dec 2026 22:18 UTC (misp_uuid 9bb01288-af86-565c-9788-fbe88bfc7318); Breach House India index: Telecommunications, country India, 101–1000 employees. Onion card not re-read over Tor at check (SOCKS5 host unreachable on 9060/9150); match to ITI Limited inferred from name and sector; no sample, size, domain, deadline, official statement or news coverage.",
+      "level": "L1",
+      "verdict": "claim captured — DEMO stub card, no data shown; breach not established",
+      "page": "pages/iti-medusalocker.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/iti-medusalocker.html",
+      "watch": "data/iti-medusalocker-watch.json",
+      "status": "unverified claim · DEMO stub · breach not established",
+      "reviewed": "2026-12-20"
+    },
+    {
+      "slug": "zebu-share-wealth-medusalocker",
+      "entity": "Zebu Share and Wealth Managements — discount broker, Chennai/Erode, Tamil Nadu (zebuetrade.com)",
+      "country": "IN",
+      "claim_date": "2026-12-17",
+      "title": "Zebu Share and Wealth Managements on a MeduzaLocker leak site: a stub card, no evidence shown",
+      "claim": "MeduzaLocker (Bavacai) leak-site card “Zebu Share And Wealth Managements” at /company/bawauag/: DEMO stub, $10,000 USD placeholder, “Data is being prepared for publication.” RansomLook bavacai post 17 Dec 2026 13:14:14 UTC (misp_uuid d8424ef2-d05f-525a-8ba8-703cb05aa71e); Breach House India index: Finance / Legal / Insurance, country India, 17 Dec 2026. Onion card not re-read over Tor at check (SOCKS5 host unreachable on 9060/9150); zebuetrade.com HTTP 200 no breach notice; no sample, size, deadline, official statement or news coverage.",
+      "level": "L1",
+      "verdict": "claim captured — DEMO stub card, no data shown; breach not established",
+      "page": "pages/zebu-share-wealth-medusalocker.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/zebu-share-wealth-medusalocker.html",
+      "watch": "data/zebu-share-wealth-medusalocker-watch.json",
+      "status": "unverified claim · DEMO stub · breach not established",
+      "reviewed": "2026-12-20"
+    },
+    {
       "slug": "bank-of-maharashtra-cyber-disclosure",
       "entity": "Bank of Maharashtra — public-sector bank, Pune (BSE 532525 · NSE MAHABANK; bankofmaharashtra.bank.in)",
       "country": "IN",

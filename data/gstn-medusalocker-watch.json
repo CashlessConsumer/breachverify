@@ -1,10 +1,16 @@
 {
   "claim": "GSTN × MeduzaLocker (Bavacai) leak-site claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
-  "status": "unverified claim · DEMO preview; 2 samples opened (1 taxpayer, source not shown) · breach not established",
-  "last_checked_utc": "2026-12-20T08:21:00Z",
-  "last_checked_ist": "2026-12-20 13:51 IST",
+  "status": "unverified claim · 10 preview files opened (several taxpayers, source not shown) · breach not established",
+  "last_checked_utc": "2026-12-20T08:32:45Z",
+  "last_checked_ist": "2026-12-20 14:02 IST",
   "entries": [
+    {
+      "utc": "2026-12-20T08:32:45Z",
+      "ist": "2026-12-20 14:02 IST",
+      "status": "update",
+      "note": "Desk check: all 10 preview files downloaded over Tor and opened read-only. They are GST offline-utility workbooks: 7 GSTR-1, 1 GSTR-2, 2 GSTR-3B, from several taxpayers (at least four GSTR-1 invoice-series families; Sep-2023 GSTR-1 does not reconcile to the Sep-2023 GSTR-3B). Eight record local paths under a desktop filing-software folder (…\\SoftTrade\\Data\\<n>\\eReturn\\); client codes 001/003/005/010; GSTR-1 workbooks share one Microsoft 365 sensitivity-label site id. Totals and 5% tax arithmetic internally consistent. No GSTN/PIB/CERT-In statement; leak-site pages unchanged."
+    },
     {
       "utc": "2026-12-20T08:21:00Z",
       "ist": "2026-12-20 13:51 IST",

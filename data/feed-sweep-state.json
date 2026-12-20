@@ -128,8 +128,8 @@
   "last_result": "2 new pages: iti-medusalocker (L1 captured, ITI Limited identity inferred, MeduzaLocker 'Iti' DEMO stub /company/bavagac/) and zebu-share-wealth-medusalocker (L1 captured, Zebu Share and Wealth Managements, MeduzaLocker DEMO stub /company/bawauag/) — both 17–18 Dec cards fell outside the rolling 100-row feed windows and were found via targeted RansomLook search + Breach House India index; ransomware.live recent 100 rows 2 IN (existing GSTN page; masked netrunner candidate); RansomLook recent 100 rows 1 India-indicator (LIC repost existing); RansomWatch stale; Darkfield gated; onion not re-readable over Tor at check (SOCKS5 host unreachable 9060/9150); no queued claims resolved.",
   "notes": "State for the 2-hourly India ransomware-feed sweep (free public APIs: ransomware.live v2, RansomLook, RansomWatch, news). seen[] holds handled claim keys (slug or tracker claim_url) — also dedupe against data/claims.json and data/intake-state.json seen[]. queued[] holds Indian claims awaiting a verification page. candidates[] holds ambiguous leads for a human.",
   "telegram": {
-    "attempted": false,
-    "sent": false,
-    "note": "Pending send of one message covering both new pages."
+    "attempted": true,
+    "sent": true,
+    "note": "One message sent for the two new pages via the single connected Telegram account (recipient 'CashlessConsumer' binding not found; sent without recipient param — connected account logicc)."
   }
 }

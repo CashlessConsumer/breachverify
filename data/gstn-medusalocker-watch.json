@@ -2,9 +2,15 @@
   "claim": "GSTN × MeduzaLocker (Bavacai) leak-site claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
   "status": "unverified claim · 10 preview files opened (several taxpayers, source not shown) · breach not established",
-  "last_checked_utc": "2026-12-20T09:21:00Z",
-  "last_checked_ist": "2026-12-20 14:51 IST",
+  "last_checked_utc": "2026-12-20T10:29:00Z",
+  "last_checked_ist": "2026-12-20 15:59 IST",
   "entries": [
+    {
+      "utc": "2026-12-20T10:29:00Z",
+      "ist": "2026-12-20 15:59 IST",
+      "status": "no change",
+      "note": "Trackers unchanged (ransomware.live: description \"Data is being prepared for publication.\", data_size null; RansomLook: group bavacai, same post_title/link/screen); onion DLS unreachable over Tor this hour — SOCKS5 'host unreachable' (code 4) on both tor ports 9060/9150 across 5 attempts while other .onion sites loaded fine, card and /company/basaxae/ not re-checked; gst.gov.in HTTP 200 (50,779 B) no breach notice; gstn.org.in 200; no GSTN/PIB/CERT-In/MoF statement, no news-outlet coverage (web news search returned company profiles and unrelated items only; X search no GSTN/MedusaLocker official posts)."
+    },
     {
       "utc": "2026-12-20T09:21:00Z",
       "ist": "2026-12-20 14:51 IST",

@@ -1,7 +1,7 @@
 {
   "site": "https://breachverify.cashlessconsumer.in/",
   "owner": "CyberOpsec — CashlessConsumer",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "claims": [
     {
       "slug": "bank-of-maharashtra-cyber-disclosure",
@@ -71,11 +71,11 @@
       "title": "GSTN on a MeduzaLocker leak site: one line, no data",
       "claim": "MeduzaLocker (Bavacai) leak-site card: 'Data is being prepared for publication.'",
       "level": "L1",
-      "verdict": "breach not established — DEMO stub card, DEMO ACCESS preview (no samples verified)",
+      "verdict": "breach not established — DEMO stub card; DEMO ACCESS preview lists 10 of 99 names; two GSTR-3B files opened are genuine returns for one taxpayer (source not shown)",
       "page": "pages/gstn-medusalocker.html",
       "url": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
       "watch": "data/gstn-medusalocker-watch.json",
-      "status": "unverified claim · DEMO preview page live (sheet names only, no samples) · breach not established",
+      "status": "unverified claim · 2 samples opened (1 taxpayer, source not shown) · breach not established",
       "reviewed": "2026-12-20"
     },
     {

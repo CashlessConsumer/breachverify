@@ -1,10 +1,16 @@
 {
   "claim": "GSTN × MeduzaLocker (Bavacai) leak-site claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
-  "status": "unverified claim · DEMO preview page live (sheet names only, no samples) · breach not established",
-  "last_checked_utc": "2026-12-20T00:23:00Z",
-  "last_checked_ist": "2026-12-20 05:53 IST",
+  "status": "unverified claim · DEMO preview; 2 samples opened (1 taxpayer, source not shown) · breach not established",
+  "last_checked_utc": "2026-12-20T00:40:00Z",
+  "last_checked_ist": "2026-12-20 06:10 IST",
   "entries": [
+    {
+      "utc": "2026-12-20T00:55:00Z",
+      "ist": "2026-12-20 06:25 IST",
+      "status": "update",
+      "note": "SAMPLE CHECK: two of the ten DEMO-list files downloaded over Tor (GET only) and opened read-only: -323_GSTR3b-Dec-2023.xlsx_001d8ed88fdf (49,066 B, sha256 997e3608ccc36d76aafc6fb7efcb4b79f3b0bf81005e2743529c932154235463) and -323_GSTR3b-Sep-2023.xlsx_efb003309a02 (49,047 B, sha256 8476e6e8d4ce5232f583061049a5afeb5a70796507a6899990b8166facf3dd25). Both are genuine GST offline-utility GSTR-3B workbooks for ONE taxpayer (same GSTIN, Dec 2023 + Sep 2023; GSTIN masked on page). Metadata: creator and last-modified-by are named individuals; external link to a local Outlook temp copy of GSTR_3B_Excel_Workbook_Utility_V2.7_PY.xlsm; Azure Information Protection label 'Internal'. Read: real taxpayer return data in the preview, but one taxpayer's returns are not a GSTN system breach. Also: listing page 2 (/company/basaxae/files?page=2&page_size=100) returns the identical 10 file names ('Page 2 of 99') -> the 99 count is a template constant. No GSTN/PIB/CERT-In/MoF statement, no media coverage (checked to 00:55 UTC)."
+    },
     {
       "utc": "2026-12-20T00:23:00Z",
       "ist": "2026-12-20 05:53 IST",

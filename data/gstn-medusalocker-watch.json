@@ -9,7 +9,7 @@
       "utc": "2026-12-21T10:30:00Z",
       "ist": "2026-12-21 16:00 IST",
       "status": "no change",
-      "note": "No change: ransomware.live + RansomLook still list the GSTN/Bavacai card as DEMO with 'Data is being prepared for publication.'; onion index card unchanged (DEMO, $10000 USD, /company/basaxae/, still HTTP 404 1861 B); gst.gov.in 200 (via ocitwo) no breach notice; no news/official coverage."
+      "note": "No change: ransomware.live + RansomLook still list the GSTN/Bavacai card as DEMO with 'Data is being prepared for publication.', data_size null; onion index 159 company links/116 DEMO, GSTN card unchanged (DEMO, $10000 USD, /company/basaxae/); /company/basaxae/ HTTP 200, 9,248 B — same DEMO ACCESS page ('Page 1 of 99', 10-of-99 .xlsx names, no countdown/UNLOCKED), Info tab 200 desc unchanged; gst.gov.in 200 via ocitwo, no breach notice; no news or official coverage."
     },
     {
       "utc": "2026-12-21T09:24:00Z",

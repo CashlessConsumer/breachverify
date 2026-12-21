@@ -1,6 +1,6 @@
 {
-  "last_run_utc": "2026-12-20T03:32:00Z",
-  "last_run_ist": "2026-12-20 09:02 IST",
+  "last_run_utc": "2026-12-21T03:42:00Z",
+  "last_run_ist": "2026-12-21 09:12 IST",
   "seen": [
     "gstn-medusalocker",
     "coal-india-naxalites",
@@ -10,7 +10,8 @@
     "emmbros-autocomp-bavacai",
     "ssc-mainlandguest",
     "wockhardt-ransomware",
-    "bank-of-india-kenya-app"
+    "bank-of-india-kenya-app",
+    "embassy-of-india-usa-kushsec"
   ],
   "queued": [
     {
@@ -154,8 +155,27 @@
       "group": "n/a — police-reported cyber fraud, not a leak-site claim",
       "url": "https://www.indiatoday.in/business/story/bank-of-maharashtra-cyber-security-incident-breach-assessment-remedial-measures-3064975-2026-12-19",
       "why_ambiguous": "Update to the existing L4 page pages/bank-of-maharashtra-cyber-disclosure.html (published 19 Dec, verdict 'incident confirmed by entity — scope not disclosed; data breach not established'). If the police account holds, the incident may be unauthorised fund transfers via internet banking rather than/in addition to a data breach; the page and its watch log would need human-reviewed revision (dateModified bump). High public interest — flagged in Telegram for human review.",
-      "first_seen_utc": "2026-12-19T18:30:00Z"
+      "first_seen_utc": "2026-12-19T18:30:00Z",
+      "followup_2026-12-20": "Follow-ups 20-21 Dec: Mint/ANI (20 Dec) quote cyber-law expert Pavan Duggal on RBI guidelines after the ~Rs 92 crore siphoned off; X posts describe manipulation of the MahaPay portal's OTP and maker-checker, ~1,113 transfers to 57 banks, Rs 9 crore frozen and Rs 2.5 crore returned (police, 21 Dec). Still an update to the existing L4 page, not a new slug — human review."
+    },
+    {
+      "key": "vecert:mea-apt19:2026-12-10",
+      "tracker": "VECERT Analyzer post 2132574577360302166, 2026-12-14 20:32:55 UTC: message dated 10 Dec 2026 (intercepted 14 Dec) attributed to 'APT 19' claiming infiltration of an Indian Ministry of External Affairs personnel system and exfiltration of a database on diplomatic security liaisons and personnel; announced upcoming release; no sample or link shown in the post.",
+      "victim": "Ministry of External Affairs (claimed personnel/diplomatic-security database)",
+      "group": "APT 19 (claimed)",
+      "url": "https://x.com/VECERTRadar/status/2132574577360302166",
+      "why_ambiguous": "Pre-window (10-14 Dec 2026, before last_run_utc 2026-12-20 03:32Z). No leak-site card, no sample, no official MEA response found; VECERT labels it unconfirmed. Touches MEA personnel data — human review before any page; check whether a claim/leak page surfaced later.",
+      "first_seen_utc": "2026-12-14T20:32:55Z"
+    },
+    {
+      "key": "dailydarkweb:police-gov-in-criminal-records:2026-12-17",
+      "tracker": "DailyDarkWeb post 2133547846632673431, 2026-12-17 13:00:20 UTC: threat actor on an underground forum claims a 15.5-million-row database associated with police.gov.in (India's national police portal) — sample fields: criminal IDs, names, addresses, gender, religion, accused-person status; data-source field reads 'Daily arrest'. HIFY Radar summary 17 Dec 2026. Not independently verified; no authority comment.",
+      "victim": "police.gov.in (claims a national police portal database)",
+      "group": "unnamed forum actor",
+      "url": "https://x.com/DailyDarkWeb/status/2133547846632673431",
+      "why_ambiguous": "Pre-window (17 Dec 2026, before last_run_utc 2026-12-20 03:32Z; found in today's news sweep, not in the 2-hourly leak-site feed). PII-sensitive: sample reportedly carries names, addresses, religion and accused status of listed people — human review before any page. No official confirmation; actor offered no method.",
+      "first_seen_utc": "2026-12-17T13:00:20Z"
     }
   ],
-  "notes": "Daily intake 2026-12-20: published 2 pages — wockhardt-ransomware (L4, Wockhardt Ltd Reg 30 filing 7 Dec 2026, BSE PDF sha256 f5fb98f0…) and bank-of-india-kenya-app (L4, Bank of India Reg 30 disclosure 19 Dec 2026, Kenya mobile app unauthorised access attempt). Found via web_search + x_search; the 02:58 UTC feed sweep had already covered the leak-site feeds. ransomware.live recentvictims 100 rows / 2 IN (GSTN existing page + masked netrunner candidate); countryvictims/IN newest 2026-12-17; RansomLook recent 100 rows (18 Dec 22:18 → 20 Dec 03:08 UTC) had no new Indian rows (Kailash Trader and Broker, Equity Chartered Accountants remain candidates in feed-sweep-state.json). New candidate added: Bank of Maharashtra Rs 92.54 crore police-reported cyber fraud (19 Dec) — an update to the existing page, flagged for human review in Telegram. Backlog queued (12 pre-window claims) unchanged."
+  "notes": "Daily intake 2026-12-21: published 1 page — embassy-of-india-usa-kushsec (L1, 'KushSEC'/BlackSect0r/DXQRTXX message relayed by VECERT Analyzer 20 Dec 2026 19:21 UTC claiming 560 current / 50,000 historical records from 'the embassy of USA Washington DC'; link resolves to indianembassyusa.gov.in; VECERT flags a target-name mismatch and a 33-row screenshot resembling an Indian university student roster; no leak-site card, no sample, no statement, no news coverage). Feeds: ransomware.live recentvictims 100 rows (17 Dec 02:28 → 20 Dec 21:55 UTC) / 2 IN (both existing); countryvictims/IN newest 17 Dec 20:46 UTC; RansomLook /api/recent frozen at 20 Dec 03:08 UTC at check time (window 18 Dec 22:18 → 20 Dec 03:08), /api/search?q=embassy only an unrelated 2025 post; Breach House /country/IN unchanged (top card Iti, 18 Dec, existing). web_search (day) + x_search: only new India item was the VECERT embassy-claim post; no other new claims. Candidates added: MEA APT 19 personnel-database claim (VECERT 14 Dec, pre-window), police.gov.in 15.5M criminal-records claim (DailyDarkWeb 17 Dec, pre-window, PII-sensitive); Bank of Maharashtra follow-ups appended to its candidate. Queued backlog (12 pre-window claims) unchanged. No Telegram sent except the new-page message."
 }

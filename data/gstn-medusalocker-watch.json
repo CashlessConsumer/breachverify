@@ -2,9 +2,21 @@
   "claim": "GSTN × MeduzaLocker (Bavacai) leak-site claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
   "status": "unverified claim · 10 preview files opened (several taxpayers, source not shown) · breach not established",
-  "last_checked_utc": "2026-12-21T01:30:00Z",
-  "last_checked_ist": "2026-12-21 07:00 IST",
+  "last_checked_utc": "2026-12-21T02:21:00Z",
+  "last_checked_ist": "2026-12-21 07:51 IST",
   "entries": [
+    {
+      "utc": "2026-12-21T02:21:00Z",
+      "ist": "2026-12-21 07:51 IST",
+      "status": "no change",
+      "note": "No change. Trackers: ransomware.live desc \"Data is being prepared for publication.\", data_size null; RansomLook bavacai post same. Onion: /company/basaxae/ timed out twice then HTTP 500 (572 B nginx) — not re-confirmed; Info tab 200 (2,754 B) desc unchanged; index 159 company links/116 DEMO, GSTN card still DEMO/$10000/stub desc. gst.gov.in HTTP 200 (245 B WAF 'Request Rejected' page), no breach notice; gstn.org.in 200. No official statement or news coverage."
+    },
+    {
+      "utc": "2026-12-21T02:21:00Z",
+      "ist": "2026-12-21 07:51 IST",
+      "status": "no change",
+      "note": "Trackers unchanged (ransomware.live: description \"Data is being prepared for publication.\", data_size null; RansomLook: group bavacai, same post_title/link/screen); onion /company/basaxae/ still HTTP 200, 9,248 B — same DEMO ACCESS page, \"Page 1 of 99\", same 10-of-99 .xlsx sheet list, no countdown/UNLOCKED; Info tab HTTP 200 (2,754 B) after one 429 retry, desc unchanged; index 159 company links/116 DEMO, GSTN card still DEMO/$10000/stub desc; gst.gov.in returned WAF \"Request Rejected\" page (244 B) from sandbox — no breach notice readable; gstn.org.in 200; no GSTN/PIB/CERT-In/MoF statement, no news-outlet coverage (web news searches returned company profiles and unrelated Bank of Maharashtra/SBI items only; X: MeduzaLocker's 5 new non-GSTN victims incl. EMMBROS Autocomp, no GSTN/CERT-In official posts)."
+    },
     {
       "utc": "2026-12-21T01:30:00Z",
       "ist": "2026-12-21 07:00 IST",

@@ -1,0 +1,15 @@
+{
+  "claim": "Embassy of India, Washington D.C. × KushSEC claim",
+  "page": "https://breachverify.cashlessconsumer.in/pages/embassy-of-india-usa-kushsec.html",
+  "status": "unverified claim · no leak-site card · breach not established",
+  "last_checked_utc": "2026-12-21T03:20:00Z",
+  "last_checked_ist": "2026-12-21 08:50 IST",
+  "entries": [
+    {
+      "utc": "2026-12-21T03:20:00Z",
+      "ist": "2026-12-21 08:50 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: KushSEC message relayed by VECERT Analyzer 20 Dec 2026 19:21 UTC claiming 560 current / 50,000 historical records from “the embassy of USA Washington DC”; link resolves to indianembassyusa.gov.in (HTTP 301); VECERT labels it alleged/unconfirmed and flags a target-name mismatch and a 33-row screenshot resembling an Indian university student roster; no leak-site card on ransomware.live / RansomLook / Breach House, no sample, no official statement or news coverage; indianembassyusa.gov.in HTTP 200 with no notice."
+    }
+  ]
+}

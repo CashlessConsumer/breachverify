@@ -1,8 +1,23 @@
 {
   "site": "https://breachverify.cashlessconsumer.in/",
   "owner": "CyberOpsec — CashlessConsumer",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "claims": [
+    {
+      "slug": "embassy-of-india-usa-kushsec",
+      "entity": "Embassy of India, Washington D.C. — Ministry of External Affairs mission, United States (indianembassyusa.gov.in)",
+      "country": "IN",
+      "claim_date": "2026-12-20",
+      "title": "Embassy of India, Washington D.C.: 'KushSEC' claims a 560-record leak; the sample looks like a student roster",
+      "claim": "Message circulated under the alias “KushSEC” (attributed to BlackSect0r and DXQRTXX), relayed by VECERT Analyzer (@VECERTRadar) 20 Dec 2026 19:21:40 UTC: claims 560 current and 50,000 historical records from “the embassy of USA Washington DC”, with a link resolving to indianembassyusa.gov.in (HTTP 301). VECERT labels it alleged / unconfirmed and flags a target-name mismatch (text says U.S. embassy) and a 33-row screenshot resembling an Indian university student roster. Not on ransomware.live, RansomLook or Breach House; no sample, official statement or news coverage; indianembassyusa.gov.in HTTP 200 with no breach notice.",
+      "level": "L1",
+      "verdict": "claim captured — one relayed screenshot, no leak-site card or sample; breach not established",
+      "page": "pages/embassy-of-india-usa-kushsec.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/embassy-of-india-usa-kushsec.html",
+      "watch": "data/embassy-of-india-usa-kushsec-watch.json",
+      "status": "unverified claim · no leak-site card · breach not established",
+      "reviewed": "2026-12-21"
+    },
     {
       "slug": "iti-medusalocker",
       "entity": "ITI Limited — Government of India telecom PSU, Bengaluru (itiltd.in; identity inferred)",

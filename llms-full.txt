@@ -12,6 +12,28 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## Embassy of India, Washington D.C. × "KushSEC" leak claim — https://breachverify.cashlessconsumer.in/pages/embassy-of-india-usa-kushsec.html
+
+20 Dec 2026: a message circulating under the alias "KushSEC", attributed to BlackSect0r and DXQRTXX,
+claimed extraction of 560 current and 50,000 historical records from "the embassy of USA Washington DC",
+with a link (t.co/Q2o3FknZZy) that resolves HTTP 301 to indianembassyusa.gov.in/index — the Embassy of
+India in Washington, D.C. The only public relay is VECERT Analyzer (@VECERTRadar) post
+2134730973707161835, 20 Dec 2026 19:21:40 UTC, framed as an "alleged / unconfirmed" preventive alert; it
+describes two intercepted messages (14:47, 14:51), one screenshot of 33 rows (numbered 2-34) and lists
+missing evidence (second image, download links, server screenshots, column headers, intrusion vector,
+hashes). VECERT flags two anomalies: the text names a U.S. embassy while the domain is India's, and the
+rows resemble an Indian university student roster (enrolment codes 24B/25B/25M, truncated @sma… emails,
+timestamps 17 Aug - 27 Nov 2026), not consular data. We did not view the screenshot. The short link was
+resolved at 21 Dec 2026 03:13 UTC and indianembassyusa.gov.in/index fetched at 03:15:35 UTC: HTTP 200,
+114,156 bytes, title "Welcome to Embassy of India, Washington D C, USA", sha256
+9e4ab40a9b1588be20defc810c4502dd7ea593d9a1c1f54a0c8d9fc5e967f813, no breach notice. Negative checks
+21 Dec 2026: ransomware.live recentvictims (100 rows to 20 Dec 21:55 UTC) and countryvictims/IN (609
+rows, newest 17 Dec 20:46 UTC) — no embassy row; RansomLook search "embassy" — one unrelated 2025 post
+(devman2); RansomLook /api/recent last window ends 20 Dec 03:08 UTC (feed not advancing); Breach House
+India index page 1 of 11 — newest is Iti (existing page), no embassy card; DailyDarkWeb — no post; no
+MEA, Embassy or CERT-In statement; no news coverage. Level: L1 captured; breach not established. Hourly
+watcher log on the page (data/embassy-of-india-usa-kushsec-watch.json).
+
 ## ITI Limited × MeduzaLocker ("Iti") stub card — https://breachverify.cashlessconsumer.in/pages/iti-medusalocker.html
 
 18 Dec 2026: the MeduzaLocker ("Bavacai") leak portal listed "Iti" — ransomware.live victim

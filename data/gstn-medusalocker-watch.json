@@ -2,9 +2,15 @@
   "claim": "GSTN × MeduzaLocker (Bavacai) leak-site claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
   "status": "unverified claim · 10 preview files opened (several taxpayers, source not shown) · breach not established",
-  "last_checked_utc": "2026-12-21T12:21:00Z",
-  "last_checked_ist": "2026-12-21 17:51 IST",
+  "last_checked_utc": "2026-12-21T13:21:00Z",
+  "last_checked_ist": "2026-12-21 18:51 IST",
   "entries": [
+    {
+      "utc": "2026-12-21T13:21:00Z",
+      "ist": "2026-12-21 18:51 IST",
+      "status": "no change",
+      "note": "No change. Trackers unchanged (ransomware.live: desc \"Data is being prepared for publication.\", data_size null, country IN, discovered 2026-12-17 18:48 UTC; RansomLook bavacai post same). Onion: index 159 company links/116 DEMO, GSTN card still DEMO/$10000/stub desc, href /company/basaxae/; /company/basaxae/ HTTP 200, 9,248 B — same DEMO ACCESS page, \"Page 1 of 99\", same 10-of-99 .xlsx sheet list, no countdown/UNLOCKED. gst.gov.in HTTP 200 via ocitwo (44,810 B), no breach notice; gstn.org.in 200. No official statement or news coverage (web day search: company profiles only; X: Bank of Maharashtra fraud + CERT-In CIAD-2026-0062 BFSI advisory threads, no GSTN/CERT-In official posts)."
+    },
     {
       "utc": "2026-12-21T12:21:00Z",
       "ist": "2026-12-21 17:51 IST",

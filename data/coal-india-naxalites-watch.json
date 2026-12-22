@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-22T17:48:00Z",
-  "last_checked_ist": "2026-12-22 23:18 IST",
+  "last_checked_utc": "2026-12-22T18:49:00Z",
+  "last_checked_ist": "2026-12-23 00:19 IST",
   "entries": [
+    {
+      "utc": "2026-12-22T18:49:00Z",
+      "ist": "2026-12-23 00:19 IST",
+      "status": "no change",
+      "note": "no change: pacms.coalindia.in still NXDOMAIN at the authoritative coalindia.in nameservers (ns-1088.awsdns-08.org; Google DoH and Cloudflare DoH status 3; dig at ns-1014.awsdns-62.net NXDOMAIN) — unchanged since 05:50 UTC 19 Dec, no public notice found; Telegram @naxalitescyberforce and backup @naxalitescyberforce1 public previews still return the generic 'Telegram: View @…' page (HTTP 200, 0 message widgets; control @durov serves 20, max id 584) — unchanged since 13:49 UTC on 18 Dec, not confirmed deleted/renamed; no ransomware.live 'naxal*' group (450) or victim rows for 'coal india'/'northern coalfields'/'coalfields' (all 404 no victims), no RansomLook group (677, no naxal/coal hit) or search hit for coalfields/coal india/naxal; no new official statement, advisory or exchange filing; no new mainstream coverage (news search returns only company knowledge-cards, a FM Cybersecurity India page repeating the 12–13 Dec NCL attempted-attack line, Chinakuri mine-disaster/rescue items and Rediff live on Chinakuri); X search returns no relevant Coal India/Naxalites cyber posts (no official CIL/NCL/Ministry/CERT-In post, no relay update; @Naxalites81 404 via fxTwitter user suspended, @TheThreatWire relay present 17 Dec 22:39:57 UTC); xforums.st thread ...721043/ 302 browser-check; coal.gov.in 200; www.coalindia.in 200 to sandbox (standing 'Cybersecurity Awareness' banner only, no incident notice; PMIS notice dated 17-12-2026 unrelated); www.nclcil.in 403 (baseline)."
+    },
     {
       "utc": "2026-12-22T17:48:00Z",
       "ist": "2026-12-22 23:18 IST",

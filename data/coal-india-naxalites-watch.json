@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-22T15:48:00Z",
-  "last_checked_ist": "2026-12-22 21:18 IST",
+  "last_checked_utc": "2026-12-22T17:48:00Z",
+  "last_checked_ist": "2026-12-22 23:18 IST",
   "entries": [
+    {
+      "utc": "2026-12-22T17:48:00Z",
+      "ist": "2026-12-22 23:18 IST",
+      "status": "no change",
+      "note": "no change: pacms.coalindia.in still NXDOMAIN at the authoritative coalindia.in nameservers (ns-1088.awsdns-08.org; Google DoH status 3) — unchanged since 05:50 UTC 19 Dec, no public notice found; Telegram @naxalitescyberforce and backup @naxalitescyberforce1 public previews still return the generic 'Telegram: View @…' page (HTTP 200, 0 message widgets; control @durov serves 40, max id 584) — unchanged since 13:49 UTC on 18 Dec, not confirmed deleted/renamed; no ransomware.live 'naxal*' group (450) or victim rows for 'coal india'/'northern coalfields'/'coalfields' (all 404 no victims), no RansomLook group (677, no naxal/coal hit) or search hit for coalfields/naxal/coal india; no new official statement, advisory or exchange filing; no new mainstream coverage (news search returns only knowledge-cards, the CERT-In Apple/Chrome advisory of 22 Dec and Chinakuri mine-tragedy items); X search returns no Coal India/Naxalites cyber post from official or downstream sources (only NCL accountability chatter); coal.gov.in 200; www.coalindia.in 200 to sandbox (standing 'Cybersecurity Awareness' banner only, no incident notice); www.nclcil.in 403 (baseline)."
+    },
     {
       "utc": "2026-12-22T15:48:00Z",
       "ist": "2026-12-22 21:18 IST",

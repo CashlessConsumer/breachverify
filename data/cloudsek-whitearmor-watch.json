@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-23T13:57:00Z",
-  "last_checked_ist": "2026-12-23 19:27 IST",
+  "last_checked_utc": "2026-12-23T15:54:00Z",
+  "last_checked_ist": "2026-12-23 21:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-23T15:54:00Z",
+      "ist": "2026-12-23 21:24 IST",
+      "status": "update",
+      "note": "Update: WhiteArmor onion reachable over Tor (SOCKS5 127.0.0.1:9060, HTTP 200) — index and /post/cracks-in-the-cloud shells plus the site’s public JSON; post 337 metadata lists 3 attachments: cloudsek.png (image/png, 15,556 B), a link named “CloudSEK” → http://91.210.146.185:8765/, and cloudsek2.png (image/png, 11,938 B); release_at null, locked false, released false, views 264; no archive, hash or 18 GB size listing; neither file nor link fetched. Trackers identical to baseline (ransomware.live recentvictims + searchvictims/cloudsek + victim page 200, RansomLook row unchanged; data_size null, ransom null, no magnet, same screenshot). cloudsek.com 301 → www.cloudsek.com HTTP 200; /blog and /cloudsek-updates 200 with no statement on this claim. No newsroom report with its own evidence; @Ransom_DB relay describes “alleged chat screenshots and a leak link”."
+    },
     {
       "utc": "2026-12-23T13:57:00Z",
       "ist": "2026-12-23 19:27 IST",

@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-23T16:24:00Z",
-  "last_checked_ist": "2026-12-23 21:54 IST",
+  "last_checked_utc": "2026-12-23T19:02:00Z",
+  "last_checked_ist": "2026-12-24 00:32 IST",
   "entries": [
+    {
+      "utc": "2026-12-23T19:02:00Z",
+      "ist": "2026-12-24 00:32 IST",
+      "status": "update",
+      "note": "Update: entity statement on record — CloudSEK CEO Rahul Sasi posted on LinkedIn 2026-12-23 02:13 UTC (activity 7541324969016823808, 1,327 reactions) that ‘the group has now launched a massive AI attack campaign against CloudSEK to get us to delete our blog’, that CloudSEK ‘won’t be backing down’ and has shared details with law enforcement; the post does not confirm data access, the 18 GB figure or any data category. NDTV (23 Dec 20:21 IST, via IANS) reported it under ‘Hackers Steal 18GB Data From Cybersecurity Company’ while noting the breach is not independently verified; DataBreaches.net, tennews (IANS) and DailyDarkWeb (X) relay the card with the same caveat. cloudsek.com, /blog and /cloudsek-updates HTTP 200 at 18:56 UTC with no breach statement on the site. Trackers identical to baseline (ransomware.live recentvictims + searchvictims/cloudsek + victim page 200, RansomLook row unchanged; data_size null, ransom null, no magnet, same screenshot). Onion unreachable over Tor this run (9060 and 9150 listened; post API and index both timed out after 60 s). Claimbook stays L1 · captured: the statement confirms an attack campaign, not the claimed data."
+    },
     {
       "utc": "2026-12-23T16:24:00Z",
       "ist": "2026-12-23 21:54 IST",

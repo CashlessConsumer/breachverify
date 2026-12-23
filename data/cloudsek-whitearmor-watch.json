@@ -1,0 +1,15 @@
+{
+  "claim": "CloudSEK × WhiteArmor claim",
+  "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
+  "status": "unverified claim · breach not established",
+  "last_checked_utc": "2026-12-23T09:24:00Z",
+  "last_checked_ist": "2026-12-23 14:54 IST",
+  "entries": [
+    {
+      "utc": "2026-12-23T09:24:00Z",
+      "ist": "2026-12-23 14:54 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: WhiteArmor leak-site post “Cracks in the Cloud....” published 2026-12-22 19:41 UTC (ransomware.live 21:15, RansomLook 21:21, cti.fyi intercept 20:07), claiming 18 GB of CloudSEK internal data (143 services, AWS configs, 4,860 learner records with 1,797 emails, MongoDB admin connection, HubSpot/Salesforce). Card shows 3 files, no deadline, no file tree or sample; onion unreachable over Tor at check (SOCKS5 9060/9150), clearnet mirror whitearmor.cc did not resolve. cloudsek.com HTTP 200 with no statement (site, blog index, updates page checked). L1 captured; breach not established."
+    }
+  ]
+}

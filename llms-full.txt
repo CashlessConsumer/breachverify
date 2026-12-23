@@ -212,3 +212,21 @@ mainstream coverage of the ten-entity claim. Chinakuri: official preliminary ass
 methane build-up; court of inquiry ordered; operator staff arrested. Level: L1 captured;
 breach and 8 TB scale not established. Hourly watcher log on the page
 (data/coal-india-naxalites-watch.json).
+
+## CloudSEK × WhiteArmor (leak-site claim) — https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html
+
+22 Dec 2026, 19:41 UTC: the WhiteArmor extortion group posted "Cracks in the Cloud...." naming
+CloudSEK (cloudsek.com) and claiming 18 GB of its internal data — 143 internal services with
+credentials, AWS configs (EKS, RDS, EC2), 4,860 academy learner records with 1,797 emails, a
+MongoDB Atlas admin connection with bcrypt hashes and OTPs, HubSpot/Salesforce data, internal
+docs via a Gotenberg auth bypass. Trackers mirrored the card (ransomware.live 21:15 UTC,
+RansomLook 21:21 UTC, cti.fyi intercept 20:07 UTC; Breachsense says 21 Dec). The index card
+shows 3 FILE(S) and no deadline; the post shows no file tree, sample, hash or size listing.
+The onion was unreachable over Tor at check (SOCKS5 9060/9150) and the clearnet mirror did not
+resolve, so the card is archived through tracker screenshots, not re-read at source. Context:
+CloudSEK published research on the group's affiliate panel on 17 Dec; the group answered on
+18 Dec with "Response regarding the recent CloudSEK article". No statement from CloudSEK was
+found (site, blog index, updates page checked 23 Dec; cloudsek.com HTTP 200). The post's
+allegations about CloudSEK's conduct are unsupported by anything attached and are not repeated
+as fact. Level: L1 captured; "CloudSEK was breached" not established. Watcher log on the page
+(data/cloudsek-whitearmor-watch.json).

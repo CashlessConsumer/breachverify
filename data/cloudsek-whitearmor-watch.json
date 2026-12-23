@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-23T15:54:00Z",
-  "last_checked_ist": "2026-12-23 21:24 IST",
+  "last_checked_utc": "2026-12-23T16:24:00Z",
+  "last_checked_ist": "2026-12-23 21:54 IST",
   "entries": [
+    {
+      "utc": "2026-12-23T16:24:00Z",
+      "ist": "2026-12-23 21:54 IST",
+      "status": "update",
+      "note": "Update: operator-authorised sample step — both PNG attachments fetched over Tor SOCKS5 127.0.0.1:9150 (9060 timed out) and read: cloudsek.png (15,556 B, 423×165) is a dark chat screenshot of a threat (‘your parents will go to prison, shortly followed by you… This is the last chance’); cloudsek2.png (11,938 B, 442×122) is a chat screenshot of a payment notice (‘We have sent the payment to Mr Roberto Mondragon and Gudelia Nava…’ / ‘We are happy to let you have an internship’). No sender, handle, timestamp or CloudSEK data; order inverted. Link http://91.210.146.185:8765/ timed out direct and over 9060/9150; host :80 returns nginx 404. Onion API 16:18 UTC: post 337 views 275 (was 264), release_at null, locked false, attachments unchanged; /api/publications rate-limited (‘Too many requests’). Trackers unchanged; cloudsek.com /blog and /cloudsek-updates still no statement; no newsroom report. Claimbook stays L1."
+    },
     {
       "utc": "2026-12-23T15:54:00Z",
       "ist": "2026-12-23 21:24 IST",

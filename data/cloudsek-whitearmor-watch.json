@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-24T18:54:00Z",
-  "last_checked_ist": "2026-12-25 00:24 IST",
+  "last_checked_utc": "2026-12-24T19:54:00Z",
+  "last_checked_ist": "2026-12-25 01:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-24T19:54:00Z",
+      "ist": "2026-12-25 01:24 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows, window 2026-12-22 03:18 to 2026-12-24 15:10 UTC) and searchvictims/cloudsek rows identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot); RansomLook /api/recent window starts 2026-12-23 06:19 UTC (row absent) but /api/group/whitearmor still lists the post (discovered 2026-12-22 21:21:03Z, magnet null, same description and screen screenshots/whitearmor/Cracks in the Cloud.png; onion location available false, lastscrape 2026-12-24 17:05 UTC; index card 3 file(s), 392 views, no timer). Onion partially reachable over Tor this run (9060 and 9150 listening; /post/cracks-in-the-cloud HTTP 200 1735 B on both; post API HTTP 200 1954 B on 9060: post 337 created 2026-12-22T19:41:19Z, release_at null, locked false, released false, views 403 (was 400), 3 attachments unchanged — cloudsek.png 15,556 B, link CloudSEK → http://91.210.146.185:8765/, cloudsek2.png 11,938 B; /api/publications HTTP 200 30,467 B on 9150: 24 publications unchanged; index / HTTP 200 896 B shell on 9060, SOCKS5 empty reply on 9150; /api/publications empty reply on 9060). whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (latest blog post 22 Dec) and no statement on this claim. No new report with its own evidence: hits are the 23–24 Dec IANS copy (Nation Press, New Kerala, Lokmat, Punjab Kesari, Andhra Vilas), cve.now, jark Instagram, DailyDarkWeb/Ransom_DB X, hookphish, recentbreaches and CloudSEK's 17 Dec research, all repeating the unverified caveat."
+    },
     {
       "utc": "2026-12-24T18:54:00Z",
       "ist": "2026-12-25 00:24 IST",

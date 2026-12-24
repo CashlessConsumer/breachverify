@@ -1,8 +1,23 @@
 {
   "site": "https://breachverify.cashlessconsumer.in/",
   "owner": "CyberOpsec — CashlessConsumer",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "claims": [
+    {
+      "slug": "icmr-fracturedshop",
+      "entity": "Indian Council of Medical Research (ICMR), Government of India (icmr.gov.in)",
+      "country": "IN",
+      "claim_date": "2026-12-24",
+      "title": "ICMR: 'FracturedShop' Telegram sale of an 'ICMR 100K sample Aadhar.xlsx' — a 2023 claim re-listed, breach not established",
+      "claim": "Telegram channel 'FracturedShop' post (screenshot 3:13 AM, 15 views; relayed by @TheThreatWire on X, 24 Dec 2026, status 2136225469184020605): file 'ICMR 100K sample Aadhar.xlsx' (9 MB), text 'As highly requested, Indian Data is back! INDIA ICMR AADHAR DATA IS NOW AVAILABLE $50 per 1M Lines - Message @resituated'. Public channel preview t.me/s/FracturedShop shows only service messages (created/renamed 7 Jun 2026), no posts. Matches the October 2023 ICMR-linked claim (pwn0001: 815M records, 100K-record sample, $80,000; Delhi Police arrests reported Dec 2023). UIDAI 24 Dec 2026 09:35 UTC statement (quoting a separate DailyDarkWeb 198 GB Aadhaar listing): claim false and misleading, relates to a 2023 claim, no CIDR breach. Trackers: ransomware.live one older Babuk2 row for icmr.gov.in (17 Mar 2025, no size), RansomLook 404; icmr.gov.in HTTP 200 with no breach notice.",
+      "level": "L1",
+      "verdict": "claim captured — 9 MB sample file named, no sample viewed; seller says data is 'back'; UIDAI denies CIDR breach and ties claim to 2023; breach not established",
+      "page": "pages/icmr-fracturedshop.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
+      "watch": "data/icmr-fracturedshop-watch.json",
+      "status": "unverified claim · 2023 re-list suspected · breach not established",
+      "reviewed": "2026-12-25"
+    },
     {
       "slug": "cloudsek-whitearmor",
       "entity": "CloudSEK (cloudsek.com) — cybersecurity threat-intelligence company, founded 2015; Singapore-registered, with Indian operations and investors",

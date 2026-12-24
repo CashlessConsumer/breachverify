@@ -12,6 +12,32 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## ICMR × "FracturedShop" Telegram claim — https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html
+
+24 Dec 2026: @TheThreatWire (X, status 2136225469184020605) relayed a screenshot of a Telegram
+channel "FracturedShop" post (3:13 AM, 15 views): file card "ICMR 100K sample Aadhar.xlsx" (9 MB)
+with the text "As highly requested, Indian Data is back! INDIA ICMR AADHAR DATA IS NOW AVAILABLE
+$50 per 1M Lines - Message @resituated". The public channel preview (t.me/s/FracturedShop, 25 Dec
+2026) shows only service messages (created and renamed 7 Jun 2026) and no posts; we did not join
+the channel, contact the seller or download the file. The 100K-row sample name matches the October
+2023 ICMR-linked claim: on 9 Oct 2023 "pwn0001" offered 815 million "Indian Citizen Aadhaar and
+Passport" records for $80,000 on BreachForums with four sample spreadsheets including one of
+100,000 records (Resecurity; News18/HT and TechCircle, 30-31 Oct 2023); in Nov 2023 the minister
+said there was evidence of leakage but data was "not stolen"; on 8 Dec 2023 the Rajya Sabha was
+told there was no breach of Aadhaar data from UIDAI's CIDR and 165 breaches had been reported to
+CERT-In (Jan 2018-Oct 2023); four arrests were reported in Dec 2023. Parliament was told on 6 Dec
+2024 (RS Q1348) and 17 Dec 2025 (LS; PIB 2205048) that the CIDR was not breached. UIDAI on 24 Dec
+2026 09:35 UTC (quoting @DailyDarkWeb's post on a separate 198 GB "Aadhaar database" listing by
+SvYVB7Hn): "The claim being circulated is false and misleading. The incident being referred to
+relates to a claim reported in 2023 and it has no connection with UIDAI or its Aadhaar database.
+UIDAI has not suffered any breach of its Central Identities Data Repository (CIDR)." The same
+statement was posted 21 Nov 2026. Trackers 25 Dec 2026: ransomware.live searchvictims/ICMR — one
+older Babuk2 row (icmr.gov.in, discovered 17 Mar 2025, data_size null); RansomLook search ICMR —
+HTTP 404; icmr.gov.in HTTP 200, no breach notice on the home page; no ICMR statement; no newsroom
+report with its own evidence. Level: L1 captured; a fresh breach is not established — evidence
+points to a re-listing of the 2023 claim. Hourly watcher log on the page
+(data/icmr-fracturedshop-watch.json).
+
 ## Embassy of India, Washington D.C. × "KushSEC" leak claim — https://breachverify.cashlessconsumer.in/pages/embassy-of-india-usa-kushsec.html
 
 20 Dec 2026: a message circulating under the alias "KushSEC", attributed to BlackSect0r and DXQRTXX,

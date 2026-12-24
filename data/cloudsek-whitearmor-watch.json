@@ -2,9 +2,21 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-24T07:54:00Z",
-  "last_checked_ist": "2026-12-24 13:24 IST",
+  "last_checked_utc": "2026-12-24T11:00:00Z",
+  "last_checked_ist": "2026-12-24 16:30 IST",
   "entries": [
+    {
+      "utc": "2026-12-24T11:00:00Z",
+      "ist": "2026-12-24 16:30 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows, window 2026-12-21 21:59 to 2026-12-24 03:35 UTC) and searchvictims/cloudsek rows identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot); RansomLook /api/recent window starts 2026-12-22 22:12 UTC (row absent) but /group/whitearmor HTTP 200 still lists the post (discovered 2026-12-22 21:21:03Z, magnet null, same description and screen screenshots/whitearmor/Cracks in the Cloud.png). Onion unreachable over Tor this run (9060 and 9150 listening; 8 GET attempts at 10:55–10:57 UTC on index, /post/cracks-in-the-cloud and /login across both ports returned SOCKS5 “Empty reply from server” on 9060 and connection refused (4) on 9150); whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (latest blog post 22 Dec, MOTT.ADB botnet) and no statement on this claim. No new report: hits are the 23 Dec IANS copy (NDTV, New Kerala, Lokmat, Punjab Kesari, AnyTV, Nation Press, Andhra Vilas) plus card relays (DailyDarkWeb, jark after dark, hookphish, cve.now) repeating the unverified caveat."
+    },
+    {
+      "utc": "2026-12-24T08:57:00Z",
+      "ist": "2026-12-24 14:27 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows, window 2026-12-21 21:59 to 2026-12-24 03:35 UTC) and searchvictims/cloudsek rows identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot); RansomLook /api/recent window starts 2026-12-22 22:12 UTC (row absent) but /group/whitearmor HTTP 200 still lists the post (discovered 2026-12-22 21:21:03Z, magnet null, same description and screen screenshots/whitearmor/Cracks in the Cloud.png). Onion unreachable over Tor this run (9060 and 9150 listening; 14 GET attempts at 08:55–08:58 UTC on index, /post/cracks-in-the-cloud and /login across both ports all returned SOCKS5 “Empty reply from server”); whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article and no statement on this claim. No new report: hits are the 17 Dec research article and relays of the card with the same unverified caveat (ET Now, Prime News Hindi, DataBreaches.net, @DailyDarkWeb, @thecybersecguru)."
+    },
     {
       "utc": "2026-12-24T07:54:00Z",
       "ist": "2026-12-24 13:24 IST",

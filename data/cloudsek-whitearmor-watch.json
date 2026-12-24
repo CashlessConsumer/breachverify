@@ -2,9 +2,27 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-23T22:54:00Z",
-  "last_checked_ist": "2026-12-24 04:24 IST",
+  "last_checked_utc": "2026-12-24T02:54:00Z",
+  "last_checked_ist": "2026-12-24 08:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-24T02:54:00Z",
+      "ist": "2026-12-24 08:24 IST",
+      "status": "update",
+      "note": "Update: the credential gate on the WhiteArmor onion was transient — at 02:57 UTC (SOCKS5 127.0.0.1:9150) the standard WhiteArmor board was back: index and /post/cracks-in-the-cloud HTTP 200 and byte-identical to the 15:54 UTC capture (Last-Modified 19 Oct 2026), /login now 404; post 337 API metadata unchanged apart from views 344 (was 332 at 21:54 UTC) — same 3 attachments (cloudsek.png 15,556 B, link “CloudSEK” → http://91.210.146.185:8765/, cloudsek2.png 11,938 B), release_at null, locked false, released false; index lists 24 publications, no new post. Trackers unchanged: ransomware.live recentvictims and searchvictims/cloudsek rows identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot); RansomLook /api/recent no longer carries the row because the feed window now starts 2026-12-22 22:12 UTC, but the group page /group/whitearmor HTTP 200 still lists the post with the same screenshot. cloudsek.com, /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article and no statement on this claim. News: etnownews.com relay added (card only, no evidence of its own); no new report. Claimbook stays L1."
+    },
+    {
+      "utc": "2026-12-24T00:54:00Z",
+      "ist": "2026-12-24 06:24 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims and searchvictims/cloudsek rows identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot); RansomLook recent row unchanged (discovered 2026-12-22 21:21:03Z, same title, magnet null). Onion unreachable over Tor this run (9060 and 9150 listening; 9060 SOCKS5 connect failed, 9150 timed out after 45 s on index, /post/cracks-in-the-cloud and /login); whitearmor.cc still does not resolve. cloudsek.com, /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article and no statement on this claim. No new report: NDTV/IANS, DataBreaches.net, Zee Biz (Hindi) and Prime News relay the card with an unverified caveat."
+    },
+    {
+      "utc": "2026-12-24T00:02:00Z",
+      "ist": "2026-12-24 05:32 IST",
+      "status": "update",
+      "note": "Update: onion now credential-gated — index, /post/cracks-in-the-cloud, /api/publications and /api/posts/slug/cracks-in-the-cloud/public all return 303 → /login (23:57–23:59 UTC, SOCKS5 9060 and 9150), and /login is HTTP 200 “VX UNDERGROUND — file repository · private archive” asking for an access credential (no credential attempted, no file fetched); at 21:54 UTC the same paths were public. Trackers unchanged: ransomware.live recentvictims and searchvictims/cloudsek rows identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot); victim page HTTP 200; RansomLook recent row unchanged (discovered 2026-12-22 21:21:03Z, magnet null); whitearmor.cc still does not resolve. cloudsek.com, /blog and /cloudsek-updates HTTP 200, byte-identical to the 17:57 UTC snapshot, with only the 17 Dec WhiteArmor research article and no statement on this claim. No new report: relays (NDTV/IANS, DataBreaches.net, thehawk, Prime News, DailyDarkWeb, Ransom_DB, hookphish, ervik.as, jark.me) repeat the card with an unverified caveat. Claimbook stays L1."
+    },
     {
       "utc": "2026-12-23T22:54:00Z",
       "ist": "2026-12-24 04:24 IST",

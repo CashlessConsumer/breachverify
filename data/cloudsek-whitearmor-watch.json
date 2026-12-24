@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-24T14:00:00Z",
-  "last_checked_ist": "2026-12-24 19:30 IST",
+  "last_checked_utc": "2026-12-24T14:58:00Z",
+  "last_checked_ist": "2026-12-24 20:28 IST",
   "entries": [
+    {
+      "utc": "2026-12-24T14:58:00Z",
+      "ist": "2026-12-24 20:28 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows, window 2026-12-21 22:35 to 2026-12-24 10:27 UTC) and searchvictims/cloudsek rows identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; victim page HTTP 200); RansomLook /api/recent window starts 2026-12-22 22:24 UTC (row absent) but /api/group/whitearmor still lists the post among 45 posts (discovered 2026-12-22 21:21:03Z, magnet null, same description and screen screenshots/whitearmor/Cracks in the Cloud.png; onion location available false, lastscrape 2026-12-24 11:05 UTC). Onion unreachable over Tor this run (9060 and 9150 listening; 10 GET attempts at 14:55–14:58 UTC on index, /post/cracks-in-the-cloud and / across both ports: 9060 SOCKS5 “Empty reply from server”, 9150 connect refused (4)); whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article and no statement on this claim. No new report: hits are the 23–24 Dec IANS copy (NDTV, New Kerala, Lokmat, Punjab Kesari, Nation Press, Andhra Vilas, TMC Insight), Taiwan life.tw copy, ET Now, Zee Business reel, NewsJagran and card relays (DailyDarkWeb, Ransom_DB, jark, cve.now, hookphish) repeating the unverified caveat."
+    },
     {
       "utc": "2026-12-24T14:00:00Z",
       "ist": "2026-12-24 19:30 IST",

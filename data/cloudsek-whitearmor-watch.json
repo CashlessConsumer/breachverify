@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-24T11:00:00Z",
-  "last_checked_ist": "2026-12-24 16:30 IST",
+  "last_checked_utc": "2026-12-24T12:00:00Z",
+  "last_checked_ist": "2026-12-24 17:30 IST",
   "entries": [
+    {
+      "utc": "2026-12-24T12:00:00Z",
+      "ist": "2026-12-24 17:30 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows, window 2026-12-21 21:59 to 2026-12-24 03:35 UTC) and searchvictims/cloudsek rows identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot); RansomLook /api/recent window starts 2026-12-22 22:12 UTC (row absent) but /group/whitearmor HTTP 200 still lists the post (discovered 2026-12-22 21:21:03Z, magnet null, same description and screen screenshots/whitearmor/Cracks in the Cloud.png; group page card 3 file(s), 365 views, no timer; onion marked available, lastscrape 2026-12-24 11:05 UTC). Onion reachable this run at 11:56–12:00 UTC over SOCKS5 127.0.0.1:9060: index and /post/cracks-in-the-cloud HTTP 200 standard shells (896 B / 1735 B), post 337 API unchanged apart from views 366 (was 344 at 02:57 UTC) — same 3 attachments (cloudsek.png 15,556 B, link “CloudSEK” → http://91.210.146.185:8765/, cloudsek2.png 11,938 B), release_at null, locked false, released false; /api/publications lists 24 publications, no new post (9150 timed out/empty reply; API needed several retries). whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article and no statement on this claim. No new report: hits are the 23 Dec IANS copy (NDTV, New Kerala, Lokmat, Punjab Kesari, Nation Press, Andhra Vilas), a Zee Business Instagram reel and ET Now X post on 24 Dec, plus card relays (DailyDarkWeb, Ransom_DB, jark, cve.now) repeating the unverified caveat."
+    },
     {
       "utc": "2026-12-24T11:00:00Z",
       "ist": "2026-12-24 16:30 IST",

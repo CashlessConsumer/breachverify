@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-24T02:54:00Z",
-  "last_checked_ist": "2026-12-24 08:24 IST",
+  "last_checked_utc": "2026-12-24T05:05:00Z",
+  "last_checked_ist": "2026-12-24 10:35 IST",
   "entries": [
+    {
+      "utc": "2026-12-24T05:05:00Z",
+      "ist": "2026-12-24 10:35 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims and searchvictims/cloudsek rows identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot); RansomLook /api/recent window now starts 2026-12-22 22:12 UTC (row absent), but /group/whitearmor still lists the post (discovered 2026-12-22 21:21:03Z, magnet null, same description). Onion mostly unreachable over Tor this run (9060 and 9150 listening; ~25 GET attempts failed at SOCKS5 connect; one 04:56 UTC GET of /post/cracks-in-the-cloud returned HTTP 200 headers, content-length 1735, Last-Modified Mon, 19 Oct 2026 13:55:12 GMT — the standard board — body truncated); whitearmor.cc still does not resolve. cloudsek.com, /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article and no statement on this claim. No new report: relays only (DailyDarkWeb, Prime News Hindi, jark after dark, etnownews)."
+    },
     {
       "utc": "2026-12-24T02:54:00Z",
       "ist": "2026-12-24 08:24 IST",

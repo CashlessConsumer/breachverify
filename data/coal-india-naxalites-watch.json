@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-25T04:50:00Z",
-  "last_checked_ist": "2026-12-25 10:20 IST",
+  "last_checked_utc": "2026-12-25T05:50:00Z",
+  "last_checked_ist": "2026-12-25 11:20 IST",
   "entries": [
+    {
+      "utc": "2026-12-25T05:50:00Z",
+      "ist": "2026-12-25 11:20 IST",
+      "status": "no change",
+      "note": "no change: Telegram @naxalitescyberforce2 public preview unchanged, 14 messages, max id 95 (2026-12-25 00:24:52 UTC copyright-protection-bot spam, not a leak post); ids 49-89 unchanged, latest claim post still msg 89 (23 Dec 12:51 UTC \"31 December, We Publish\" countdown); sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still 0 message widgets (control @durov 20 widgets, max id 584); @Naxalmodi, @Naxalites81 and @NaxalitesCyber all 404 via fxTwitter this run (intermittent), @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC); xforums.st thread ...721043/ 200 (85,389 B), latest reply still the 25 Dec 03:13 UTC (19:13 PST 24 Dec) \"thanks\" post, no new samples/tree/claims; no ransomware.live \"naxal*\" group (454) or victim rows for \"coal india\"/\"northern coalfields\"/\"coalfields\"/\"coalindia\"/\"naxalites\" (all 404 no victims), RansomLook groups 683, no search hit for coalfields/naxalites/coal india/coalindia/naxal; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim (news search returns company knowledge-cards and unrelated items only); X search returns no relevant Coal India/Naxalites cyber post or official CIL/NCL/Ministry/CERT-In statement; pacms.coalindia.in still NXDOMAIN at the authoritative coalindia.in nameservers (ns-1088.awsdns-08.org; Google and Cloudflare DoH status 3); coal.gov.in 200; www.coalindia.in 403 to sandbox (baseline WAF block); www.nclcil.in 403 (baseline)."
+    },
     {
       "utc": "2026-12-25T04:50:00Z",
       "ist": "2026-12-25 10:20 IST",

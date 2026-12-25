@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-25T15:00:00Z",
-  "last_checked_ist": "2026-12-25 20:30 IST",
+  "last_checked_utc": "2026-12-25T16:04:00Z",
+  "last_checked_ist": "2026-12-25 21:34 IST",
   "entries": [
+    {
+      "utc": "2026-12-25T16:04:00Z",
+      "ist": "2026-12-25 21:34 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-09-29 17:55 to 2026-12-25 08:29 UTC) no longer carries the row in the rolling window, but searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; victim page HTTP 200); RansomLook /api/recent (100 rows, window 2026-12-23 18:19 to 2026-12-25 16:48 UTC; row absent) but /api/group/whitearmor lists 46 posts and the CloudSEK row is unchanged (discovered 2026-12-22 21:21:03Z, magnet null, 1,285-char description same, same screen screenshots/whitearmor/Cracks in the Cloud.png; onion location available true, lastscrape 2026-12-25 15:13 UTC; CSX Group unchanged). Onion reachable over Tor this run (9060 and 9150 listening; 9150 index / HTTP 200 896 B sha256 5c67155e… and /post/cracks-in-the-cloud HTTP 200 1735 B sha256 3bfddacd… on 9060, both byte-identical to the 2026-12-24T0257Z captures; /api/bootstrap HTTP 200 31,117 B on both ports: 24-item publication window (Ardian 331 dropped, CSX Group 339 included), post 337 views 463 (was 457), release_at null, locked false, released false, 3 attachments unchanged — cloudsek.png 15,556 B, link CloudSEK → http://91.210.146.185:8765/, cloudsek2.png 11,938 B; post 339 CSX Group views 61 (was 57); post API returned SOCKS5 empty replies across retries on both ports); whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”; latest blog post 22 Dec 2026) and no statement on this claim. No new report with its own evidence: hits are the 23–25 Dec IANS copy (Lokmat, New Kerala, Punjab Kesari, Nation Press, Andhra Vilas), Inc42 (sources close to CloudSEK deny 18 GB theft; Rahul Sasi cites AI-driven retaliation), TMC Insight/Cybermonit, TheCyberThrone 25 Dec roundup, cve.now, Ransom_DB/DailyDarkWeb X posts, CyberNexora and jark after dark Instagram relays, all repeating the unverified caveat."
+    },
     {
       "utc": "2026-12-25T15:00:00Z",
       "ist": "2026-12-25 20:30 IST",

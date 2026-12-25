@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-25T18:50:00Z",
-  "last_checked_ist": "2026-12-26 00:20 IST",
+  "last_checked_utc": "2026-12-25T19:50:00Z",
+  "last_checked_ist": "2026-12-26 01:20 IST",
   "entries": [
+    {
+      "utc": "2026-12-25T19:50:00Z",
+      "ist": "2026-12-26 01:20 IST",
+      "status": "no change",
+      "note": "no change: Telegram @naxalitescyberforce2 public preview 14 messages, max id 98 (2026-12-25 13:36:28 UTC @copyright_infrigment_saverx_bot copyright-protection spam, not a leak post); ids 49-89 unchanged, latest claim post still msg 89 (23 Dec 12:51 UTC \"31 December, We Publish\" countdown); sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still 0 message widgets (control @durov 20 widgets, max id 584); @Naxalmodi, @Naxalites81, @NaxalitesCyber and @TheThreatWire user lookup 404 via fxTwitter this run, @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC); xforums.st thread ...721043/ 302 to \"One More Step - Browser Check\" interstitial, content not read; no ransomware.live \"naxal*\" group (454) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites (all 404 no victims), RansomLook groups 683, no search hit for coalfields/naxalites/coal india/coalindia/naxal; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim (news search returns Chinakuri rescue/mine-safety items, 2026 breach roundups and company knowledge-cards only; only new CIL filing is the 22 Dec Govt Nominee Director appointment); X search returns no official CIL/NCL/Ministry/CERT-In cyber post (only the older DailyDarkWeb Coal India VTC 107,199-file-links claim and unverified 'Naxal Cyber Team' posts); pacms.coalindia.in still NXDOMAIN at the authoritative coalindia.in nameservers (ns-1088.awsdns-08.org; Google and Cloudflare DoH status 3); coal.gov.in 200; www.coalindia.in 200 to sandbox this run (baseline 403 WAF block); www.nclcil.in 403 (baseline)."
+    },
     {
       "utc": "2026-12-25T18:50:00Z",
       "ist": "2026-12-26 00:20 IST",

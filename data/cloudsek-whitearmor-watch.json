@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-25T21:54:00Z",
-  "last_checked_ist": "2026-12-26 03:24 IST",
+  "last_checked_utc": "2026-12-25T22:54:00Z",
+  "last_checked_ist": "2026-12-26 04:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-25T22:54:00Z",
+      "ist": "2026-12-26 04:24 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-09-29 17:55 to 2026-12-25 18:32 UTC) does not carry the row, searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; victim page HTTP 200); RansomLook /api/recent (100 rows; window 2026-12-23 22:20 to 2026-12-25 21:19 UTC; row absent) but /api/group/whitearmor lists 46 posts and the CloudSEK row is unchanged (discovered 2026-12-22 21:21:03Z, magnet null, 1,285-char description same, same screen screenshots/whitearmor/Cracks in the Cloud.png; onion location available true, lastscrape 2026-12-25 22:13 UTC; CSX Group unchanged). Onion unreachable over Tor this run (9060 and 9150 listening; 24 GET attempts on index /, /post/cracks-in-the-cloud, /api/bootstrap and /api/posts/slug/cracks-in-the-cloud/public across both ports all failed at SOCKS5 connect, curl 97); whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”; newest blog post 22 Dec 2026) and no statement on this claim. No new report with its own evidence: hits are the 23–25 Dec IANS copy (Nation Press, New Kerala, Lokmat, ET Now), NDTV, cve.now, theartofservice roundup, Ransom_DB/DailyDarkWeb/The CyberSec Guru X posts and jark after dark Instagram, all repeating the unverified caveat."
+    },
     {
       "utc": "2026-12-25T21:54:00Z",
       "ist": "2026-12-26 03:24 IST",

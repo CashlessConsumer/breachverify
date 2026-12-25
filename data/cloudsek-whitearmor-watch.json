@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-25T07:54:00Z",
-  "last_checked_ist": "2026-12-25 13:24 IST",
+  "last_checked_utc": "2026-12-25T08:54:00Z",
+  "last_checked_ist": "2026-12-25 14:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-25T08:54:00Z",
+      "ist": "2026-12-25 14:24 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-12-22 20:05 to 2026-12-25 04:29 UTC) carries the row and searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot); RansomLook /api/recent (100 rows, window 2026-12-23 15:19 to 2026-12-25 09:19 UTC; row absent) but /api/group/whitearmor lists 46 posts and the CloudSEK row is unchanged (discovered 2026-12-22 21:21:03Z, magnet null, same screen screenshots/whitearmor/Cracks in the Cloud.png; onion location available false, lastscrape 2026-12-25 06:03 UTC; CSX Group unchanged). Onion partially reachable over Tor this run (9060 and 9150 listening; 9150 index / HTTP 200 896 B and /post/cracks-in-the-cloud HTTP 200 1735 B, both byte-identical to the 2026-12-24T0257Z captures; /api/bootstrap HTTP 200 32,159 B: 25 publications, post 337 created 2026-12-22T19:41:19Z, release_at null, locked false, released false, views 441 (was 437), 3 attachments unchanged — cloudsek.png 15,556 B, link CloudSEK → http://91.210.146.185:8765/, cloudsek2.png 11,938 B; post 339 CSX Group views 38 (was 36); post 326 Clickbus locked→released, unrelated; all 9060 GETs refused at SOCKS5 connect); whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”; latest blog post 22 Dec 2026) and no statement on this claim. No new report with its own evidence: hits are the 23 Dec IANS copy (newkerala, punjabkesari, lokmattimes, andhravilas, nationpress), NDTV, DataBreaches.net, cve.now, hookphish, jark after dark Instagram (moderate-confidence retaliation assessment, no new evidence), Ransom-DB/DailyDarkWeb X relays, breach.house and theartofservice roundup, all repeating the unverified caveat."
+    },
     {
       "utc": "2026-12-25T07:54:00Z",
       "ist": "2026-12-25 13:24 IST",

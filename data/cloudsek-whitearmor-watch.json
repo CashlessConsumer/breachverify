@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-25T18:02:00Z",
-  "last_checked_ist": "2026-12-25 23:32 IST",
+  "last_checked_utc": "2026-12-25T18:58:00Z",
+  "last_checked_ist": "2026-12-26 00:28 IST",
   "entries": [
+    {
+      "utc": "2026-12-25T18:58:00Z",
+      "ist": "2026-12-26 00:28 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-09-29 17:55 to 2026-12-25 14:11 UTC) does not carry the row, searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; victim page HTTP 200); RansomLook /api/recent (100 rows, window 2026-12-23 21:19 to 2026-12-25 19:19 UTC; row absent) but /api/group/whitearmor lists 46 posts and the CloudSEK row is unchanged (discovered 2026-12-22 21:21:03Z, magnet null, 1,285-char description same, same screen screenshots/whitearmor/Cracks in the Cloud.png; onion location available false, lastscrape 2026-12-25 16:05 UTC; CSX Group unchanged). Onion unreachable over Tor this run (9060 and 9150 listening; 22 GET attempts on index, /post/cracks-in-the-cloud and /api/publications across both ports all failed at SOCKS5 connect, curl 97); whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”; latest blog post 22 Dec 2026) and no statement on this claim. No new report with its own evidence: hits are the 23–25 Dec IANS copy (Nation Press, New Kerala, Punjab Kesari, Lokmat, The Hawk, Andhra Vilas, life.tw relay), Inc42 (sources close to CloudSEK deny 18 GB theft; Rahul Sasi cites AI-driven retaliation), TMC Insight/Cybermonit, TheCyberThrone 25 Dec roundup, ET CISO piece and Instagram relays."
+    },
     {
       "utc": "2026-12-25T18:02:00Z",
       "ist": "2026-12-25 23:32 IST",

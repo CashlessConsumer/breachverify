@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-24T21:50:00Z",
-  "last_checked_ist": "2026-12-25 03:20 IST",
+  "last_checked_utc": "2026-12-24T23:50:00Z",
+  "last_checked_ist": "2026-12-25 05:20 IST",
   "entries": [
+    {
+      "utc": "2026-12-24T23:50:00Z",
+      "ist": "2026-12-25 05:20 IST",
+      "status": "update",
+      "note": "Update: a new public Telegram channel @naxalitescyberforce2 (\"Naxalites Cyber Force official\", 109 subscribers, 13 messages in preview, ids 48-89, 18 Dec 13:36:49 UTC to 23 Dec 12:51:27 UTC) is being served: 18 Dec 13:36-13:45 UTC reposts of the Chinakuri blast claim (msgs 59-60) and the ten-entity 8 TB claim (msg 61, linking xforums thread 721043), 18 Dec 17:09 UTC \"Big New Coming In few Days\", and on 23 Dec 12:51:27 UTC (msg 89) an \"Official Announcement\" with a NEXALITES CYBER FORCE logo image: \"A gift for the Indian Government, Arriving for New Year ... 31 December, We Publish. Mark it in your calendar\" - a countdown/deadline, the first date the group has set, no files or samples attached; operator X account @Naxalmodi (\"Naxalites Cyber Wing\", joined 18 Dec 12:03:33 UTC, 11 tweets, links t.me/naxalitescyberforce2) returns HTTP 200 via fxTwitter (logged 404 in earlier runs); sibling channels created 18 Dec - NaxaCyberWin, nexalismcyberwing, Nexalitescyebrarmy (3 messages each, cross-links only); old @naxalitescyberforce and @naxalitescyberforce1 previews still 0 widgets; pacms.coalindia.in still NXDOMAIN at the authoritative coalindia.in nameservers (ns-1088.awsdns-08.org; Google and Cloudflare DoH status 3); no ransomware.live \"naxal*\" group (454) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites (404 no victims; coal only Kangra ZA), RansomLook groups 683, no search hit; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim; @Naxalites81 and @NaxalitesCyber 404 via fxTwitter, @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC); xforums.st thread ...721043/ 200 (79,244 B); coal.gov.in 200; www.coalindia.in 403 to sandbox (baseline WAF block); www.nclcil.in 403 (baseline)."
+    },
     {
       "utc": "2026-12-24T21:50:00Z",
       "ist": "2026-12-25 03:20 IST",

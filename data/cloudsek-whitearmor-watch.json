@@ -2,9 +2,21 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-25T08:54:00Z",
-  "last_checked_ist": "2026-12-25 14:24 IST",
+  "last_checked_utc": "2026-12-25T11:02:00Z",
+  "last_checked_ist": "2026-12-25 16:32 IST",
   "entries": [
+    {
+      "utc": "2026-12-25T11:02:00Z",
+      "ist": "2026-12-25 16:32 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-12-22 20:05 to 2026-12-25 04:29 UTC) carries the row and searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; victim page HTTP 200); RansomLook /api/recent (100 rows, window 2026-12-23 15:19 to 2026-12-25 09:19 UTC; row absent) but /api/group/whitearmor lists 46 posts and the CloudSEK row is unchanged (discovered 2026-12-22 21:21:03Z, magnet null, 1,285-char description same, same screen screenshots/whitearmor/Cracks in the Cloud.png; onion location available false, lastscrape 2026-12-25 06:03 UTC; CSX Group unchanged). Onion partially reachable over Tor this run (9060 and 9150 listening; 9060 index / HTTP 200 896 B sha256 5c67155e… and /post/cracks-in-the-cloud HTTP 200 1735 B sha256 3bfddacd…, both byte-identical to the 2026-12-24T0257Z captures; post API HTTP 200 1954 B: post 337, created 2026-12-22T19:41:19Z, release_at null, locked false, released false, views 444 (was 441), 3 attachments unchanged — cloudsek.png 15,556 B, link CloudSEK → http://91.210.146.185:8765/, cloudsek2.png 11,938 B; /api/bootstrap HTTP 200 32,157 B and /api/publications HTTP 200 32,119 B: 25 publications, post 339 CSX Group (views 43) and post 337 unchanged; several SOCKS5 empty replies, all 9150 connects refused); whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”; latest blog post 22 Dec 2026) and no statement on this claim. No new report with its own evidence: hits are the 24–25 Dec TMC Insight/Cybermonit piece, Instagram relays (Tholth, CyberNexora, vgtechnews), Inc42 (sources close to CloudSEK deny 18 GB theft; Rahul Sasi cites AI-driven retaliation), TheCyberThrone 25 Dec roundup and theartofservice roundup, all repeating the unverified caveat."
+    },
+    {
+      "utc": "2026-12-25T09:54:00Z",
+      "ist": "2026-12-25 15:24 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-12-22 20:05 to 2026-12-25 04:29 UTC) carries the row and searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; victim page HTTP 200); RansomLook /api/recent (100 rows, window 2026-12-23 15:19 to 2026-12-25 09:19 UTC; row absent) but /api/group/whitearmor lists 46 posts and the CloudSEK row is unchanged (discovered 2026-12-22 21:21:03Z, magnet null, 1,285-char description same, same screen screenshots/whitearmor/Cracks in the Cloud.png; onion location available false, lastscrape 2026-12-25 06:03 UTC; CSX Group unchanged). Onion mostly unreachable over Tor this run (9060 and 9150 listening; one 9060 GET of index / HTTP 200 896 B, sha256 5c67155e… identical to the 2026-12-24T0257Z capture; /post/cracks-in-the-cloud and /api/bootstrap failed (curl 000) on both ports across retries, as did all 9150 GETs); whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”; latest blog post 22 Dec 2026) and no statement on this claim. No new report with its own evidence: hits are the 23–25 Dec IANS copy, Inc42 (sources close to CloudSEK deny 18 GB theft; Rahul Sasi cites AI-driven retaliation), TMC Insight analysis, TheCyberThrone 25 Dec roundup, ET CISO piece and Instagram/X relays, all repeating the unverified caveat."
+    },
     {
       "utc": "2026-12-25T08:54:00Z",
       "ist": "2026-12-25 14:24 IST",

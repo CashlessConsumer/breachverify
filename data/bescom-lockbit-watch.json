@@ -2,9 +2,15 @@
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
   "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established",
-  "last_checked_utc": "2026-12-26T21:54:00Z",
-  "last_checked_ist": "2026-12-27 03:24 IST",
+  "last_checked_utc": "2026-12-26T22:54:00Z",
+  "last_checked_ist": "2026-12-27 04:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T22:54:00Z",
+      "ist": "2026-12-27 04:24 IST",
+      "status": "no change",
+      "note": "No change: ransomware.live and RansomLook both 404 for BESCOM (no leak-site card); bescom.org and srtpv.bescom.org still time out on 443 from ocitwo (control example.com 200); x_search finds no new post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @KarnatakaCops (only the original @TheThreatWire post, 26 Dec 12:16 UTC); CERT-In homepage and advisory page carry no BESCOM/LockBit/Karnataka mention; no FIR/complaint copy or BESCOM press release. Google News RSS returns only the same 26 Dec restatements (latest Business Standard 14:42 UTC; also Rediff, Deccan Herald 15:04, Social News XYZ 15:37) — no new evidence, no data-theft or ransom claim, no restoration report."
+    },
     {
       "utc": "2026-12-26T21:54:00Z",
       "ist": "2026-12-27 03:24 IST",

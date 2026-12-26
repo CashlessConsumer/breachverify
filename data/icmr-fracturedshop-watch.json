@@ -2,9 +2,21 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2026-12-25T23:22:32Z",
-  "last_checked_ist": "2026-12-26 04:52 IST",
+  "last_checked_utc": "2026-12-26T02:20:47Z",
+  "last_checked_ist": "2026-12-26 07:50 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T02:20:47Z",
+      "ist": "2026-12-26 07:50 IST",
+      "status": "no change",
+      "note": "No change: x_search over @UIDAI/@TheThreatWire/@DailyDarkWeb since 25 Dec 2026 returns nothing new on ICMR/100K sample/FracturedShop/@resituated — UIDAI's 25 Dec posts remain unrelated (2136386499759505515 governance, 2136431766147871014 children's mandatory biometric update); no TheThreatWire or DailyDarkWeb ICMR hits; only continued chatter on the separate 198 GB forum listing (ET NOW 2136295867648799057, Grok 2136422566977732690/2136423314088239468/2136455539508867279, all already logged), no @resituated or FracturedShop mentions. t.me/s/FracturedShop 200, still only the two service messages (channel created 18:22 UTC, renamed 18:28 UTC, 7 Jun 2026), no posts. icmr.gov.in 200 and /press-releases 200, 0 breach/leak/Aadhaar/ransom hits; announcements unchanged (fellowships result, EoI for ToT 4 Jan 2027, stem-cell RCT notice, STS 2024 interim-report portal). UIDAI home 200 via ocitwo (redirects to /hi, only 'plug leakages' boilerplate) and press-releases 200 via ocitwo, latest still 21-12-2026, 0 ICMR/breach hits. ransomware.live searchvictims/ICMR still the single 2025-03-17 babuk2 row (icmr.gov.in, data_size null); RansomLook /api/search/ICMR still 404. CERT-In advisories listing (PUBADVLIST) 200 via ocitwo, 0 ICMR/UIDAI/Aadhaar entries. Web search (news, day) for the three queries returns nothing relevant; no newsroom report. File not downloaded or viewed."
+    },
+    {
+      "utc": "2026-12-26T00:22:58Z",
+      "ist": "2026-12-26 05:52 IST",
+      "status": "no change",
+      "note": "No change: x_search over @UIDAI/@TheThreatWire/@DailyDarkWeb since 25 Dec 2026 returns no posts on ICMR/Aadhaar/100K sample/FracturedShop/@resituated — UIDAI's 25 Dec posts remain unrelated (2136386499759505515 governance, 2136431766147871014 children's mandatory biometric update); no TheThreatWire or DailyDarkWeb hits; no new UIDAI statement. t.me/s/FracturedShop 200, still only the two service messages (channel created 18:22 UTC, renamed 18:28 UTC, 7 Jun 2026), no posts, 7 subscribers. icmr.gov.in 200 and /press-releases 200, 0 breach/leak/Aadhaar hits; announcements unchanged (fellowships result, EoI for ToT 4 Jan 2027, stem-cell RCT notice, STS 2024 interim-report portal). UIDAI home 200 via ocitwo (redirects to /hi, only 'plug leakages' boilerplate) and press-releases 200 via ocitwo, latest still 21-12-2026, 0 ICMR/breach hits. ransomware.live searchvictims/ICMR still the single 2025-03-17 babuk2 row (icmr.gov.in, data_size null); RansomLook /api/search/ICMR still 404. CERT-In advisories listing (PUBADVLIST) 200 via ocitwo, 0 ICMR/UIDAI/Aadhaar entries. Web search (news, day) for the three queries returns nothing relevant; no newsroom report. File not downloaded or viewed."
+    },
     {
       "utc": "2026-12-25T23:22:32Z",
       "ist": "2026-12-26 04:52 IST",

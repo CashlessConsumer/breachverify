@@ -1,7 +1,7 @@
 {
   "site": "https://breachverify.cashlessconsumer.in/",
   "owner": "CyberOpsec — CashlessConsumer",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "claims": [
     {
       "slug": "icmr-fracturedshop",
@@ -23,15 +23,15 @@
       "entity": "CloudSEK (cloudsek.com) — cybersecurity threat-intelligence company, founded 2015; Singapore-registered, with Indian operations and investors",
       "country": "IN",
       "claim_date": "2026-12-22",
-      "title": "CloudSEK on the WhiteArmor leak site: an 18 GB claim, no sample shown",
-      "claim": "WhiteArmor leak-site post \"Cracks in the Cloud....\" (22 Dec 2026 19:41 UTC): claims 18 GB of CloudSEK internal data — 143 internal services with env vars and credentials, AWS configs (EKS, RDS, EC2), 4,860 academy learner records with 1,797 emails, a MongoDB Atlas admin connection with bcrypt hashes and OTPs, HubSpot and Salesforce data, internal docs via a Gotenberg auth bypass. Trackers: ransomware.live (discovered 21:15 UTC), RansomLook (21:21 UTC), cti.fyi (intercept 20:07:59 UTC), Breachsense (says 21 Dec).",
-      "level": "L1",
-      "verdict": "claim captured — 18 GB asserted in prose only; card shows 3 files, no file tree or sample; breach not established",
+      "title": "CloudSEK on the WhiteArmor leak site: the files are real, the 18 GB is not",
+      "claim": "WhiteArmor leak-site post \"Cracks in the Cloud....\" (22 Dec 2026 19:41 UTC) claiming 18 GB of CloudSEK internal data — 143 internal services with env vars and credentials, AWS configs, 4,860 academy learner records with 1,797 emails, a MongoDB Atlas admin connection, HubSpot and Salesforce data, internal docs via a Gotenberg auth bypass. The post's link attachment moved to http://31.59.102.164:8765 on 26 Dec and served a plain directory listing: 14,964 files, 1,443,627,034 bytes measured. We mirrored 14,844 files (193 MB) and read them: 3,404 alert configurations for the largest 20 clients across 312 named client organisations, 4 ServiceNow tenants reporting 76,741,813 rows, 148 integration tokens in a downloaded 100-organisation slice (418 organisations in the token manifest), 4,860 academy learner rows (1,795 distinct address strings vs 1,797 claimed), 972,311 alert-ledger and 178,597 takedown-ledger records, 142 internal service entries / 4,492 routes. Categories match; the 18 GB figure is contradicted at 1.44 GB (12.5x gap); HubSpot/Salesforce not corroborated. No token was tested, no CloudSEK system queried, no client contacted, no PII published.",
+      "level": "L3",
+      "verdict": "sample-verified — the corpus is CloudSEK operating data covering 312 named client organisations; the 18 GB figure is contradicted at 1.44 GB; token liveness not tested; CloudSEK has not confirmed",
       "page": "pages/cloudsek-whitearmor.html",
       "url": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
       "watch": "data/cloudsek-whitearmor-watch.json",
-      "status": "unverified claim · breach not established",
-      "reviewed": "2026-12-23"
+      "status": "verified listing · sample-verified L3 · claimed size contradicted · no vendor confirmation",
+      "reviewed": "2026-12-26"
     },
     {
       "slug": "embassy-of-india-usa-kushsec",

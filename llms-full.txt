@@ -243,16 +243,40 @@ breach and 8 TB scale not established. Hourly watcher log on the page
 
 22 Dec 2026, 19:41 UTC: the WhiteArmor extortion group posted "Cracks in the Cloud...." naming
 CloudSEK (cloudsek.com) and claiming 18 GB of its internal data — 143 internal services with
-credentials, AWS configs (EKS, RDS, EC2), 4,860 academy learner records with 1,797 emails, a
-MongoDB Atlas admin connection with bcrypt hashes and OTPs, HubSpot/Salesforce data, internal
-docs via a Gotenberg auth bypass. Trackers mirrored the card (ransomware.live 21:15 UTC,
-RansomLook 21:21 UTC, cti.fyi intercept 20:07 UTC; Breachsense says 21 Dec). The index card
-shows 3 FILE(S) and no deadline; the post shows no file tree, sample, hash or size listing.
-The onion was unreachable over Tor at check (SOCKS5 9060/9150) and the clearnet mirror did not
-resolve, so the card is archived through tracker screenshots, not re-read at source. Context:
-CloudSEK published research on the group's affiliate panel on 17 Dec; the group answered on
-18 Dec with "Response regarding the recent CloudSEK article". No statement from CloudSEK was
-found (site, blog index, updates page checked 23 Dec; cloudsek.com HTTP 200). The post's
-allegations about CloudSEK's conduct are unsupported by anything attached and are not repeated
-as fact. Level: L1 captured; "CloudSEK was breached" not established. Watcher log on the page
-(data/cloudsek-whitearmor-watch.json).
+credentials, AWS configs, 4,860 academy learner records with 1,797 emails, a MongoDB Atlas admin
+connection, HubSpot/Salesforce data, internal docs via a Gotenberg auth bypass. Trackers mirrored the
+card (ransomware.live 21:15 UTC, RansomLook 21:21 UTC, cti.fyi intercept 20:07 UTC). Through 25 Dec the
+post showed only two PNG chat screenshots and a link to http://91.210.146.185:8765/ that did not
+answer: level L1 captured, breach not established.
+
+26 Dec 2026: the link attachment was repointed to http://31.59.102.164:8765 and answered over plain
+HTTP with a directory listing — no login, no captcha. Enumerated and HEADed: 14,964 files in 167
+directories, 1,443,627,034 bytes (1.44 GB / 1.34 GiB), all HTTP 200, Last-Modified mostly
+2026-12-22 19:35:17 UTC. The post claims 18 GB: a 12.5x gap. With operator authorisation we mirrored
+14,844 non-empty files of at most 2 MB plus ledger state files (193,061,900 bytes, 13.4% of the corpus
+by size, 99.2% by count; per-file SHA-256, 0 errors; 120 files / 1.25 GB skipped). Nothing was executed.
+
+What the corpus contains: 3,404 alert configurations for the largest 20 clients, 1,434 active, 1,148
+active with no delivery route, 267 with integrations, 95,356 report-catalogue rows; a token manifest
+covering 418 organisations, with 148 tokens (126 two-way, 22 polling) and 15,267 change-log rows in the
+downloaded 100-organisation slice; 4 ServiceNow tenants across 3 organisations reporting 76,741,813 rows
+over 52 tables (43,812 on disk); 972,311 alert-ledger records (282 recipients / 139 domains) and 178,597
+takedown-ledger records (5,160 recipients / 405 domains); 4,860 academy learner rows with 2,781 names and
+1,795 distinct address strings against the claimed 1,797; 142 service entries, 139 alive, 4,492 routes
+across 118 services, 1,114 with no auth label; an Atlas admin user on a small database and a working
+Gotenberg auth bypass. Client organisations named: 312 across all sources — including Tata
+Communications, NPCI, CAMS, Paytm, HCLTech, Kotak Mahindra Bank, Sundaram Finance, ICICI Bank, BSE,
+Federal Bank, IndiGo/InterGlobe, Straive, Bank of India, Maruti Suzuki, CDSL, EXL Service, Indra, Infinx,
+Emaar and Flipkart on alert volume, and Meesho, Bank of Baroda, Union Bank, Canara Bank, Reliance Retail,
+HDFC Bank, Interactive Brokers, Dream11, TVS Motor and Mashreq Bank only as takedown-ledger names. 120 of
+312 names are confirmed by a leaked organisation record; 192 are inferred. No address, staff name, token
+or credential is published.
+
+Claim scorecard: data listing L3 sample-verified; "18GB" contradicted (1.44 GB); "143 services" partial
+(142 entries, 139 alive, 118 services with routes); "4,860 records / 1,797 emails" confirmed with a
+two-address recount gap; MongoDB Atlas admin and Gotenberg bypass confirmed; HubSpot/Salesforce not
+corroborated (marketing forms and Wayback captures only, no Salesforce records); token liveness not
+tested — testing would mean presenting stolen credentials to a live service. CloudSEK's CEO posted on
+23 Dec about a "massive AI attack campaign" and law-enforcement referral, but as of 26 Dec the company
+has confirmed neither data access nor any category. Level: L3 sample-verified; L4 not reached. Watcher
+log on the page (data/cloudsek-whitearmor-watch.json).

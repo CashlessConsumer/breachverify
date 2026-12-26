@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="author" content="CashlessConsumer">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CloudSEK on the WhiteArmor leak site: an 18 GB claim, no sample shown | BreachVerify · CashlessConsumer</title>
-<meta name="description" content="On 22 Dec 2026 the WhiteArmor extortion group posted 'Cracks in the Cloud....' naming CloudSEK (cloudsek.com): it claims 18 GB of internal data, AWS configs and 4,860 academy learner records. The post carries 2 small PNG chat screenshots and a link named 'CloudSEK' (host unreachable from here). No deadline, archive size, hash or data sample. On 23 December 2026 (02:13 UTC) CloudSEK's CEO addressed the campaign publicly: he said the group launched a “massive AI attack campaign” to get CloudSEK's 17 Dec research removed, said CloudSEK “won't be backing down” and had shared details with law enforcement — a statement about the attack, not a confirmation of the claimed data. L1 captured; breach not established.">
+<title>CloudSEK on the WhiteArmor leak site: the files are real, the 18 GB is not | BreachVerify · CashlessConsumer</title>
+<meta name="description" content="WhiteArmor's 22 Dec 2026 post naming CloudSEK (cloudsek.com) claimed 18 GB of internal data and showed nothing. On 26 December its link answered with a plain directory listing: 14,964 files, 1,443,627,034 bytes — 1.44 GB, 12.5x less than claimed. We mirrored 14,844 files (193 MB) and read them. The corpus is CloudSEK operational data: 3,404 alert configs across 312 named client organisations, 4 ServiceNow tenants reporting 76.7M rows, 148 integration tokens in a 100-org slice, 4,860 academy learner rows and two notification ledgers (972,311 and 178,597 records). The categories match the claim; the 18 GB figure and the HubSpot/Salesforce claim do not. Token liveness not tested; CloudSEK has not confirmed. L3 sample-verified: the client exposure is real, the claimed size is not.">
 <meta name="theme-color" content="#0a0e0a">
 <link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,8 +17,8 @@
 <meta name="color-scheme" content="dark">
 <meta property="og:site_name" content="CashlessConsumer · BreachVerify">
 <meta property="og:type" content="article">
-<meta property="og:title" content="CloudSEK on the WhiteArmor leak site: an 18 GB claim, no sample shown">
-<meta property="og:description" content="WhiteArmor's 22 Dec 2026 post names CloudSEK and claims 18 GB. It carries 2 small PNG chat screenshots and a link named 'CloudSEK' (unreachable from here). No deadline, archive size or data sample. CloudSEK's CEO addressed an attack campaign on 23 Dec without confirming any data access. L1 captured; breach not established.">
+<meta property="og:title" content="CloudSEK on the WhiteArmor leak site: the files are real, the 18 GB is not">
+<meta property="og:description" content="WhiteArmor claimed 18 GB of CloudSEK data and showed nothing. On 26 Dec its link answered: 14,964 files, 1.44 GB. We mirrored and read 14,844 of them — alert configs for 312 named client orgs, 4 ServiceNow tenants, 148 integration tokens, 4,860 learner rows. Categories match; 18 GB and HubSpot/Salesforce do not. L3 sample-verified.">
 <meta property="og:url" content="https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html">
 <meta property="og:image" content="https://breachverify.cashlessconsumer.in/images/og.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="og:image:alt" content="breachverify.cashlessconsumer.in — India breach-claim verification by CashlessConsumer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@logic">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "CloudSEK on the WhiteArmor leak site: an 18 GB claim, no sample shown", "description": "WhiteArmor's 22 Dec 2026 leak-site post names CloudSEK (cloudsek.com) and claims 18 GB of internal data. It carries 2 small PNG chat screenshots and a link named 'CloudSEK' (unreachable from here). No deadline, archive size or data sample. On 23 December 2026 (02:13 UTC) CloudSEK's CEO addressed the campaign publicly: he said the group launched a “massive AI attack campaign” to get CloudSEK's 17 Dec research removed, said CloudSEK “won't be backing down” and had shared details with law enforcement — a statement about the attack, not a confirmation of the claimed data. L1 captured; breach not established.", "url": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "2026-12-23", "dateModified": "2026-12-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "CloudSEK on the WhiteArmor leak site: the files are real, the 18 GB is not", "description": "WhiteArmor's 22 Dec 2026 post naming CloudSEK (cloudsek.com) claimed 18 GB of internal data and showed nothing. On 26 December its link answered with a plain directory listing: 14,964 files, 1,443,627,034 bytes — 1.44 GB, 12.5x less than claimed. We mirrored 14,844 files (193 MB) and read them. The corpus is CloudSEK operational data: 3,404 alert configs across 312 named client organisations, 4 ServiceNow tenants reporting 76.7M rows, 148 integration tokens in a 100-org slice, 4,860 academy learner rows and two notification ledgers (972,311 and 178,597 records). The categories match the claim; the 18 GB figure and the HubSpot/Salesforce claim do not. Token liveness not tested; CloudSEK has not confirmed. L3 sample-verified: the client exposure is real, the claimed size is not.", "url": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "2026-12-23", "dateModified": "2026-12-26"}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -70,17 +70,21 @@
     <div class="inner">
       <div class="crumb"><a href="../index.html">breachverify</a> / CloudSEK · WhiteArmor</div>
       <span class="kicker">🛡️ Claim verification · ransomware extortion</span>
-      <h1>CloudSEK on the WhiteArmor leak site: an 18 GB claim, no sample shown</h1>
+      <h1>CloudSEK on the WhiteArmor leak site: the files are real, the 18 GB is not</h1>
       <p class="lede">
         On 22 December 2026 the extortion group <strong>WhiteArmor</strong> published a leak-site
-        post titled <strong>“Cracks in the Cloud....”</strong>. Its text names
+        post titled <strong>“Cracks in the Cloud....”</strong> naming
         <strong>CloudSEK</strong> (cloudsek.com), a cybersecurity threat-intelligence company, and
-        claims <strong>18 GB</strong> of its internal data. The post follows CloudSEK’s
-        17 December research on the group’s affiliate panel and the group’s 18 December rebuttal.
-        We reached the group’s onion this evening (23 Dec, 15:54 UTC). The post carries three
-        attachments: two small PNG chat screenshots (now fetched and read; no CloudSEK data in
-        them) and a link to an external host that did not answer from here. No archive listing,
-        size, hash or data sample. On 23 December (02:13 UTC) CloudSEK's CEO posted publicly<sup><a href="#ref-ceo">1</a></sup> about a “massive AI attack campaign” by the group: he says CloudSEK “won't be backing down” and reported it to law enforcement. The post does not confirm data access, the 18 GB figure or any data category.
+        claiming <strong>18 GB</strong> of its internal data. For three days the post showed nothing
+        but two chat screenshots and a dead link. On 26 December the link moved to a new host and
+        answered with a plain <strong>directory listing</strong>: <strong>14,964 files,
+        1,443,627,034 bytes</strong> — <strong>1.44 GB</strong>, not 18 GB. We mirrored
+        <strong>14,844 of those files</strong> (193 MB) after the operator authorised it, and read
+        them. They are CloudSEK operating data: alert configurations, incident exports, ServiceNow
+        tenants, integration tokens, learner records and notification ledgers, covering
+        <strong>312 named client organisations</strong>. The categories the group claimed are real;
+        its headline size is not. CloudSEK has <strong>not</strong> confirmed any of it, the leaked
+        tokens were never tested, and no client was contacted.
       </p>
       <p class="small" style="color:var(--muted);margin-top:14px">
         <b>Watcher note:</b> an hourly watcher re-checks the trackers, the leak source and
@@ -88,10 +92,10 @@
         full log: <a href="#watch">Watcher log</a>.
       </p>
       <div class="stats">
-        <div class="stat-card"><div class="num">22 Dec 19:41</div><div class="label">leak-site post published (UTC, card timestamp)</div></div>
-        <div class="stat-card"><div class="num">18 GB</div><div class="label">claimed in the post text; unverified, nothing shown</div></div>
-        <div class="stat-card"><div class="num">3</div><div class="label">attachments: 2 PNG chat screenshots (opened) + 1 external link (unreachable)</div></div>
-        <div class="stat-card"><div class="num">1</div><div class="label">public statement from CloudSEK (CEO, 23 Dec 2026): campaign confirmed, data not confirmed</div></div>
+        <div class="stat-card"><div class="num">1.44 GB</div><div class="label">measured at the link: 14,964 files, all answering HTTP 200 (claimed: 18 GB)</div></div>
+        <div class="stat-card"><div class="num">14,844</div><div class="label">files mirrored and read (193 MB, 13.4% of the corpus by size, 99% by count)</div></div>
+        <div class="stat-card"><div class="num">312</div><div class="label">client organisations named across the leaked files</div></div>
+        <div class="stat-card"><div class="num">L3</div><div class="label">sample-verified: the data claim holds, the size claim does not</div></div>
       </div>
       <div class="cta-row">
         <a class="cta ghost" href="../index.html#claims">All breach verifications</a>
@@ -104,33 +108,53 @@
     <div class="callout">
       <div class="co-title">TL;DR</div>
       <ul style="margin-bottom:0">
-        <li><strong>The claim:</strong> WhiteArmor says it holds 18 GB of CloudSEK’s internal data:
+        <li><strong>The claim:</strong> WhiteArmor said it held 18 GB of CloudSEK’s internal data:
         143 internal services with credentials, AWS configs, 4,860 academy learner records with
         1,797 emails, a MongoDB Atlas admin connection, HubSpot/Salesforce data and internal docs.
-        It also says CloudSEK tried to negotiate with and threaten the group.</li>
-        <li><strong>What the source actually shows:</strong> a real leak-site post with that title
-        and text exists on WhiteArmor’s board (archived screenshots; tracker rows by ransomware.live
-        and RansomLook; cti.fyi capture). The post carries <strong>3 attachments</strong>:
-        <code>cloudsek.png</code> (15,556 B) and <code>cloudsek2.png</code> (11,938 B), both
-        darkened chat screenshots of three messages (a threat; a payment notice), plus a link named
-        “CloudSEK” to <code>http://91.210.146.185:8765/</code> which did not answer from here. No
-        deadline, countdown, archive size, hash or CloudSEK data sample. The 18 GB and every data
-        category come only from the group’s prose.</li>
-        <li><strong>What CloudSEK has said:</strong> its CEO, Rahul Sasi, posted on LinkedIn on 23 December
-        2026 (02:13 UTC) that the group “launched a massive AI attack campaign against CloudSEK to get us
-        to delete our blog”, that CloudSEK “won't be backing down” and has shared details with law
-        enforcement.<sup><a href="#ref-ceo">1</a></sup> He does not confirm data access, the 18 GB figure or
-        any category; cloudsek.com, its blog and updates page carried no notice, checked 23 Dec 2026.</li>
-        <li><strong>What we could not find:</strong> any archive size, hash, file tree or sample of
-        CloudSEK data, any independent corroboration, and any newsroom report with evidence of its own.
-        NDTV (via IANS) and DataBreaches.net reported the claim on 23 Dec; both say it is not
-        independently verified, and the rest is a relay of the card.<sup><a href="#ref-news">2</a></sup></li>
-        <li><strong>Our level:</strong> <strong>L1 · captured</strong>. The post exists and is
-        archived; “CloudSEK was breached” is <strong>not established</strong>.</li>
-        <li><strong>If you are a customer:</strong> nothing verified proves your data was taken. If
-        you are a CloudSEK customer or Academy learner, ask CloudSEK directly, keep a unique
-        password and 2FA, and treat messages citing “the CloudSEK leak” as phishing until the
-        company says otherwise.</li>
+        It also accused CloudSEK of negotiating with and threatening the group.</li>
+        <li><strong>Wednesday to Friday, nothing shown.</strong> A real leak-site post existed
+        (archived screenshots; ransomware.live, RansomLook and cti.fyi rows) carrying
+        <strong>3 attachments</strong>: two small PNG chat screenshots and a link to
+        <code>http://91.210.146.185:8765/</code> that did not answer. No size, hash, file tree or
+        sample — so we kept it at <strong>L1 · captured</strong>.</li>
+        <li><strong>26 December: the link answered.</strong> The attachment moved to
+        <code>http://31.59.102.164:8765</code> and served a plain-HTTP directory listing with no
+        login and no captcha. Measured by HEAD on every path: <strong>14,964 files, 167
+        directories, 1,443,627,034 bytes = 1.44 GB</strong>. The post claims 18 GB: a
+        <strong>12.5× gap</strong> the group never explains. With the operator’s authorisation we
+        mirrored <strong>14,844 non-empty files of 2 MB or less</strong> (<strong>193 MB</strong>, 99% of the
+        corpus by count, 13.4% by size; 120 files / 1.25 GB skipped) and read them. Nothing was
+        executed; no credential was used anywhere.</li>
+        <li><strong>What the files are.</strong> CloudSEK operating data, not a random dump:
+        <strong>3,404 alert configurations</strong> (1,434 active) for <strong>312 named client
+        organisations</strong>; <strong>4 ServiceNow tenants</strong> reporting 76,741,813 rows
+        across 52 tables; <strong>418 organisations hold a live integration token</strong> in the
+        manifest, and the downloaded 100-org slice carries <strong>148 tokens</strong> plus 15,267
+        change-log rows; <strong>4,860 academy learner rows</strong> with 1,795 distinct address
+        strings (the group said 1,797); two notification ledgers of <strong>972,311</strong> and
+        <strong>178,597</strong> records; an internal map of <strong>4,492 routes across 118
+        services</strong>, 1,114 of them carrying no auth label. The claimed MongoDB Atlas admin
+        access and Gotenberg auth bypass are both real in the files. The claimed HubSpot and
+        Salesforce data is not: the HubSpot slice is marketing-site forms and Wayback captures, and
+        no Salesforce records exist.</li>
+        <li><strong>What we did not do:</strong> we did not test whether a single leaked token still
+        works, did not call CloudSEK’s systems, did not contact any named client, and published no
+        email address, staff name, token, key or credential. Token liveness and the exact client
+        attribution are <strong>not tested</strong>.</li>
+        <li><strong>What CloudSEK has said:</strong> its CEO, Rahul Sasi, posted on 23 December 2026
+        (02:13 UTC) about a “massive AI attack campaign” to get CloudSEK’s research removed, said
+        CloudSEK “won't be backing down” and that it had gone to law enforcement.<sup><a href="#ref-ceo">1</a></sup>
+        As of 26 December, cloudsek.com, its blog and its updates page carry no breach notice and no
+        confirmation or denial of data access.</li>
+        <li><strong>Our level:</strong> <strong>L3 · sample-verified</strong> for “the group holds
+        CloudSEK client and internal data” — we read 14,844 files and matched them to the claim’s
+        categories. <strong>Contradicted</strong> for “18 GB”. <strong>Not reached</strong>: L4,
+        because CloudSEK has not confirmed and no independent party has analysed the corpus.</li>
+        <li><strong>If you are a CloudSEK customer:</strong> this is no longer a claim to wait out.
+        Assume your alert routing, SOC contact addresses, integration tokens and incident titles may
+        be in someone else’s hands, ask CloudSEK for your token revocation status in writing, and
+        treat any message that quotes your own alert or incident details as the real thing, because
+        it can now be.</li>
       </ul>
     </div>
 
@@ -139,11 +163,12 @@
       <nav aria-label="On this page">
         <a href="#claim"><span class="toc-n">01</span>The claim, as posted</a>
         <a href="#source"><span class="toc-n">02</span>What the source actually shows</a>
-        <a href="#verification"><span class="toc-n">03</span>Our verification</a>
-        <a href="#watch"><span class="toc-n">04</span>Watcher log</a>
-        <a href="#limits"><span class="toc-n">05</span>What we did not do</a>
-        <a href="#settle"><span class="toc-n">06</span>What would actually settle it</a>
-        <a href="#advice"><span class="toc-n">07</span>If you are a customer of CloudSEK</a>
+        <a href="#corpus"><span class="toc-n">03</span>What the files actually contain</a>
+        <a href="#verification"><span class="toc-n">04</span>Our verification</a>
+        <a href="#watch"><span class="toc-n">05</span>Watcher log</a>
+        <a href="#limits"><span class="toc-n">06</span>What we did and did not do</a>
+        <a href="#settle"><span class="toc-n">07</span>What would actually settle it</a>
+        <a href="#advice"><span class="toc-n">08</span>If you are a CloudSEK customer</a>
         <a href="#pays"><span class="toc-n">08</span>Who pays</a>
         <a href="#method"><span class="toc-n">09</span>Method &amp; sources</a>
       </nav>
@@ -168,7 +193,7 @@
             <tr><td>Claim text</td><td>“We hold CloudSEK’s full internal stack: 143 mapped internal services with env vars and credentials, their AWS infrastructure configs (EKS, RDS, EC2), 4,860 academy learner records with 1,797 emails, a leaked MongoDB Atlas admin connection with bcrypt hashes and OTPs, HubSpot and Salesforce data, internal docs via a Gotenberg auth bypass, and their support and incident operations. 18GB.”</td></tr>
             <tr><td>Date claimed / first seen</td><td>22 Dec 2026 19:41 UTC (card timestamp; ransomware.live attackdate matches). cti.fyi intercept 20:07:59 UTC; RansomLook 21:21:03 UTC; Breachsense reports 21 Dec 2026 (conflicts with the card; not used).</td></tr>
             <tr><td>Ransom demand / data size / domain</td><td>Ransom demand: none published. Data size: 18 GB, prose only. Domain: blank on ransomware.live; cti.fyi records cloudsek.com. Deadline: none.</td></tr>
-            <tr><td>Publication state</td><td>Public post, read at source on the onion 23 Dec 15:54 UTC (read again at 21:54 UTC, 332 views). 3 attachments: <code>cloudsek.png</code> (15,556 B) and <code>cloudsek2.png</code> (11,938 B) — chat screenshots, opened by the operator at 16:19 UTC — and link “CloudSEK” → <code>http://91.210.146.185:8765/</code> (no response from here). Not locked, no release timer, not marked released; 264 views at 15:54 UTC, 275 at 16:18 UTC. No file tree, archive size, hash or sample of CloudSEK data observed. On 24 Dec 00:02 UTC the board briefly moved behind a password gate: the index, post and public API all redirected (HTTP 303) to a <code>/login</code> page titled “VX UNDERGROUND — file repository · private archive” (no credential attempted). By 02:57 UTC the standard WhiteArmor board was back — index and post pages byte-identical to the 15:54 UTC capture, post metadata unchanged (same 3 attachments, no timer, not locked, not released), 344 views. On 26 Dec 00:54 UTC the post page and post JSON were unchanged in text (476 views; release_at null, locked false, released false) but the link attachment “CloudSEK” now points at <code>http://31.59.102.164:8765</code> with a size label “18GB” (it was <code>http://91.210.146.185:8765/</code> with no size through 25 Dec 21:54 UTC; not fetched), and the board index moved behind a human-verification captcha: <code>/</code> → HTTP 302 to <code>/verify?next=/</code> (HTTP 200, 6,079 B, “Human verification”), <code>/api/publications</code> HTTP 403 <code>{"error":"Captcha required"}</code> (not solved, no form submitted).</td></tr>
+            <tr><td>Publication state</td><td>Public post, read at source on the onion 23 Dec 15:54 UTC (read again at 21:54 UTC, 332 views). 3 attachments: <code>cloudsek.png</code> (15,556 B) and <code>cloudsek2.png</code> (11,938 B) — chat screenshots, opened by the operator at 16:19 UTC — and link “CloudSEK” → <code>http://91.210.146.185:8765/</code> (no response from here). Not locked, no release timer, not marked released; 264 views at 15:54 UTC, 275 at 16:18 UTC. No file tree, archive size, hash or sample of CloudSEK data observed. On 24 Dec 00:02 UTC the board briefly moved behind a password gate: the index, post and public API all redirected (HTTP 303) to a <code>/login</code> page titled “VX UNDERGROUND — file repository · private archive” (no credential attempted). By 02:57 UTC the standard WhiteArmor board was back — index and post pages byte-identical to the 15:54 UTC capture, post metadata unchanged (same 3 attachments, no timer, not locked, not released), 344 views. On 26 Dec 00:54 UTC the post page and post JSON were unchanged in text (476 views; release_at null, locked false, released false) but the link attachment “CloudSEK” now points at <code>http://31.59.102.164:8765</code> with a size label “18GB” (it was <code>http://91.210.146.185:8765/</code> with no size through 25 Dec 21:54 UTC; that host never answered), and the board index moved behind a human-verification captcha: <code>/</code> → HTTP 302 to <code>/verify?next=/</code> (HTTP 200, 6,079 B, “Human verification”), <code>/api/publications</code> HTTP 403 <code>{"error":"Captcha required"}</code> (not solved, no form submitted). By 26 Dec the link host itself was up: <code>http://31.59.102.164:8765</code> served a plain directory listing of 14,964 files, 1.44 GB measured, which we then read — see <a href="#corpus">What the files actually contain</a>.</td></tr>
           </tbody>
         </table>
       </div>
@@ -202,13 +227,13 @@
       <code>locked</code> false, <code>released</code> false), but the link attachment “CloudSEK”
       now points at <code>http://31.59.102.164:8765</code> (no trailing slash) and carries a size
       label “18GB”; through 25 Dec 21:54 UTC it was <code>http://91.210.146.185:8765/</code> with
-      no size field. The link was not requested. The same hour the board’s index <code>/</code>
+      no size field. The same hour the board’s index <code>/</code>
       began answering HTTP 302 → <code>/verify?next=/</code>, a 6,079 B page headed “Human
       verification” with an inline SVG text captcha (not solved, no form submitted), and
       <code>/api/publications</code> began returning HTTP 403 <code>{"error":"Captcha required"}</code>
       instead of the ~31 KB listing. No file tree, file name, hash, deadline, price or sample
-      appeared. A size label on a link the group itself hosts is the group’s own number; it is not
-      an archive size we can check, and we did not open the link.</p>
+      appeared on the post itself. A size label on a link the group itself hosts is the group’s own
+      number; it is not an archive size we can check.</p>
       <p><strong>What the two PNGs contain.</strong> Both are dark-themed chat screenshots, 3
       message bubbles in all, with no visible sender, handle, timestamp or phone chrome:
       <code>cloudsek.png</code> (423×165 px) — “Well then please go ahead, your parents will go to
@@ -220,12 +245,13 @@
       precedes the threat), so they prove only that these screenshots exist; they show no CloudSEK
       data. The names inside them are those of unverified third parties.</p>
       <p><strong>The link.</strong> <code>http://91.210.146.185:8765/</code> did not respond from
-      this host: direct GET timed out, SOCKS5 over 9060 and 9150 timed out, and the port looks
-      filtered. The same IP answers on port 80 with a bare nginx (Ubuntu) 404. If a host exists
-      there, it was not reachable while we checked (16:20–16:24 UTC).</p>
+      this host on 23–25 Dec: direct GET timed out, SOCKS5 over 9060 and 9150 timed out, and the
+      port looked filtered; the same IP answers on port 80 with a bare nginx (Ubuntu) 404. On
+      26 December the attachment was repointed to a second host, <code>http://31.59.102.164:8765</code>,
+      and that one answered — a plain-HTTP directory listing, no login, no captcha (measured and
+      read in <a href="#corpus">the next section</a>).</p>
       <p>The post is the group’s own claim. Its attachments carry no archive, no hash, no size
-      listing and no sample flag; nothing there supports the 18 GB figure, which is a sentence.
-      We did not open the link and did not attempt any download from it.
+      listing and no sample flag; nothing there supported the 18 GB figure, which was a sentence.
       The same post alleges that CloudSEK tried
       to negotiate with and threaten the group; nothing is attached to support that and we repeat
       neither as fact. Context matters here: CloudSEK published research on this group’s affiliate
@@ -237,12 +263,109 @@
       categories. CloudSEK’s home page, blog index and updates page carried no breach notice as of
       23 Dec 2026 18:56 UTC. CloudSEK’s own 17 Dec research describes WhiteArmor posts as carrying
       “screenshots, files or a direct URL to hosted data” and bulk data “served from a second host
-      on a non-standard port”; the link attachment fits that pattern but it was unreachable from
-      here and we did not load anything from it.</p>
+      on a non-standard port”; the link attachment fit that pattern, and on 26 Dec the second host
+      served exactly that kind of bulk data — which we then measured and read.</p>
     </div>
   </section>
 
-  <section class="block alt" id="verification">
+  <section class="block alt" id="corpus">
+    <div class="inner prose">
+      <h2>What the files actually contain</h2>
+      <p>On 26 December the attachment named “CloudSEK” was repointed to <code>http://31.59.102.164:8765</code>
+      (the label “18GB” sat next to it on the post). That host answered with an ordinary Apache-style
+      directory listing over plain HTTP: no login, no captcha, no token, no Tor. We enumerated it
+      directory by directory and sent a HEAD for every file, so every figure below is a measured
+      <code>Content-Length</code>, not a claim:</p>
+      <ul>
+        <li><strong>14,964 files in 167 directories</strong> (13 top-level, 53 empty), maximum depth 5,
+        77 of them zero bytes.</li>
+        <li><strong>1,443,627,034 bytes = 1.44 GB</strong> (1.34 GiB). The post says 18 GB — a
+        <strong>12.5× gap</strong>. Compression, a second host or an inflated number are all possible;
+        the group has explained none of them.</li>
+        <li><strong>All 14,964 HEADs returned HTTP 200</strong>, zero errors. <code>Last-Modified</code>
+        is mostly <code>Tue, 22 Dec 2026 19:35:17 GMT</code> — about twelve minutes before the post
+        card went up at 19:41 UTC, which is consistent with a staging copy rather than a live mirror.</li>
+      </ul>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Listing tree (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Top-level directory</th><th scope="col">Files</th><th scope="col">Size</th><th scope="col">What it holds</th></tr></thead>
+          <tbody>
+            <tr><td><code>ledger-complete/</code></td><td class="mono">12</td><td class="mono">839.5 MB</td><td>Full notification ledgers (mail volumes, recipients, templates)</td></tr>
+            <tr><td><code>incidents/</code></td><td class="mono">707</td><td class="mono">217 MB</td><td>Customer incident exports for two tenants</td></tr>
+            <tr><td><code>servicenow/</code></td><td class="mono">132</td><td class="mono">155 MB</td><td>Four ServiceNow tenants' table exports</td></tr>
+            <tr><td><code>ledger-small/</code></td><td class="mono">83</td><td class="mono">89.7 MB</td><td>Asset-frequency and state files</td></tr>
+            <tr><td><code>internal/</code></td><td class="mono">6,804</td><td class="mono">78.6 MB</td><td>Service manifests, env files, proof scripts, API maps</td></tr>
+            <tr><td><code>academy-users/</code></td><td class="mono">6,114</td><td class="mono">34.2 MB</td><td>Academy API responses, assessment and roster data</td></tr>
+            <tr><td><code>alerts-config-customers/</code></td><td class="mono">72</td><td class="mono">11.8 MB</td><td>Per-customer alert and integration configurations</td></tr>
+            <tr><td><code>bbgbank/</code></td><td class="mono">62</td><td class="mono">9.9 MB</td><td>One tenant's report catalogue</td></tr>
+            <tr><td><code>hubspot-portal/</code></td><td class="mono">107</td><td class="mono">3.5 MB</td><td>Marketing forms and Wayback captures only</td></tr>
+            <tr><td><code>internal-docs2/</code></td><td class="mono">97</td><td class="mono">3.0 MB</td><td>Documents pulled through the Gotenberg bypass</td></tr>
+            <tr><td><code>academy-rosters/</code></td><td class="mono">750</td><td class="mono">1.0 MB</td><td>CSV roster exports</td></tr>
+            <tr><td><code>atlas-educrm/</code></td><td class="mono">24</td><td class="mono">0.3 MB</td><td>MongoDB Atlas dump of one small database</td></tr>
+            <tr><td><code>customer-users/</code></td><td class="mono">0</td><td class="mono">—</td><td>Empty directory</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>What we mirrored.</strong> With the operator's authorisation we fetched every non-empty
+      file of 2 MB or less — plus <code>ledger-complete/</code> state files under 100 KB — and nothing
+      else: <strong>14,844 files, 193,061,900 bytes</strong>, 13.4% of the corpus by size and 99.2% by
+      count. Zero HTTP errors, zero size mismatches, a SHA-256 for every file, and three manual
+      spot-checks that matched the manifest. We skipped 120 files totalling 1.25 GB, the two bulk
+      ledgers (616.7 MB and 197.1 MB) and the largest incident logs. <strong>Nothing was executed.</strong>
+      No credential from the corpus was used against any system, and we made no request to CloudSEK's
+      own infrastructure beyond the public pages named in the method.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="What the corpus contains (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Area</th><th scope="col">What we counted in the files</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Customer alert configurations</strong></td><td>3,404 configurations for the 20 largest clients, 1,434 of them active; 1,148 active with no delivery route and 114 that would skip default integrations; 267 with third-party integrations configured; 95,356 report-catalogue rows. Thresholds, menu keys and routing are all present.</td></tr>
+            <tr><td><strong>Live integration tokens</strong></td><td>An inventory of <strong>418 organisations holding an integration token</strong>, and 148 tokens in the 100-organisation slice we downloaded (126 two-way, 22 polling), with 15,267 configuration-change rows and 68 incident records across ten of those organisations.</td></tr>
+            <tr><td><strong>ServiceNow tenants</strong></td><td>Four tenants across three organisations, reporting <strong>76,741,813 rows</strong> over 52 tables; 43,812 rows written to disk. One tenant alone reports 54,477,221 rows (incident, CMDB and user tables).</td></tr>
+            <tr><td><strong>Notification ledgers</strong></td><td>An alert ledger of <strong>972,311</strong> records to 282 recipients on 139 domains (2025-04-16 → 2026-12-20) and a takedown ledger of <strong>178,597</strong> records to 5,160 recipients on 405 domains (2023-11-29 → 2026-12-19).</td></tr>
+            <tr><td><strong>Academy</strong></td><td><strong>4,860 learner rows</strong> with 2,781 names; a direct recount gives <strong>1,795 distinct address strings</strong> where the post says 1,797. 90 of 300 assessments carry data.</td></tr>
+            <tr><td><strong>Internal services</strong></td><td>142 service entries, 139 reported alive, <strong>4,492 route definitions across 118 services</strong>; 1,114 of those routes are labelled with no authentication. Environment files, keys and proof scripts sit beside them in plain text.</td></tr>
+            <tr><td><strong>Access paths the post claimed</strong></td><td>An Atlas admin user on a small <code>educrm</code> database (2 plaintext OTPs, read-only dump) and a Gotenberg auth bypass with a working local-file read — both real in the files.</td></tr>
+            <tr><td><strong>What the post overstated</strong></td><td>The HubSpot slice is marketing-site forms and Wayback captures, with no contacts or submissions; there are no Salesforce records at all. “18 GB” measures 1.44 GB.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Whose data is named</h3>
+      <p>The corpus names <strong>312 client organisations</strong> across all sources. The 20 with the
+      most alert configuration on disk are, by configuration count: <strong>Tata Communications</strong> (262),
+      <strong>NPCI</strong> (210), <strong>CAMS</strong> (210), <strong>Paytm</strong> (170), <strong>HCLTech</strong>
+      (XVigil, 169), <strong>Kotak Mahindra Bank</strong> (168), <strong>Sundaram Finance</strong> (163),
+      <strong>ICICI Bank</strong> (162), <strong>BSE</strong> (158), <strong>Federal Bank</strong> (157),
+      <strong>IndiGo / InterGlobe Aviation</strong> (156), <strong>Straive</strong> (156), <strong>Bank of India</strong>
+      (153), <strong>Maruti Suzuki</strong> (151), <strong>CDSL</strong> (149), <strong>EXL Service</strong> (146),
+      <strong>Indra</strong> (143), <strong>Infinx</strong> (139), <strong>Emaar</strong> (179) and
+      <strong>Flipkart</strong> (203).</p>
+      <p>Eight further organisations appear only as names inside the takedown ledger, with no
+      organisation record behind them: <strong>Meesho</strong> (35,591 takedowns),
+      <strong>Bank of Baroda</strong> (21,068), <strong>Canara Bank</strong> (6,065),
+      <strong>Reliance Retail</strong> (4,837), <strong>Interactive Brokers</strong> (3,582),
+      <strong>Dream11</strong> (3,572), <strong>TVS Motor</strong> and <strong>Mashreq Bank</strong>.
+      Others carry organisation ids as well: <strong>Union Bank of India</strong> (7,970),
+      <strong>NPCI</strong> (7,122) and <strong>HDFC Bank</strong> (4,689). A takedown ledger is a
+      brand-protection log — it shows which brands CloudSEK was asked to chase off the internet, not
+      that their systems were touched.</p>
+      <p>Three ServiceNow tenants map to <strong>HCLTech</strong> (the only one whose client record pairs
+      the name with an organisation id), <strong>Mastek</strong> and <strong>Tata Digital</strong> — the
+      last two by the user-domain inside the export, which is an inference, not a client record. Of the
+      312 names, 120 are confirmed by a leaked organisation record and 192 are inferred from ledger or
+      mail detail; five entries look like test or internal accounts and two carry an unresolved client
+      status. We publish organisation names and counts only: no address, staff name, token, key or
+      credential from the corpus appears in this page or in our data files.</p>
+      <p><strong>What the scores become.</strong> The claim that WhiteArmor holds a CloudSEK listing is
+      now <strong>sample-verified (L3)</strong>: we measured it, mirrored 99% of it by file count and read
+      it, and its contents match the claimed categories. The size is <strong>contradicted</strong>. What
+      remains untested is the part that matters most to a client — whether any leaked token still
+      authenticates — and we did not test it, because doing so would mean using stolen credentials
+      against a live service.</p>
+    </div>
+  </section>
+
+  <section class="block" id="verification">
     <div class="inner prose">
       <h2>Our verification</h2>
       <p>We score claims, not vibes. The rubric is the same on every BreachVerify page:
@@ -260,10 +383,46 @@
               <td>Tracker rows agree on title, text and timestamp; two screenshot captures archived with sha256. On 23 Dec 15:54 UTC the onion was reachable over Tor and the post was read at source (id 337; text, timestamps and attachment list match the tracker rows).</td>
             </tr>
             <tr>
-              <td>WhiteArmor holds 18 GB of CloudSEK internal data: 143 services, AWS configs, 4,860 learner records with 1,797 emails, a MongoDB admin connection, HubSpot/Salesforce data</td>
+              <td>WhiteArmor holds a CloudSEK data listing: alert configs, ServiceNow tenants, integration tokens, learner records, internal service maps</td>
+              <td>WhiteArmor, via the link attachment</td>
+              <td><strong>L3 · sample-verified</strong></td>
+              <td>The link host answered on 26 Dec with a directory listing: 14,964 files, 1,443,627,034 bytes, all HTTP 200. We mirrored 14,844 files (193 MB) and read them; the categories match the post — 3,404 alert configs, 4 ServiceNow tenants reporting 76.7M rows, 418 orgs with an integration token, 4,860 learner rows, 972,311 and 178,597 ledger records, 4,492 internal routes. CloudSEK has not confirmed the data is its, so L4 is not reached.</td>
+            </tr>
+            <tr>
+              <td>“18GB”</td>
+              <td>WhiteArmor, post text and link label</td>
+              <td><strong>Contradicted</strong></td>
+              <td>The listing measures 1.44 GB (1.34 GiB) — a 12.5× gap. A second host, compression or an inflated number could explain it; the group has said nothing. The label was added to the link, and a label is not an archive.</td>
+            </tr>
+            <tr>
+              <td>143 internal services with env vars and credentials</td>
               <td>WhiteArmor, in the post text</td>
-              <td><strong>Not established</strong></td>
-              <td>No file tree, CloudSEK-data sample, archive hash or size listing shown publicly; the 3 attachments are two ~15 KB chat screenshots and one URL that did not answer; no independent source; CloudSEK has not confirmed any data access. Every category is the group’s assertion.</td>
+              <td><strong>Partial</strong></td>
+              <td>142 service entries, 139 reported alive, 4,492 routes across 118 services, 193 distinct environment variables, and credential material in plain text in manifests and scripts. The count is 142, not 143; the substance holds.</td>
+            </tr>
+            <tr>
+              <td>4,860 academy learner records with 1,797 emails</td>
+              <td>WhiteArmor, in the post text</td>
+              <td><strong>Confirmed, with a recount gap</strong></td>
+              <td>4,860 rows confirmed; a direct recount gives 1,795 distinct address strings against the claimed 1,797. Learner names, assessment data and roster exports are present.</td>
+            </tr>
+            <tr>
+              <td>A MongoDB Atlas admin connection, and internal docs via a Gotenberg auth bypass</td>
+              <td>WhiteArmor, in the post text</td>
+              <td><strong>Confirmed</strong></td>
+              <td>An Atlas admin user on a cluster in <code>ap-south-1</code> with a read-only dump of a small database and two plaintext OTPs; the Gotenberg bypass and local-file read are documented and reproducible in the leaked scripts. Neither was used against a live service.</td>
+            </tr>
+            <tr>
+              <td>HubSpot and Salesforce data</td>
+              <td>WhiteArmor, in the post text</td>
+              <td><strong>Not corroborated</strong></td>
+              <td>The HubSpot slice holds marketing-site forms and Wayback/CDX captures — no contacts, no submissions. No Salesforce records exist anywhere in the 14,844 files.</td>
+            </tr>
+            <tr>
+              <td>Those integration tokens still work</td>
+              <td>Nobody — we did not test it</td>
+              <td><strong>Not tested</strong></td>
+              <td>Testing would mean presenting stolen credentials to a live service. We did not, and we recommend nobody does. Every named client should get a revocation statement from CloudSEK in writing instead.</td>
             </tr>
             <tr>
               <td>CloudSEK tried to negotiate with or threaten the group</td>
@@ -274,10 +433,11 @@
           </tbody>
         </table>
       </div>
-      <p><strong>One line:</strong> a real leak-site post names CloudSEK and claims 18 GB; its
-      attachments are two edited chat screenshots and a link that did not answer, nothing shows
-      CloudSEK data, and CloudSEK’s CEO has acknowledged an attack campaign without confirming any
-      data access: the breach is not established.</p>
+      <p><strong>One line:</strong> the group’s link now serves a real listing of CloudSEK operating
+      data covering 312 named clients, so the data claim moves to <strong>L3 sample-verified</strong> —
+      while the 18 GB figure is <strong>contradicted</strong> at 1.44 GB, the HubSpot/Salesforce claim
+      is <strong>not corroborated</strong>, CloudSEK has confirmed nothing, and no token was ever
+      tested.</p>
     </div>
   </section>
 
@@ -292,7 +452,10 @@
           <p>A watcher re-checks the tracker APIs, the source and official/news channels every
           hour and appends one line per run, staying silent unless something new surfaces. The
           machine-readable log is
-          <a href="../data/cloudsek-whitearmor-watch.json">cloudsek-whitearmor-watch.json</a>.</p>
+          <a href="../data/cloudsek-whitearmor-watch.json">cloudsek-whitearmor-watch.json</a>.
+          Long notes are shortened here; hover for the full text. The watcher tracks the post and
+          the trackers only — it does not follow the link host or the corpus, so its status line
+          (<em>unverified claim</em>) lags this page's assessment.</p>
           <p class="small" id="watch-status" style="color:var(--muted)">Loading watcher log…</p>
           <div class="table-wrap" tabindex="0" role="region" aria-label="Watcher log (table, scrolls horizontally)">
             <table id="watch-table">
@@ -310,15 +473,27 @@
 
   <section class="block" id="limits">
     <div class="inner prose">
-      <h2>What we did not do</h2>
+      <h2>What we did and did not do</h2>
       <ul>
-        <li>We downloaded and read only the two PNG chat screenshots on the post, after the
-        operator asked to see them. We did not download any CloudSEK data, did not open the external
-        link (it did not answer), and did not mark any attachment as a data sample.</li>
-        <li>We did not contact the group or use any negotiation handle on the board.</li>
-        <li>We did not probe CloudSEK’s systems. This is a claim review of what the source and its
-        mirrors say. We sent ordinary GETs to the public home page, blog index and updates page only.</li>
-        <li>We published no personal data. The claimed record counts are repeated only as the group’s claim.</li>
+        <li><strong>We did download.</strong> On 23 December we fetched only the two PNG chat
+        screenshots, after the operator asked to see them. On 26 December, with the link live and
+        the operator's explicit authorisation, we took a full metadata inventory (14,964 HEADs) and
+        then mirrored 14,844 files of 193 MB — every non-empty file of 2 MB or less plus ledger state files.
+        That mirror is held offline in the workspace, is never executed, and only counts,
+        organisation names and hashes leave it.</li>
+        <li><strong>We did not use any credential.</strong> No token, API key, ServiceNow account,
+        MongoDB connection or academy session from the corpus was tried against any service. We
+        made no request to CloudSEK's product infrastructure — only ordinary GETs to its public
+        home page, blog and updates page, the same as any visitor.</li>
+        <li><strong>We did not contact the group or any client.</strong> No negotiation handle, no
+        client, no regulator and no CERT-In inbox was contacted for this page.</li>
+        <li><strong>We did not publish personal data.</strong> No email address, staff name, token,
+        key, host credential or matched-asset URL is reproduced. Client names appear because the
+        exposure is theirs to know about; the identities inside the data stay private.</li>
+        <li><strong>We did not verify liveness.</strong> Whether a leaked token still works, whether
+        a tenant is still reachable and whether a named client still holds a CloudSEK contract are
+        all <strong>not tested</strong>. The 418-organisation token inventory and the 774-organisation
+        alert inventory are manifest-level; only the 100-organisation slice is fully on disk.</li>
       </ul>
     </div>
   </section>
@@ -327,10 +502,10 @@
     <div class="inner prose">
       <h2>What would actually settle it</h2>
       <ol>
-        <li><strong>A sample, a file tree, or a size.</strong> The post claims 18 GB but its three attachments are two chat screenshots and one URL. A file tree, one archive size, a hash or a reachable host would let anyone check the claim.</li>
-        <li><strong>A statement from CloudSEK on the data.</strong> Its CEO spoke to the campaign on 23 Dec (a “massive AI attack campaign”, reported to law enforcement) but did not confirm or deny the data theft; a line on that would settle it. Its 17 Dec research on WhiteArmor is not a statement about a breach.</li>
+        <li><strong>CloudSEK's own statement, on the data rather than the campaign.</strong> That is now the only thing standing between L3 and L4. Its CEO spoke to the attack on 23 Dec (a “massive AI attack campaign”, reported to law enforcement) but not to the data. The company can say what was taken, whose it is, which tokens it revoked and when — and it can tell the 312 organisations named in the corpus directly.</li>
+        <li><strong>An explanation of the 1.44 GB versus 18 GB gap.</strong> A second host, a compressed archive or an inflated number; the listing we measured accounts for one twelfth of the claim.</li>
         <li><strong>A CERT-In advisory or ministry statement.</strong> Not public by default; if one appears, it will be after remediation.</li>
-        <li><strong>Time.</strong> Leak-site claims either turn into published listings with files within days or sit as prose.</li>
+        <li><strong>Time.</strong> The listing already exists; the next visible step is either CloudSEK's response or a further host with the rest of the 18 GB.</li>
       </ol>
     </div>
   </section>
@@ -341,7 +516,8 @@
       <div class="callout">
         <div class="co-title">What this claim does and does not mean for you</div>
         <ul style="margin-bottom:0">
-          <li><strong>Nothing verified so far proves your data was taken.</strong> The only public evidence is a post by the group; CloudSEK’s CEO has acknowledged an attack campaign but has not confirmed any data access. If you are a CloudSEK customer or Academy learner: ask CloudSEK directly, use a unique password with 2FA on your accounts, and rotate API keys or tokens you shared with any vendor if you are concerned.</li>
+          <li><strong>Your data being in the corpus is now the working assumption, not the question.</strong> If you are one of the 312 organisations named, the files show alert configurations, SOC notification addresses, integration tokens and, for a few, incident titles and ServiceNow exports. Ask CloudSEK in writing: which of our tokens and integrations were exposed, which have you revoked, and when. Rotate on your side if the answer is slow — a token you rotate is one they cannot leak twice.</li>
+          <li><strong>If you are an Academy learner,</strong> assume your name, address and assessment data from the 4,860-row export may be circulating. Change the password on that account and anywhere you reused it, and turn on 2FA.</li>
           <li><strong>The harm to watch is the phishing wave.</strong> Expect calls, SMS, WhatsApp or mail citing
           “the CloudSEK data leak” — fake refunds, fake notices and re-verification requests. Go to the
           official app or site by typing the address yourself.</li>
@@ -355,23 +531,35 @@
   <section class="block alt" id="pays">
     <div class="inner prose">
       <h2>Who pays</h2>
-      <p>If the claim is true, CloudSEK’s customers and academy learners carry the exposure:
-      learner emails, credentials and OTP material are the categories claimed. CloudSEK carries
-      the response burden; its CEO’s 23 Dec post pushes back on the pressure campaign without
-      addressing the data claim, which leaves the group’s narrative unanswered. The group
-      carries no visible risk: it published prose, two small screenshots, one link and no price.
-      Relays on X amplify
-      the 18 GB figure without the caveat that nothing was shown.</p>
+      <p>CloudSEK’s customers now carry the exposure, whether or not CloudSEK confirms it: alert
+      routing, SOC contact addresses, integration tokens and, for a subset, incident titles and
+      ServiceNow exports. An organisation whose security vendor leaks its alert configuration has
+      lost the map of its own monitoring — and cannot tell from this page alone whether a token
+      still works. CloudSEK carries the response burden: a 23 Dec post about the attack campaign
+      left the data question standing, and as of 26 Dec there is still no notice on its site. The
+      group carries no visible risk: its link was anonymous, unauthenticated and is now mirrored by
+      anyone who looked. Relays on X and the trade press still quote 18 GB, a figure we measured at
+      1.44 GB.</p>
     </div>
   </section>
 
   <section class="block" id="method">
     <div class="inner prose">
       <h2>Method &amp; sources</h2>
-      <p>Read-only claim verification, 23 Dec 2026 (IST). We fetched the tracker APIs and victim
-      records, read the archived screenshot captures of the source, checked the entity’s public
-      sites, and searched for official or media coverage. Full desk notes:
-      <code>CyberOpsec/notes/2026-12-23-cloudsek-whitearmor-claim.md</code>.</p>
+      <p>Claim verification across three passes — <strong>23 Dec</strong> (source read over Tor,
+      no listing), <strong>24–26 Dec</strong> (post re-read, link host changes watched) and
+      <strong>26 Dec</strong> (listing enumerated, corpus mirrored and read). Read-only throughout:
+      no credential from the leaked files was tried, nothing was executed, no client was contacted.
+      Desk notes: <code>CyberOpsec/notes/2026-12-23-cloudsek-whitearmor-claim.md</code> (baseline),
+      <code>2026-12-26-cloudsek-dump-tree.md</code> (inventory),
+      <code>2026-12-26-cloudsek-high-signal.md</code> (mirror),
+      <code>2026-12-26-cloudsek-intel.md</code> (analysis) and
+      <code>2026-12-26-cloudsek-clients.md</code> (client view), all under
+      <code>CyberOpsec/notes/</code>. Raw artifacts,
+      per-file SHA-256 and the fetch scripts sit in <code>Projects/cloudsek-tree/</code>; the
+      metadata-only views are private pages <code>/cloudsek-tree</code>, <code>/cloudsek-high-signal</code>,
+      <code>/cloudsek-intel</code> and <code>/cloudsek-clients</code> on
+      <code>cashlessconsumer.zo.space</code> (owner sign-in).</p>
       <ul>
         <li>Claim relays: <a href="https://x.com/CTI__Updates/status/2135486532119069015" rel="noopener">@CTI__Updates, 22 Dec 2026 21:23:59 UTC</a> · <a href="https://x.com/Ransom_DB/status/2135491770276356241" rel="noopener">@Ransom_DB, 22 Dec 2026 21:44:48 UTC</a></li>
         <li>ransomware.live: <a href="https://www.ransomware.live/id/Q3JhY2tzIGluIHRoZSBDbG91ZC4uLi5AV2hpdGVhcm1vcg==" rel="noopener">victim page “Cracks in the Cloud....” @ Whitearmor</a> · API <code>v2/recentvictims</code> (row archived)</li>
@@ -381,9 +569,12 @@
         <li>CloudSEK: <a href="https://www.cloudsek.com/blog/whitearmor-ransomware-affiliate-panel-inside-extortion-operations" rel="noopener">17 Dec 2026 research on WhiteArmor</a> · <a href="https://www.cloudsek.com/company/about-us" rel="noopener">about</a> · <a href="https://www.cloudsek.com/blog" rel="noopener">blog index</a> · <a href="https://www.cloudsek.com/cloudsek-updates" rel="noopener">updates</a> · cloudsek.com HTTP 200, checked 23 Dec 2026 18:56 UTC, no breach notice found
         <span id="ref-ceo"></span><br>[1] CEO statement: <a href="https://www.linkedin.com/posts/fb1h2s_massive-ai-attack-on-us-last-week-we-published-activity-7541324969016823808-OYNN" rel="noopener">Rahul Sasi on LinkedIn, 23 Dec 2026 02:13 UTC</a> (archived 23 Dec 2026 19:02 UTC; post text and page capture in <code>CyberOpsec/data/runs/2026-12-23-cloudsek-whitearmor/</code>)</li>
         <li><span id="ref-news"></span>[2] Media coverage (relay only, no evidence of its own): <a href="https://www.ndtv.com/business-news/cybersecurity-company-targeted-by-hackers-what-we-know-12505185" rel="noopener">NDTV Business, 23 Dec 2026 20:21 IST (via IANS)</a>, which notes the breach “has not been independently verified”; <a href="https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft" rel="noopener">DataBreaches.net, 23 Dec 2026</a> (IANS/tennews text, RansomLook row, CEO post, 18 Dec rebuttal).</li>
-        <li>Onion read 23 Dec 2026 15:54 UTC over Tor SOCKS5 (127.0.0.1:9060): index, <code>/post/cracks-in-the-cloud</code>, <code>/api/publications</code> and <code>/api/posts/slug/cracks-in-the-cloud/public</code> returned HTTP 200 — post id 337, created 2026-12-22 19:41:19 UTC, 264 views, 3 attachments (<code>cloudsek.png</code> 15,556 B; link “CloudSEK” → <code>http://91.210.146.185:8765/</code>; <code>cloudsek2.png</code> 11,938 B), no release timer, not locked. Neither the images nor the link were fetched. Earlier same-day attempts failed (curl 97); clearnet mirror <code>whitearmor.cc</code> did not resolve. Screenshot captures, tracker rows, the onion listing metadata and the two PNG attachments (fetched 23 Dec 16:19 UTC after operator authorisation, read only) are archived with sha256 in <code>CyberOpsec/data/runs/2026-12-23-cloudsek-whitearmor/hashes.tsv</code>. Link <code>http://91.210.146.185:8765/</code> timed out on every attempt (direct and over SOCKS5 9060/9150, 16:15–16:24 UTC); port 80 on that host serves a nginx 404.</li>
+        <li>Onion read 23 Dec 2026 15:54 UTC over Tor SOCKS5 (127.0.0.1:9060): index, <code>/post/cracks-in-the-cloud</code>, <code>/api/publications</code> and <code>/api/posts/slug/cracks-in-the-cloud/public</code> returned HTTP 200 — post id 337, created 2026-12-22 19:41:19 UTC, 264 views, 3 attachments (<code>cloudsek.png</code> 15,556 B; link “CloudSEK” → <code>http://91.210.146.185:8765/</code>; <code>cloudsek2.png</code> 11,938 B), no release timer, not locked. Neither the images nor the link were fetched on that pass. Earlier same-day attempts failed (curl 97); clearnet mirror <code>whitearmor.cc</code> did not resolve. Screenshot captures, tracker rows, the onion listing metadata and the two PNG attachments (fetched 23 Dec 16:19 UTC after operator authorisation, read only) are archived with sha256 in <code>CyberOpsec/data/runs/2026-12-23-cloudsek-whitearmor/hashes.tsv</code>. Link <code>http://91.210.146.185:8765/</code> timed out on every attempt (direct and over SOCKS5 9060/9150, 16:15–16:24 UTC); port 80 on that host serves a nginx 404.</li>
         <li>Onion re-checked 24 Dec 2026 00:02 UTC over Tor SOCKS5 (127.0.0.1:9060 and :9150): index, post, <code>/api/publications</code> and <code>/api/posts/slug/cracks-in-the-cloud/public</code> all returned HTTP 303 → <code>/login</code>; <code>/login</code> HTTP 200 (9,018 B), “VX UNDERGROUND — access … file repository · private archive”. Login page and response headers archived with sha256; no credential attempted. By the 02:57 UTC re-check the gate was gone — the WhiteArmor board was back, index and post pages byte-identical to the 15:54 UTC capture (post 337, 3 attachments unchanged, release_at null, locked false, released false, 344 views).</li>
         <li>Onion re-checked 26 Dec 2026 00:54 UTC over Tor SOCKS5 (127.0.0.1:9150): <code>/post/cracks-in-the-cloud</code> HTTP 200 (1,735 B, sha256 <code>3bfddacd…</code>, byte-identical to the 24 Dec capture) and <code>/api/posts/slug/cracks-in-the-cloud/public</code> HTTP 200 (1,956 B, sha256 <code>6574faa9…</code>: post 337, release_at null, locked false, released false, 476 views, 3 attachments — link “CloudSEK” → <code>http://31.59.102.164:8765</code> labelled “18GB”, not fetched); index <code>/</code> HTTP 302 → <code>/verify?next=/</code> (captcha, not solved) and <code>/api/publications</code> HTTP 403 <code>{"error":"Captcha required"}</code>. Subsequent hourly checks on 26 Dec could not reach the onion (SOCKS5 connect failures). Metadata archived with sha256 in <code>CyberOpsec/data/runs/2026-12-23-cloudsek-whitearmor/hashes.tsv</code>.</li>
+        <li>Leak link, 26 Dec 2026: <code>http://31.59.102.164:8765</code> over plain HTTP, directory listing with no authentication. Enumeration and HEAD of every path: 14,964 files / 167 directories / 1,443,627,034 bytes, all HTTP 200, <code>Last-Modified</code> mostly 2026-12-22 19:35:17 UTC. Mirror with operator authorisation: 14,844 files / 193,061,900 bytes, per-file SHA-256, 0 errors, 0 size mismatches; 120 files (1,250,565,134 bytes) skipped as bulk. Scripts <code>crawl_dirs.py</code>, <code>head_files.py</code>, <code>fetch_high_value.py</code>; inventories <code>data/heads.jsonl</code>, <code>data/high-value-inventory.jsonl</code>; tree <code>data/tree.json</code> — all in <code>Projects/cloudsek-tree/</code>.</li>
+        <li>Analysis of the mirrored corpus, 26 Dec 2026: 3,404 alert configurations for the 20 largest clients; 148 integration tokens in the 100-organisation slice (418 organisations in the manifest); 4 ServiceNow tenants, 76,741,813 rows reported and 43,812 on disk; 4,860 academy learner rows and 1,795 distinct address strings; 972,311 alert-ledger and 178,597 takedown-ledger records; 142 service entries and 4,492 routes. Derived, PII-free payloads <code>data/intel.json</code> and <code>data/clients.json</code>; no address, staff name, token or key is reproduced in this page or in those files.</li>
+        <li>Client naming rule: an organisation is named when a leaked record pairs its name with an organisation id (120 of 312), or when its name and volume appear in the notification/takedown ledgers (the rest, inferred). Test and internal accounts are excluded from counting where they are identifiable, and two unresolved client statuses are treated as unconfirmed rather than asserted.</li>
       </ul>
     </div>
   </section>
@@ -398,7 +589,7 @@
       <a href="https://x.com/logic" target="_blank" rel="noopener">@logic</a>
       <a href="../index.html#method">Method &amp; Ethics</a>
     </div>
-    <span class="f-note">Claim verification · No PII published · No sample shown or downloaded · Human-supervised agentic work · Reviewed 2026-12-26</span>
+    <span class="f-note">Claim verification · No PII published · Leaked files handled offline, never executed, no credential used · Human-supervised agentic work · Reviewed 2026-12-26</span>
     <span class="f-note f-privacy">Analytics: cookieless, aggregate-only page counts via self-hosted GoatCounter — no cookies, no stored IP addresses or user agents; country, referrer and page path are kept only as totals.</span>
   </div>
 </footer>
@@ -446,7 +637,10 @@
         span.textContent = label;
         td.appendChild(span);
         tr.appendChild(td);
-        tr.appendChild(cell(e.note || ""));
+        var note = e.note || "";
+        var ncell = cell(note.length > 420 ? note.slice(0, 420) + " …" : note);
+        if (note.length > 420) ncell.title = note;
+        tr.appendChild(ncell);
         body.appendChild(tr);
       });
       var details = document.getElementById("watch-details");

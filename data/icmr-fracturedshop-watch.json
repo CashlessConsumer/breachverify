@@ -2,9 +2,15 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2026-12-26T05:24:03Z",
-  "last_checked_ist": "2026-12-26 10:54 IST",
+  "last_checked_utc": "2026-12-26T06:23:21Z",
+  "last_checked_ist": "2026-12-26 11:53 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T06:23:21Z",
+      "ist": "2026-12-26 11:53 IST",
+      "status": "no change",
+      "note": "No change: x_search over @UIDAI/@TheThreatWire/@DailyDarkWeb since 25 Dec 2026 returns no posts on ICMR/100K sample/FracturedShop/@resituated — UIDAI's posts remain the 25 Dec governance (2136386499759505515) and children's mandatory biometric update (2136431766147871014) plus a 04:00 UTC 26 Dec Global ID-Tech Summit 2027 promo (2136673372364849424); no TheThreatWire or DailyDarkWeb ICMR hits; no new UIDAI statement. t.me/s/FracturedShop 200, still only the two service messages (channel created, renamed to 'fracturedshop', 7 Jun 2026), no posts. icmr.gov.in 200 (page updated 23/12/2026), 0 breach/leak/Aadhaar/ransom hits; announcements unchanged (fellowships abroad result, EoI for ToT 4 Jan 2027, stem-cell RCT notice, STS 2024 interim-report portal to 30 Dec 2026); /press-releases 200, 0 breach hits. UIDAI home 200 via ocitwo (only 'Aadhaar helps plug leakages' boilerplate), press-releases 200 via ocitwo, latest still 21-12-2026, 0 ICMR/breach hits. ransomware.live searchvictims/ICMR still the single 2025-03-17 babuk2 row (icmr.gov.in, data_size null); RansomLook /api/search/ICMR still 404. CERT-In advisories listing (PUBADVLIST) 200 via ocitwo, 0 ICMR/UIDAI/Aadhaar entries. Web search (news, day) for 'ICMR Aadhaar data leak', 'FracturedShop', 'ICMR 100K sample Aadhar' returns nothing relevant; no newsroom report. File not downloaded or viewed."
+    },
     {
       "utc": "2026-12-26T05:24:03Z",
       "ist": "2026-12-26 10:54 IST",

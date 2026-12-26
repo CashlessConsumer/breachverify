@@ -4,6 +4,21 @@
   "updated": "2026-12-26",
   "claims": [
     {
+      "slug": "bescom-lockbit",
+      "entity": "Bangalore Electricity Supply Company Limited (BESCOM) — Karnataka state-owned electricity distribution utility, Bengaluru (bescom.org; srtpv.bescom.org)",
+      "country": "IN",
+      "claim_date": "2026-12-26",
+      "title": "BESCOM hit by LockBit 3.0 ransomware: solar rooftop portal down, FIR registered",
+      "claim": "@TheThreatWire on X, 26 Dec 2026 12:16 UTC (status 2136798423294865846): 'Bangalore Electricity Supply Company Limited (BESCOM) Server Hit by LockBit 3.0 Ransomware Attack' — no link or attachment. Same-day reporting by The Hindu (17:29 IST), The Bengaluru Live (17:40 IST) and ETV Bharat Kannada (18:01 IST) from BESCOM's written complaint: the DSPV/SRTPV solar rooftop application server was encrypted on 24 Dec between 3 and 3.30 p.m., all files including a MySQL 8.0 database, extensions changed to 'LockBit', ransom note on the server desktop; FIR registered 25 Dec by Central CEN Crime PS under IT Act ss.66 and 66(C) on the complaint of Uma H.M. for BESCOM; portal and website inaccessible. Bengaluru Live and ETV Bharat add the server was hosted on Microsoft Azure through M/s Virtual Technologies. Desk checks from India: bescom.org and srtpv.bescom.org timed out on 443/80; no leak-site card on ransomware.live/RansomLook; no BESCOM statement, CERT-In advisory or independent breach report.",
+      "level": "L5",
+      "verdict": "incident corroborated — BESCOM complaint and FIR reported by three newsrooms; no leak-site card; data theft not established",
+      "page": "pages/bescom-lockbit.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
+      "watch": "data/bescom-lockbit-watch.json",
+      "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established",
+      "reviewed": "2026-12-26"
+    },
+    {
       "slug": "icmr-fracturedshop",
       "entity": "Indian Council of Medical Research (ICMR), Government of India (icmr.gov.in)",
       "country": "IN",

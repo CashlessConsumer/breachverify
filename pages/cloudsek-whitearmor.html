@@ -115,10 +115,10 @@
         <li><strong>Wednesday to Friday, nothing shown.</strong> A real leak-site post existed
         (archived screenshots; ransomware.live, RansomLook and cti.fyi rows) carrying
         <strong>3 attachments</strong>: two small PNG chat screenshots and a link to
-        <code>http://91.210.146.185:8765/</code> that did not answer. No size, hash, file tree or
+        <code>[host-1]</code> that did not answer. No size, hash, file tree or
         sample — so we kept it at <strong>L1 · captured</strong>.</li>
         <li><strong>26 December: the link answered.</strong> The attachment moved to
-        <code>http://31.59.102.164:8765</code> and served a plain-HTTP directory listing with no
+        <code>[host-2]</code> and served a plain-HTTP directory listing with no
         login and no captcha. Measured by HEAD on every path: <strong>14,964 files, 167
         directories, 1,443,627,034 bytes = 1.44 GB</strong>. The post claims 18 GB: a
         <strong>12.5× gap</strong> the group never explains. With the operator’s authorisation we
@@ -158,24 +158,121 @@
       </ul>
     </div>
 
+    <p class="small" style="color:var(--muted)"><strong>On addresses.</strong> Two file hosts appear
+    below as <code>[host-1]</code> and <code>[host-2]</code>: bare clearnet IP addresses on port 8765,
+    the group’s bulk-data server. We do not print either address. A working address for a criminal host
+    is not something a reader needs, and publishing it only sends traffic there; both are recorded in
+    our private evidence notes.</p>
+
     <details class="mini-toc" open>
       <summary>On this page</summary>
       <nav aria-label="On this page">
-        <a href="#claim"><span class="toc-n">01</span>The claim, as posted</a>
-        <a href="#source"><span class="toc-n">02</span>What the source actually shows</a>
-        <a href="#corpus"><span class="toc-n">03</span>What the files actually contain</a>
-        <a href="#verification"><span class="toc-n">04</span>Our verification</a>
-        <a href="#watch"><span class="toc-n">05</span>Watcher log</a>
-        <a href="#limits"><span class="toc-n">06</span>What we did and did not do</a>
-        <a href="#settle"><span class="toc-n">07</span>What would actually settle it</a>
-        <a href="#advice"><span class="toc-n">08</span>If you are a CloudSEK customer</a>
-        <a href="#pays"><span class="toc-n">08</span>Who pays</a>
-        <a href="#method"><span class="toc-n">09</span>Method &amp; sources</a>
+        <a href="#marquee"><span class="toc-n">01</span>Who is named in the files</a>
+        <a href="#claim"><span class="toc-n">02</span>The claim, as posted</a>
+        <a href="#source"><span class="toc-n">03</span>What the source actually shows</a>
+        <a href="#corpus"><span class="toc-n">04</span>What the files actually contain</a>
+        <a href="#verification"><span class="toc-n">05</span>Our verification</a>
+        <a href="#watch"><span class="toc-n">06</span>Watcher log</a>
+        <a href="#limits"><span class="toc-n">07</span>What we did and did not do</a>
+        <a href="#settle"><span class="toc-n">08</span>What would actually settle it</a>
+        <a href="#advice"><span class="toc-n">09</span>If you are a CloudSEK customer</a>
+        <a href="#pays"><span class="toc-n">10</span>Who pays</a>
+        <a href="#method"><span class="toc-n">11</span>Method &amp; sources</a>
       </nav>
     </details>
   </div></section>
 
-  <section class="block alt" id="claim">
+  <section class="block alt" id="marquee">
+    <div class="inner prose">
+      <h2>Who is named in the files</h2>
+      <p>The corpus names <strong>312 client organisations</strong>. For <strong>120</strong> of them a
+      leaked record pairs the name with a CloudSEK organisation id, and those are printed in plain
+      type. For the other <strong>192</strong> the name appears in the client slice, the notification
+      mail or the takedown ledger, but we did not find the record that ties it to an organisation id:
+      those carry a dagger (<strong>†</strong>) and should be read as probable, not established. What
+      we publish is the list of names, not the identifiers behind it.</p>
+      <p><strong>Naming is not compromise.</strong> A customer name in these files means CloudSEK was
+      working for that organisation: its alert rules, SOC contact addresses, incident titles and
+      integration tokens sit in the dump. It does not mean the named organisation was breached. Nor is
+      a big number a severity score — 21,068 takedown mails to one bank mean that bank asked CloudSEK
+      to chase 21,068 pieces of copied content, one mail each.</p>
+
+      <h3>Banks, payments and market infrastructure</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Marquee clients: banks and payments (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Client</th><th scope="col">What the leaked files show</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Kotak Mahindra Bank</strong></td><td>168 alert configurations · 32 named users on the account</td></tr>
+            <tr><td><strong>ICICI Bank</strong></td><td>162 alert configurations</td></tr>
+            <tr><td><strong>Paytm</strong></td><td>170 alert configurations</td></tr>
+            <tr><td><strong>NPCI</strong></td><td>210 alert configurations · 7,122 takedown mails</td></tr>
+            <tr><td><strong>CAMS</strong></td><td>210 alert configurations · 6,904 GTI alert mails</td></tr>
+            <tr><td><strong>The Federal Bank</strong></td><td>157 alert configurations</td></tr>
+            <tr><td><strong>Bank of India</strong></td><td>153 alert configurations</td></tr>
+            <tr><td><strong>BSE (Bombay Stock Exchange)</strong></td><td>158 alert configurations</td></tr>
+            <tr><td><strong>CDSL</strong></td><td>149 alert configurations</td></tr>
+            <tr><td><strong>IDFC FIRST Bank</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>15,372 GTI alert mails</td></tr>
+            <tr><td><strong>Bank of Baroda</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>21,068 takedown mails</td></tr>
+            <tr><td><strong>Union Bank of India</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>7,970 takedown mails</td></tr>
+            <tr><td><strong>DCB Bank</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>7,075 GTI alert mails</td></tr>
+            <tr><td><strong>HDFC Bank</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>4,689 takedown mails</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Consumer internet, industry and public bodies</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Marquee clients: consumer internet and industry (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Client</th><th scope="col">What the leaked files show</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Tata Communications</strong></td><td>262 alert configurations</td></tr>
+            <tr><td><strong>Flipkart</strong></td><td>203 alert configurations · 20,375 GTI alert mails</td></tr>
+            <tr><td><strong>Emaar</strong></td><td>179 alert configurations · 5,311 takedown mails</td></tr>
+            <tr><td><strong>HCLTech (XVigil)</strong></td><td>169 alert configurations · 1,902 takedown mails</td></tr>
+            <tr><td><strong>IndiGo (InterGlobe Aviation)</strong></td><td>156 alert configurations · 4,375 takedown mails</td></tr>
+            <tr><td><strong>Maruti Suzuki</strong></td><td>151 alert configurations</td></tr>
+            <tr><td><strong>Meesho</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>35,591 takedown mails</td></tr>
+            <tr><td><strong>Reliance Retail</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>4,837 takedown mails</td></tr>
+            <tr><td><strong>Dream11</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>3,572 takedown mails</td></tr>
+            <tr><td><strong>IDfy</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>12,504 GTI alert mails</td></tr>
+            <tr><td><strong>ValueLabs</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>4,705 GTI alert mails</td></tr>
+            <tr><td><strong>Indus Towers</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>3,386 GTI alert mails · 1,071 takedown mails</td></tr>
+            <tr><td><strong>Netcore Cloud</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>696,706 GTI alert mails — the single largest recipient</td></tr>
+            <tr><td><strong>Integrated Defence Staff</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>22,513 GTI alert mails</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Outside India</h3>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Marquee clients: outside India (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Client</th><th scope="col">What the leaked files show</th></tr></thead>
+          <tbody>
+            <tr><td><strong>BBGbank</strong></td><td>20,042 GTI alert mails</td></tr>
+            <tr><td><strong>Coolblue</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>22,940 GTI alert mails</td></tr>
+            <tr><td><strong>OnityGroup</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>13,640 GTI alert mails</td></tr>
+            <tr><td><strong>Huawei</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>8,291 GTI alert mails</td></tr>
+            <tr><td><strong>British Airways</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>7,485 GTI alert mails</td></tr>
+            <tr><td><strong>CPE Wayne Corp</strong></td><td>4,684 GTI alert mails</td></tr>
+            <tr><td><strong>AB InBev</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>3,705 takedown mails</td></tr>
+            <tr><td><strong>Interactive Brokers</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>3,582 takedown mails</td></tr>
+            <tr><td><strong>Mashreq Bank</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>1,636 takedown mails</td></tr>
+            <tr><td><strong>VFS Global</strong> <span title="inferred: the name appears in the ledger and the client slice, but we did not find the record pairing it with a CloudSEK organisation id">†</span></td><td>1,193 takedown mails</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>That is the recognisable edge of a longer list: the remaining names, the per-client alert
+      posture (3,404 configurations, 1,434 of them active) and the four exported ServiceNow tenants
+      are on the private client page, <code>/cloudsek-clients</code> on
+      <code>cashlessconsumer.zo.space</code> (owner sign-in). The rows above are counts of records in
+      the mirrored corpus, not of incidents: <a href="#corpus">what the files actually contain</a>
+      explains how each was measured, and <a href="#limits">what we did and did not do</a> explains
+      the boundaries.</p>
+    </div>
+  </section>
+
+  <section class="block" id="claim">
     <div class="inner prose">
       <h2>The claim, as posted</h2>
       <p>The claim reached public attention through relays of the leak-site card: @CTI__Updates
@@ -193,14 +290,14 @@
             <tr><td>Claim text</td><td>“We hold CloudSEK’s full internal stack: 143 mapped internal services with env vars and credentials, their AWS infrastructure configs (EKS, RDS, EC2), 4,860 academy learner records with 1,797 emails, a leaked MongoDB Atlas admin connection with bcrypt hashes and OTPs, HubSpot and Salesforce data, internal docs via a Gotenberg auth bypass, and their support and incident operations. 18GB.”</td></tr>
             <tr><td>Date claimed / first seen</td><td>22 Dec 2026 19:41 UTC (card timestamp; ransomware.live attackdate matches). cti.fyi intercept 20:07:59 UTC; RansomLook 21:21:03 UTC; Breachsense reports 21 Dec 2026 (conflicts with the card; not used).</td></tr>
             <tr><td>Ransom demand / data size / domain</td><td>Ransom demand: none published. Data size: 18 GB, prose only. Domain: blank on ransomware.live; cti.fyi records cloudsek.com. Deadline: none.</td></tr>
-            <tr><td>Publication state</td><td>Public post, read at source on the onion 23 Dec 15:54 UTC (read again at 21:54 UTC, 332 views). 3 attachments: <code>cloudsek.png</code> (15,556 B) and <code>cloudsek2.png</code> (11,938 B) — chat screenshots, opened by the operator at 16:19 UTC — and link “CloudSEK” → <code>http://91.210.146.185:8765/</code> (no response from here). Not locked, no release timer, not marked released; 264 views at 15:54 UTC, 275 at 16:18 UTC. No file tree, archive size, hash or sample of CloudSEK data observed. On 24 Dec 00:02 UTC the board briefly moved behind a password gate: the index, post and public API all redirected (HTTP 303) to a <code>/login</code> page titled “VX UNDERGROUND — file repository · private archive” (no credential attempted). By 02:57 UTC the standard WhiteArmor board was back — index and post pages byte-identical to the 15:54 UTC capture, post metadata unchanged (same 3 attachments, no timer, not locked, not released), 344 views. On 26 Dec 00:54 UTC the post page and post JSON were unchanged in text (476 views; release_at null, locked false, released false) but the link attachment “CloudSEK” now points at <code>http://31.59.102.164:8765</code> with a size label “18GB” (it was <code>http://91.210.146.185:8765/</code> with no size through 25 Dec 21:54 UTC; that host never answered), and the board index moved behind a human-verification captcha: <code>/</code> → HTTP 302 to <code>/verify?next=/</code> (HTTP 200, 6,079 B, “Human verification”), <code>/api/publications</code> HTTP 403 <code>{"error":"Captcha required"}</code> (not solved, no form submitted). By 26 Dec the link host itself was up: <code>http://31.59.102.164:8765</code> served a plain directory listing of 14,964 files, 1.44 GB measured, which we then read — see <a href="#corpus">What the files actually contain</a>.</td></tr>
+            <tr><td>Publication state</td><td>Public post, read at source on the onion 23 Dec 15:54 UTC (read again at 21:54 UTC, 332 views). 3 attachments: <code>cloudsek.png</code> (15,556 B) and <code>cloudsek2.png</code> (11,938 B) — chat screenshots, opened by the operator at 16:19 UTC — and link “CloudSEK” → <code>[host-1]</code> (no response from here). Not locked, no release timer, not marked released; 264 views at 15:54 UTC, 275 at 16:18 UTC. No file tree, archive size, hash or sample of CloudSEK data observed. On 24 Dec 00:02 UTC the board briefly moved behind a password gate: the index, post and public API all redirected (HTTP 303) to a <code>/login</code> page titled “VX UNDERGROUND — file repository · private archive” (no credential attempted). By 02:57 UTC the standard WhiteArmor board was back — index and post pages byte-identical to the 15:54 UTC capture, post metadata unchanged (same 3 attachments, no timer, not locked, not released), 344 views. On 26 Dec 00:54 UTC the post page and post JSON were unchanged in text (476 views; release_at null, locked false, released false) but the link attachment “CloudSEK” now points at <code>[host-2]</code> with a size label “18GB” (it was <code>[host-1]</code> with no size through 25 Dec 21:54 UTC; that host never answered), and the board index moved behind a human-verification captcha: <code>/</code> → HTTP 302 to <code>/verify?next=/</code> (HTTP 200, 6,079 B, “Human verification”), <code>/api/publications</code> HTTP 403 <code>{"error":"Captcha required"}</code> (not solved, no form submitted). By 26 Dec the link host itself was up: <code>[host-2]</code> served a plain directory listing of 14,964 files, 1.44 GB measured, which we then read — see <a href="#corpus">What the files actually contain</a>.</td></tr>
           </tbody>
         </table>
       </div>
     </div>
   </section>
 
-  <section class="block" id="source">
+  <section class="block alt" id="source">
     <div class="inner prose">
       <h2>What the source actually shows</h2>
       <p>We fetched the two tracker APIs and the ransomware.live victim page, and read the
@@ -210,7 +307,7 @@
       gave post id 337, created 2026-12-22 19:41:19 UTC, 264 views, no release timer, not locked,
       not marked released. Its three attachments are two small PNG images — <code>cloudsek.png</code>
       (15,556 B) and <code>cloudsek2.png</code> (11,938 B) — and one link attachment named
-      “CloudSEK” pointing at <code>http://91.210.146.185:8765/</code>, a clearnet IP on a
+      “CloudSEK” pointing at <code>[host-1]</code>, a clearnet IP on a
       non-standard port. After the operator authorised a sample check at 16:19 UTC we fetched
       both PNGs over Tor and opened them; the link was tried and timed out. Earlier the same day the
       onion had refused connections; the clearnet mirror <code>whitearmor.cc</code> still did not
@@ -225,8 +322,8 @@
       <p><strong>26 Dec 00:54 UTC.</strong> The post page and its public JSON still carry the same
       text (1,735 B and 1,956 B; post id 337, 476 views, <code>release_at</code> null,
       <code>locked</code> false, <code>released</code> false), but the link attachment “CloudSEK”
-      now points at <code>http://31.59.102.164:8765</code> (no trailing slash) and carries a size
-      label “18GB”; through 25 Dec 21:54 UTC it was <code>http://91.210.146.185:8765/</code> with
+      now points at <code>[host-2]</code> (no trailing slash) and carries a size
+      label “18GB”; through 25 Dec 21:54 UTC it was <code>[host-1]</code> with
       no size field. The same hour the board’s index <code>/</code>
       began answering HTTP 302 → <code>/verify?next=/</code>, a 6,079 B page headed “Human
       verification” with an inline SVG text captcha (not solved, no form submitted), and
@@ -244,10 +341,10 @@
       internship”. The messages are cropped, unattributed and order-inverted (the payment line
       precedes the threat), so they prove only that these screenshots exist; they show no CloudSEK
       data. The names inside them are those of unverified third parties.</p>
-      <p><strong>The link.</strong> <code>http://91.210.146.185:8765/</code> did not respond from
+      <p><strong>The link.</strong> <code>[host-1]</code> did not respond from
       this host on 23–25 Dec: direct GET timed out, SOCKS5 over 9060 and 9150 timed out, and the
       port looked filtered; the same IP answers on port 80 with a bare nginx (Ubuntu) 404. On
-      26 December the attachment was repointed to a second host, <code>http://31.59.102.164:8765</code>,
+      26 December the attachment was repointed to a second host, <code>[host-2]</code>,
       and that one answered — a plain-HTTP directory listing, no login, no captcha (measured and
       read in <a href="#corpus">the next section</a>).</p>
       <p>The post is the group’s own claim. Its attachments carry no archive, no hash, no size
@@ -268,10 +365,10 @@
     </div>
   </section>
 
-  <section class="block alt" id="corpus">
+  <section class="block" id="corpus">
     <div class="inner prose">
       <h2>What the files actually contain</h2>
-      <p>On 26 December the attachment named “CloudSEK” was repointed to <code>http://31.59.102.164:8765</code>
+      <p>On 26 December the attachment named “CloudSEK” was repointed to <code>[host-2]</code>
       (the label “18GB” sat next to it on the post). That host answered with an ordinary Apache-style
       directory listing over plain HTTP: no login, no captcha, no token, no Tor. We enumerated it
       directory by directory and sent a HEAD for every file, so every figure below is a measured
@@ -365,7 +462,7 @@
     </div>
   </section>
 
-  <section class="block" id="verification">
+  <section class="block alt" id="verification">
     <div class="inner prose">
       <h2>Our verification</h2>
       <p>We score claims, not vibes. The rubric is the same on every BreachVerify page:
@@ -441,7 +538,7 @@
     </div>
   </section>
 
-  <section class="block alt" id="watch">
+  <section class="block" id="watch">
     <div class="inner prose">
       <details class="watch-details" id="watch-details">
         <summary>
@@ -453,7 +550,8 @@
           hour and appends one line per run, staying silent unless something new surfaces. The
           machine-readable log is
           <a href="../data/cloudsek-whitearmor-watch.json">cloudsek-whitearmor-watch.json</a>.
-          Long notes are shortened here; hover for the full text. The watcher tracks the post and
+          Long notes are shortened here; hover for the full text. Host addresses in old log lines are shown as
+          <code>[host-1]</code> / <code>[host-2]</code>, for the reason given at the top of the page. The watcher tracks the post and
           the trackers only — it does not follow the link host or the corpus, so its status line
           (<em>unverified claim</em>) lags this page's assessment.</p>
           <p class="small" id="watch-status" style="color:var(--muted)">Loading watcher log…</p>
@@ -471,7 +569,7 @@
     </div>
   </section>
 
-  <section class="block" id="limits">
+  <section class="block alt" id="limits">
     <div class="inner prose">
       <h2>What we did and did not do</h2>
       <ul>
@@ -498,7 +596,7 @@
     </div>
   </section>
 
-  <section class="block alt" id="settle">
+  <section class="block" id="settle">
     <div class="inner prose">
       <h2>What would actually settle it</h2>
       <ol>
@@ -510,7 +608,7 @@
     </div>
   </section>
 
-  <section class="block" id="advice">
+  <section class="block alt" id="advice">
     <div class="inner prose">
       <h2>If you are a customer of CloudSEK</h2>
       <div class="callout">
@@ -528,7 +626,7 @@
     </div>
   </section>
 
-  <section class="block alt" id="pays">
+  <section class="block" id="pays">
     <div class="inner prose">
       <h2>Who pays</h2>
       <p>CloudSEK’s customers now carry the exposure, whether or not CloudSEK confirms it: alert
@@ -543,7 +641,7 @@
     </div>
   </section>
 
-  <section class="block" id="method">
+  <section class="block alt" id="method">
     <div class="inner prose">
       <h2>Method &amp; sources</h2>
       <p>Claim verification across three passes — <strong>23 Dec</strong> (source read over Tor,
@@ -569,10 +667,10 @@
         <li>CloudSEK: <a href="https://www.cloudsek.com/blog/whitearmor-ransomware-affiliate-panel-inside-extortion-operations" rel="noopener">17 Dec 2026 research on WhiteArmor</a> · <a href="https://www.cloudsek.com/company/about-us" rel="noopener">about</a> · <a href="https://www.cloudsek.com/blog" rel="noopener">blog index</a> · <a href="https://www.cloudsek.com/cloudsek-updates" rel="noopener">updates</a> · cloudsek.com HTTP 200, checked 23 Dec 2026 18:56 UTC, no breach notice found
         <span id="ref-ceo"></span><br>[1] CEO statement: <a href="https://www.linkedin.com/posts/fb1h2s_massive-ai-attack-on-us-last-week-we-published-activity-7541324969016823808-OYNN" rel="noopener">Rahul Sasi on LinkedIn, 23 Dec 2026 02:13 UTC</a> (archived 23 Dec 2026 19:02 UTC; post text and page capture in <code>CyberOpsec/data/runs/2026-12-23-cloudsek-whitearmor/</code>)</li>
         <li><span id="ref-news"></span>[2] Media coverage (relay only, no evidence of its own): <a href="https://www.ndtv.com/business-news/cybersecurity-company-targeted-by-hackers-what-we-know-12505185" rel="noopener">NDTV Business, 23 Dec 2026 20:21 IST (via IANS)</a>, which notes the breach “has not been independently verified”; <a href="https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft" rel="noopener">DataBreaches.net, 23 Dec 2026</a> (IANS/tennews text, RansomLook row, CEO post, 18 Dec rebuttal).</li>
-        <li>Onion read 23 Dec 2026 15:54 UTC over Tor SOCKS5 (127.0.0.1:9060): index, <code>/post/cracks-in-the-cloud</code>, <code>/api/publications</code> and <code>/api/posts/slug/cracks-in-the-cloud/public</code> returned HTTP 200 — post id 337, created 2026-12-22 19:41:19 UTC, 264 views, 3 attachments (<code>cloudsek.png</code> 15,556 B; link “CloudSEK” → <code>http://91.210.146.185:8765/</code>; <code>cloudsek2.png</code> 11,938 B), no release timer, not locked. Neither the images nor the link were fetched on that pass. Earlier same-day attempts failed (curl 97); clearnet mirror <code>whitearmor.cc</code> did not resolve. Screenshot captures, tracker rows, the onion listing metadata and the two PNG attachments (fetched 23 Dec 16:19 UTC after operator authorisation, read only) are archived with sha256 in <code>CyberOpsec/data/runs/2026-12-23-cloudsek-whitearmor/hashes.tsv</code>. Link <code>http://91.210.146.185:8765/</code> timed out on every attempt (direct and over SOCKS5 9060/9150, 16:15–16:24 UTC); port 80 on that host serves a nginx 404.</li>
+        <li>Onion read 23 Dec 2026 15:54 UTC over Tor SOCKS5 (127.0.0.1:9060): index, <code>/post/cracks-in-the-cloud</code>, <code>/api/publications</code> and <code>/api/posts/slug/cracks-in-the-cloud/public</code> returned HTTP 200 — post id 337, created 2026-12-22 19:41:19 UTC, 264 views, 3 attachments (<code>cloudsek.png</code> 15,556 B; link “CloudSEK” → <code>[host-1]</code>; <code>cloudsek2.png</code> 11,938 B), no release timer, not locked. Neither the images nor the link were fetched on that pass. Earlier same-day attempts failed (curl 97); clearnet mirror <code>whitearmor.cc</code> did not resolve. Screenshot captures, tracker rows, the onion listing metadata and the two PNG attachments (fetched 23 Dec 16:19 UTC after operator authorisation, read only) are archived with sha256 in <code>CyberOpsec/data/runs/2026-12-23-cloudsek-whitearmor/hashes.tsv</code>. Link <code>[host-1]</code> timed out on every attempt (direct and over SOCKS5 9060/9150, 16:15–16:24 UTC); port 80 on that host serves a nginx 404.</li>
         <li>Onion re-checked 24 Dec 2026 00:02 UTC over Tor SOCKS5 (127.0.0.1:9060 and :9150): index, post, <code>/api/publications</code> and <code>/api/posts/slug/cracks-in-the-cloud/public</code> all returned HTTP 303 → <code>/login</code>; <code>/login</code> HTTP 200 (9,018 B), “VX UNDERGROUND — access … file repository · private archive”. Login page and response headers archived with sha256; no credential attempted. By the 02:57 UTC re-check the gate was gone — the WhiteArmor board was back, index and post pages byte-identical to the 15:54 UTC capture (post 337, 3 attachments unchanged, release_at null, locked false, released false, 344 views).</li>
-        <li>Onion re-checked 26 Dec 2026 00:54 UTC over Tor SOCKS5 (127.0.0.1:9150): <code>/post/cracks-in-the-cloud</code> HTTP 200 (1,735 B, sha256 <code>3bfddacd…</code>, byte-identical to the 24 Dec capture) and <code>/api/posts/slug/cracks-in-the-cloud/public</code> HTTP 200 (1,956 B, sha256 <code>6574faa9…</code>: post 337, release_at null, locked false, released false, 476 views, 3 attachments — link “CloudSEK” → <code>http://31.59.102.164:8765</code> labelled “18GB”, not fetched); index <code>/</code> HTTP 302 → <code>/verify?next=/</code> (captcha, not solved) and <code>/api/publications</code> HTTP 403 <code>{"error":"Captcha required"}</code>. Subsequent hourly checks on 26 Dec could not reach the onion (SOCKS5 connect failures). Metadata archived with sha256 in <code>CyberOpsec/data/runs/2026-12-23-cloudsek-whitearmor/hashes.tsv</code>.</li>
-        <li>Leak link, 26 Dec 2026: <code>http://31.59.102.164:8765</code> over plain HTTP, directory listing with no authentication. Enumeration and HEAD of every path: 14,964 files / 167 directories / 1,443,627,034 bytes, all HTTP 200, <code>Last-Modified</code> mostly 2026-12-22 19:35:17 UTC. Mirror with operator authorisation: 14,844 files / 193,061,900 bytes, per-file SHA-256, 0 errors, 0 size mismatches; 120 files (1,250,565,134 bytes) skipped as bulk. Scripts <code>crawl_dirs.py</code>, <code>head_files.py</code>, <code>fetch_high_value.py</code>; inventories <code>data/heads.jsonl</code>, <code>data/high-value-inventory.jsonl</code>; tree <code>data/tree.json</code> — all in <code>Projects/cloudsek-tree/</code>.</li>
+        <li>Onion re-checked 26 Dec 2026 00:54 UTC over Tor SOCKS5 (127.0.0.1:9150): <code>/post/cracks-in-the-cloud</code> HTTP 200 (1,735 B, sha256 <code>3bfddacd…</code>, byte-identical to the 24 Dec capture) and <code>/api/posts/slug/cracks-in-the-cloud/public</code> HTTP 200 (1,956 B, sha256 <code>6574faa9…</code>: post 337, release_at null, locked false, released false, 476 views, 3 attachments — link “CloudSEK” → <code>[host-2]</code> labelled “18GB”, not fetched); index <code>/</code> HTTP 302 → <code>/verify?next=/</code> (captcha, not solved) and <code>/api/publications</code> HTTP 403 <code>{"error":"Captcha required"}</code>. Subsequent hourly checks on 26 Dec could not reach the onion (SOCKS5 connect failures). Metadata archived with sha256 in <code>CyberOpsec/data/runs/2026-12-23-cloudsek-whitearmor/hashes.tsv</code>.</li>
+        <li>Leak link, 26 Dec 2026: <code>[host-2]</code> over plain HTTP, directory listing with no authentication. Enumeration and HEAD of every path: 14,964 files / 167 directories / 1,443,627,034 bytes, all HTTP 200, <code>Last-Modified</code> mostly 2026-12-22 19:35:17 UTC. Mirror with operator authorisation: 14,844 files / 193,061,900 bytes, per-file SHA-256, 0 errors, 0 size mismatches; 120 files (1,250,565,134 bytes) skipped as bulk. Scripts <code>crawl_dirs.py</code>, <code>head_files.py</code>, <code>fetch_high_value.py</code>; inventories <code>data/heads.jsonl</code>, <code>data/high-value-inventory.jsonl</code>; tree <code>data/tree.json</code> — all in <code>Projects/cloudsek-tree/</code>.</li>
         <li>Analysis of the mirrored corpus, 26 Dec 2026: 3,404 alert configurations for the 20 largest clients; 148 integration tokens in the 100-organisation slice (418 organisations in the manifest); 4 ServiceNow tenants, 76,741,813 rows reported and 43,812 on disk; 4,860 academy learner rows and 1,795 distinct address strings; 972,311 alert-ledger and 178,597 takedown-ledger records; 142 service entries and 4,492 routes. Derived, PII-free payloads <code>data/intel.json</code> and <code>data/clients.json</code>; no address, staff name, token or key is reproduced in this page or in those files.</li>
         <li>Client naming rule: an organisation is named when a leaked record pairs its name with an organisation id (120 of 312), or when its name and volume appear in the notification/takedown ledgers (the rest, inferred). Test and internal accounts are excluded from counting where they are identifiable, and two unresolved client statuses are treated as unconfirmed rather than asserted.</li>
       </ul>

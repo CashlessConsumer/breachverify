@@ -246,10 +246,10 @@ CloudSEK (cloudsek.com) and claiming 18 GB of its internal data — 143 internal
 credentials, AWS configs, 4,860 academy learner records with 1,797 emails, a MongoDB Atlas admin
 connection, HubSpot/Salesforce data, internal docs via a Gotenberg auth bypass. Trackers mirrored the
 card (ransomware.live 21:15 UTC, RansomLook 21:21 UTC, cti.fyi intercept 20:07 UTC). Through 25 Dec the
-post showed only two PNG chat screenshots and a link to http://91.210.146.185:8765/ that did not
+post showed only two PNG chat screenshots and a link to [host-1] (leak-host IP address withheld) that did not
 answer: level L1 captured, breach not established.
 
-26 Dec 2026: the link attachment was repointed to http://31.59.102.164:8765 and answered over plain
+26 Dec 2026: the link attachment was repointed to [host-2] and answered over plain
 HTTP with a directory listing — no login, no captcha. Enumerated and HEADed: 14,964 files in 167
 directories, 1,443,627,034 bytes (1.44 GB / 1.34 GiB), all HTTP 200, Last-Modified mostly
 2026-12-22 19:35:17 UTC. The post claims 18 GB: a 12.5x gap. With operator authorisation we mirrored

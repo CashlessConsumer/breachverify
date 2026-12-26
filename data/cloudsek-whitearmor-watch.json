@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-26T08:54:00Z",
-  "last_checked_ist": "2026-12-26 14:24 IST",
+  "last_checked_utc": "2026-12-26T11:02:00Z",
+  "last_checked_ist": "2026-12-26 16:32 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T11:02:00Z",
+      "ist": "2026-12-26 16:32 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-09-29T17:55Z to 2026-12-26T01:34Z) does not carry the row, searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; description 1,285 chars sha 7d3a4bbd…; victim page HTTP 200); RansomLook /api/recent (100 rows; window 2026-12-24 02:22 to 2026-12-26 09:19 UTC; row absent); /api/group/whitearmor now returns only the group profile (onion location title “Verification”, available true, lastscrape 2026-12-26 10:05:53 UTC) — group page HTML lists the CloudSEK row unchanged (discovered 2026-12-22 21:21:03Z, link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false, description sha 7d3a4bbd…), and /api/posts lists 15 whitearmor posts incl. “Cracks in the Cloud....” at 2026-12-22T21:21:03Z. Onion unreachable over Tor this run (9060 and 9150 listening; 10 GET attempts on index / and /post/cracks-in-the-cloud across both ports all failed at SOCKS5 connect, curl 28). whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”) and no statement on this claim. No new report with its own evidence: hits are the 23 Dec IANS copy (ET Now, New Kerala, Nation Press, Lokmat, NewsJagran), theartofservice, NDTV, cve.now, jark after dark, TMC Insight and Dark Web Intelligence / Ransom_DB / The CyberSec Guru X relays, all repeating the unverified caveat; the CEO’s 23 Dec LinkedIn statement already captured; no CERT-In/PIB advisory."
+    },
     {
       "utc": "2026-12-26T08:54:00Z",
       "ist": "2026-12-26 14:24 IST",

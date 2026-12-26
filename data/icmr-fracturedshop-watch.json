@@ -2,9 +2,15 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2026-12-26T22:21:35Z",
-  "last_checked_ist": "2026-12-27 03:51 IST",
+  "last_checked_utc": "2026-12-26T23:25:02Z",
+  "last_checked_ist": "2026-12-27 04:55 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T23:25:02Z",
+      "ist": "2026-12-27 04:55 IST",
+      "status": "no change",
+      "note": "No change: x_search over @UIDAI/@TheThreatWire/@DailyDarkWeb since 26 Dec 2026 returns no posts on ICMR/Aadhaar/100K sample/FracturedShop/@resituated — UIDAI's only hit is the already-logged mandatory-biometric-update post (2136771599718400052, 26 Dec 10:30 UTC); no TheThreatWire or DailyDarkWeb ICMR hits; no new UIDAI statement. General X search surfaced only @grok replies (latest 2136919797854003458, 26 Dec 20:19 UTC) restating the 2023 claim and UIDAI's 24 Dec denial, no ICMR/FracturedShop post. t.me/s/FracturedShop 200, still only the two service messages (channel created 18:22 UTC, renamed 'fracturedshop' 18:28 UTC, 7 Jun 2026), no posts, 7 subscribers. icmr.gov.in 200 and /press-releases 200 (latest item still Apr 2025), 0 breach/leak/Aadhaar/ransom/cyber hits. UIDAI home 200 via ocitwo (redirect to /hi, only the 'Aadhaar helps plug leakages' boilerplate); /en/press-releases 200 via ocitwo, latest still 21-12-2026, 0 ICMR/breach/leak hits. ransomware.live searchvictims/ICMR still the single 2025-03-17 babuk2 row (icmr.gov.in, data_size null); RansomLook /api/search/ICMR still 404. CERT-In home 200 (447-byte stub); PUBADVLIST.html / PUBADVLIST01.html / AllAdvisory.html / Advisories.html / PublishedAdvisory.html all 938-byte 'requested url is not found' stubs via ocitwo (no listing this run), 0 ICMR/UIDAI/Aadhaar entries seen. Web search (news, day) for 'ICMR Aadhaar data leak', 'FracturedShop Telegram Aadhaar ICMR 100K sample', 'ICMR 100K sample Aadhar data sale breach' returns nothing relevant; no newsroom report. File not downloaded or viewed."
+    },
     {
       "utc": "2026-12-26T22:21:35Z",
       "ist": "2026-12-27 03:51 IST",

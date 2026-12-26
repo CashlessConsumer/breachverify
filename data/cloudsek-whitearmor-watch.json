@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-26T12:07:00Z",
-  "last_checked_ist": "2026-12-26 17:37 IST",
+  "last_checked_utc": "2026-12-26T20:03:00Z",
+  "last_checked_ist": "2026-12-27 01:33 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T20:03:00Z",
+      "ist": "2026-12-27 01:33 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-12-23T04:22Z to 2026-12-26T14:13Z) does not carry the row, searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; description 1,285 chars sha 7d3a4bbd…; victim page HTTP 200); RansomLook /api/recent (100 rows; window 2026-12-25 17:37 to 2026-12-26 18:19 UTC; row absent); /api/group/whitearmor returns the group profile (onion location “Verification”, available false, lastscrape 2026-12-26 17:01:27 UTC) plus 46 posts with the CloudSEK row unchanged (discovered 2026-12-22 21:21:03Z, link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false, description sha 7d3a4bbd…). Onion gate changed: /post/cracks-in-the-cloud and /api/post/337 now 302 → /wa-verify?next=… (both last captured HTTP 200 at 08:10Z 26 Dec), index / also 302 to /wa-verify; /wa-verify HTTP 200 5,604 B sha fbaf4b80… “Human verification” SVG captcha (not solved, no form submitted); the old /verify path now 302s; 9150 timed out; post content not observable this run. whitearmor.cc still does not resolve (NXDOMAIN). cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”; still the top blog post) and no statement on this claim. No new report with its own evidence: hits are the 23–25 Dec IANS copy (ET Now, New Kerala, Nation Press, Lokmat, Punjab Kesari, TMC Insight, Startup News Room — anonymous “sources close to CloudSEK deny”), theartofservice, cve.now, jark after dark, Instagram relays (undergroundintel, CyberWithSaif, Kush Desai) and DailyDarkWeb/Ransom_DB/The CyberSec Guru X posts, all repeating the unverified caveat; the CEO’s 23 Dec LinkedIn statement already captured; no CERT-In/PIB advisory."
+    },
     {
       "utc": "2026-12-26T12:07:00Z",
       "ist": "2026-12-26 17:37 IST",

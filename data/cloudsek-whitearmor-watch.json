@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-25T23:54:00Z",
-  "last_checked_ist": "2026-12-26 05:24 IST",
+  "last_checked_utc": "2026-12-26T00:54:00Z",
+  "last_checked_ist": "2026-12-26 06:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T00:54:00Z",
+      "ist": "2026-12-26 06:24 IST",
+      "status": "update",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-12-22T22:27Z to 2026-12-25T18:32Z) does not carry the row, searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; description 1,285 chars sha 7d3a4bbd…; victim page HTTP 200); RansomLook /api/recent (100 rows; window 2026-12-23 23:19 to 2026-12-26 01:18 UTC; row absent) but /api/group/whitearmor lists 46 posts and the CloudSEK row is unchanged (discovered 2026-12-22 21:21:03Z, magnet null, same screen screenshots/whitearmor/Cracks in the Cloud.png; onion location available false, lastscrape 2026-12-25 22:13 UTC). Onion UPDATE (9060 and 9150 listening; 9150 answered): board index / now HTTP 302 → /verify?next=/ — HTTP 200 6,079 B “Human verification” captcha (SVG glyph image, not solved, no form submitted), and /api/publications HTTP 403 {\"error\":\"Captcha required\"} (was 200 ~31 KB); /post/cracks-in-the-cloud HTTP 200 1,735 B sha256 3bfddacd… byte-identical to the 24 Dec 02:57Z capture; post API HTTP 200 1,956 B sha256 6574faa9…: post 337, release_at null, locked false, released false, views 476 (was 473), 3 attachments — cloudsek.png 15,556 B, cloudsek2.png 11,938 B unchanged, and the link attachment “CloudSEK” now http://31.59.102.164:8765 with size label “18GB” (was http://91.210.146.185:8765/ with no size, through 25 Dec 21:54 UTC; link not requested or fetched); no file tree, hash, deadline, price or sample. whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article and no statement on this claim. No new report with its own evidence: hits are the 23–25 Dec IANS copy (ET Now, Nation Press, New Kerala, Lokmatta, The Hawk, Prokerala, ianslive, The Freedom Press, Behind the Headlines), TMC Insight/Cybermonit, Inc42, theartofservice, cve.now, escudodigital and DailyDarkWeb/Ransom_DB/jark after dark social relays, all repeating the unverified caveat. Claimbook stays L1; page updated with new link host and captcha gate."
+    },
     {
       "utc": "2026-12-25T23:54:00Z",
       "ist": "2026-12-26 05:24 IST",

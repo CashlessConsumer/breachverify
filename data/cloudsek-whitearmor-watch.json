@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-26T08:10:00Z",
-  "last_checked_ist": "2026-12-26 13:40 IST",
+  "last_checked_utc": "2026-12-26T08:54:00Z",
+  "last_checked_ist": "2026-12-26 14:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T08:54:00Z",
+      "ist": "2026-12-26 14:24 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-09-29T17:55Z to 2026-12-26T01:34Z) does not carry the row, searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; description 1,285 chars sha 7d3a4bbd…; victim page HTTP 200); RansomLook /api/recent (100 rows; window 2026-12-24 02:22 to 2026-12-26 09:19 UTC; row absent) but /api/group/whitearmor lists 46 posts and the CloudSEK row is unchanged (discovered 2026-12-22 21:21:03Z, magnet null, same screen screenshots/whitearmor/Cracks in the Cloud.png, description sha 7d3a4bbd…; onion location title “Verification”, available false, lastscrape 2026-12-26 01:10:49 UTC; group JSON sha 2aa03778… byte-identical to the 08:10Z capture). Onion unreachable over Tor this run (9060 and 9150 listening; 8 GET attempts on index /, /post/cracks-in-the-cloud and the post API across both ports all failed at SOCKS5 connect, curl 97). whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”; still the top blog post) and no statement on this claim. No new report with its own evidence: hits are the 23 Dec IANS copy (ET Now, New Kerala, Nation Press, The Hawk, life.tw, TMC Insight), theartofservice, DataBreaches.net, hookphish, breach.house, jark after dark, DailyDarkWeb / Ransom_DB / ETH/ET Now / The CyberSec Guru social relays and the CloudSEK 17 Dec research article, all repeating the unverified caveat; the CEO’s 23 Dec LinkedIn statement already captured; no CERT-In/PIB advisory."
+    },
     {
       "utc": "2026-12-26T08:10:00Z",
       "ist": "2026-12-26 13:40 IST",

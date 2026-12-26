@@ -2,9 +2,15 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2026-12-26T11:22:56Z",
-  "last_checked_ist": "2026-12-26 16:52 IST",
+  "last_checked_utc": "2026-12-26T12:25:22Z",
+  "last_checked_ist": "2026-12-26 17:55 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T12:25:22Z",
+      "ist": "2026-12-26 17:55 IST",
+      "status": "no change",
+      "note": "No change: x_search over @UIDAI/@TheThreatWire/@DailyDarkWeb since 26 Dec 2026 returns no posts on ICMR/Aadhaar/100K sample/FracturedShop/@resituated — UIDAI's only hit is the 26 Dec mandatory-biometric-update post (2136771599718400052, 10:30 UTC, already logged); no TheThreatWire or DailyDarkWeb ICMR hits; no new UIDAI statement. t.me/s/FracturedShop 200, still only the two service messages (channel created 18:22 UTC, renamed 18:28 UTC, 7 Jun 2026), no posts, 7 subscribers. icmr.gov.in 200 and /press-releases 200, 0 breach/leak/Aadhaar/ransom hits. UIDAI home 200 via ocitwo (redirects to /hi, only 'Aadhaar helps plug leakages in service delivery' boilerplate); /en/press-releases 200 via ocitwo, latest still 21-12-2026, 0 ICMR/breach/leak hits. ransomware.live searchvictims/ICMR still the single 2025-03-17 babuk2 row (icmr.gov.in, data_size null); RansomLook /api/search/ICMR still 404. CERT-In advisories listing (PUBADVLIST) 200 via ocitwo, 0 ICMR/UIDAI/Aadhaar entries. Web search (news, day) for 'ICMR Aadhaar data leak', 'FracturedShop', 'ICMR 100K sample Aadhar' returns nothing relevant; no newsroom report. File not downloaded or viewed."
+    },
     {
       "utc": "2026-12-26T11:22:56Z",
       "ist": "2026-12-26 16:52 IST",

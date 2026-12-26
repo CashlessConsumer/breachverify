@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-26T20:54:00Z",
-  "last_checked_ist": "2026-12-27 02:24 IST",
+  "last_checked_utc": "2026-12-26T22:54:00Z",
+  "last_checked_ist": "2026-12-27 04:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T22:54:00Z",
+      "ist": "2026-12-27 04:24 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-12-23T18:34Z to 2026-12-26T18:44Z) does not carry the row, searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; description 1,285 chars sha 7d3a4bbd…; victim page HTTP 200); RansomLook /api/recent (100 rows; window 2026-12-26 14:17 to 2026-12-26 23:23 UTC; row absent); /api/group/whitearmor returns the group profile (onion location “Verification”, available true, lastscrape 2026-12-26 21:55:55 UTC) plus 47 posts (was 46; new unrelated post “LyondellBasell” discovered 2026-12-26 22:56:56Z) with the CloudSEK row unchanged (discovered 2026-12-22 21:21:03Z, link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false, description sha 7d3a4bbd…); /api/posts lists 15 whitearmor posts incl. “Cracks in the Cloud....” at 2026-12-22T21:21:03Z. Onion unreachable over Tor this run (9060 and 9150 listening; 4 GET attempts on index / and /post/cracks-in-the-cloud across both ports timed out, curl 28, plus 2 retries on 9060 for the post; post content not observable). whitearmor.cc still does not resolve (NXDOMAIN). cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”) and no statement on this claim. No new report with its own evidence: hits are the 23–25 Dec IANS/Inc42 copy (ET Now, New Kerala, Nation Press, Lokmat, Startup News Room, ThreatCluster, TMC Insight, shattered.io roundup, theartofservice), the mallory.ai aggregator (first seen 23 Dec) and DailyDarkWeb/Ransom_DB/Instagram relays, all repeating the unverified caveat; the CEO’s 23 Dec LinkedIn statement already captured; no CERT-In/PIB advisory."
+    },
     {
       "utc": "2026-12-26T20:54:00Z",
       "ist": "2026-12-27 02:24 IST",

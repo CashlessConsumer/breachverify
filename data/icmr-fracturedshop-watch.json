@@ -2,9 +2,15 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2026-12-26T08:21:55Z",
-  "last_checked_ist": "2026-12-26 13:51 IST",
+  "last_checked_utc": "2026-12-26T09:21:35Z",
+  "last_checked_ist": "2026-12-26 14:51 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T09:21:35Z",
+      "ist": "2026-12-26 14:51 IST",
+      "status": "no change",
+      "note": "No change: x_search over @UIDAI/@TheThreatWire/@DailyDarkWeb since 25 Dec 2026 returns no posts on ICMR/Aadhaar/100K sample/FracturedShop/@resituated — UIDAI's latest remain the 25 Dec governance (2136386499759505515) and children's biometric-update (2136431766147871014) posts plus the 26 Dec Global ID-Tech Summit 2027 promo (2136673372364849424); DailyDarkWeb's latest are unrelated (Venezuelan military payroll 2136751783556907473, Guadalajara municipal 2136752834565505451, Bitwyre 2136748651640742052); TheThreatWire's latest are a global cyberattack round-up (2136745664620961831) and Oasis outage (2136745447599509590); no new UIDAI statement. t.me/s/FracturedShop 200, still only the two service messages (channel created, renamed to 'fracturedshop', 7 Jun 2026), no posts. icmr.gov.in 200 and /press-releases 200, 0 breach/leak/Aadhaar/ransom hits. UIDAI home 200 via ocitwo (redirects to /hi, only 'Aadhaar helps plug leakages' boilerplate); /en/press-releases 200 via ocitwo, 0 ICMR/breach/leak/ransom hits. ransomware.live searchvictims/ICMR still the single 2025-03-17 babuk2 row (icmr.gov.in, data_size null); RansomLook /api/search/ICMR still 404. CERT-In advisories listing (PUBADVLIST) 200 via ocitwo, 0 ICMR/UIDAI/Aadhaar entries. Web search (news, day) for 'ICMR Aadhaar data leak', 'FracturedShop', 'ICMR 100K sample Aadhar' returns nothing relevant; no newsroom report. File not downloaded or viewed."
+    },
     {
       "utc": "2026-12-26T08:21:55Z",
       "ist": "2026-12-26 13:51 IST",

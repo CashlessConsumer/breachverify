@@ -2,9 +2,15 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2026-12-26T17:21:12Z",
-  "last_checked_ist": "2026-12-26 22:51 IST",
+  "last_checked_utc": "2026-12-26T18:21:17Z",
+  "last_checked_ist": "2026-12-26 23:51 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T18:21:17Z",
+      "ist": "2026-12-26 23:51 IST",
+      "status": "no change",
+      "note": "No change: x_search over @UIDAI/@TheThreatWire/@DailyDarkWeb since 25 Dec 2026 returns no posts on ICMR/Aadhaar/100K sample/FracturedShop/@resituated — TheThreatWire's latest are the 43-supercomputer post (2136889433685422250) and an OrderAI outage note (2136887762750198188); DailyDarkWeb's latest are unrelated listings (Genpact 2136888494878314993, Mobily 2136887597544726628, Conduent 2136882469441786101, Fibona 2136876833631080814); UIDAI's latest remain the 26 Dec mandatory-biometric-update post (2136771599718400052) and the Global ID-Tech Summit 2027 promo (2136673372364849424); no new UIDAI statement. General X search surfaced only unrelated third-party Aadhaar chatter (e.g. @thisishuman_71 2136739607211626749), no ICMR/FracturedShop link. t.me/s/FracturedShop 200, still only the two service messages (channel created 18:22 UTC, renamed 'fracturedshop' 18:28 UTC, 7 Jun 2026), no posts, 7 subscribers. icmr.gov.in 200, 0 breach/leak/Aadhaar/ransom hits; announcements unchanged; /press-releases 200, 0 breach hits. UIDAI home 200 via ocitwo (redirects to /hi, only the 'Aadhaar helps plug leakages' boilerplate); /en/press-releases 200 via ocitwo, latest still 21-12-2026, 0 ICMR/breach hits. ransomware.live searchvictims/ICMR still the single 2025-03-17 babuk2 row (icmr.gov.in, data_size null); RansomLook /api/search/ICMR still 404. CERT-In AllAdvisory.jsp and PublishedAdvisory.jsp 200 via ocitwo but 938-byte stubs (no listing this run), 0 ICMR/UIDAI/Aadhaar entries seen. Web search (news, day) for 'ICMR Aadhaar data leak', 'FracturedShop Telegram ICMR', 'ICMR 100K sample Aadhar' returns nothing relevant; no newsroom report. File not downloaded or viewed."
+    },
     {
       "utc": "2026-12-26T17:21:12Z",
       "ist": "2026-12-26 22:51 IST",

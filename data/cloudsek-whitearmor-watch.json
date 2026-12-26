@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-26T20:03:00Z",
-  "last_checked_ist": "2026-12-27 01:33 IST",
+  "last_checked_utc": "2026-12-26T20:54:00Z",
+  "last_checked_ist": "2026-12-27 02:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T20:54:00Z",
+      "ist": "2026-12-27 02:24 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-12-23T04:22Z to 2026-12-26T14:13Z) does not carry the row, searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; description 1,285 chars sha 7d3a4bbd…; victim page HTTP 200); RansomLook /api/recent (100 rows; window 2026-12-25 18:32 to 2026-12-26 21:19 UTC; row absent); /api/group/whitearmor returns the group profile (location “Verification” now available true, lastscrape 2026-12-26 20:07:46 UTC, was false at 17:01) plus 46 posts with the CloudSEK row unchanged (discovered 2026-12-22 21:21:03Z, link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false, description sha 7d3a4bbd…); /api/posts lists both whitearmor posts unchanged. Onion unreachable over Tor this run (9060 and 9150 listening; 4 GET attempts on index / and /post/cracks-in-the-cloud across both ports timed out, curl 28; 2 further retries on 9060 timed out; post content not observable). whitearmor.cc still does not resolve (NXDOMAIN). cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article and no statement on this claim (blog also lists an unrelated 22 Dec botnet post). No new report with its own evidence: hits are the 23 Dec IANS copy (ET Now, New Kerala, Nation Press, Lokmat, The Hawk, ProKerala, Behind the Headlines, The Freedom Press, IANS Live), theartofservice, TMC Insight, cve.now, jark after dark and DailyDarkWeb/Ransom_DB X relays, all repeating the unverified caveat; the CEO’s 23 Dec LinkedIn statement already captured; no CERT-In/PIB advisory."
+    },
     {
       "utc": "2026-12-26T20:03:00Z",
       "ist": "2026-12-27 01:33 IST",

@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-26T02:54:00Z",
-  "last_checked_ist": "2026-12-26 08:24 IST",
+  "last_checked_utc": "2026-12-26T03:54:00Z",
+  "last_checked_ist": "2026-12-26 09:24 IST",
   "entries": [
+    {
+      "utc": "2026-12-26T03:54:00Z",
+      "ist": "2026-12-26 09:24 IST",
+      "status": "no change",
+      "note": "Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-12-22T22:57Z to 2026-12-25T18:32Z) does not carry the row, searchvictims/cloudsek is identical to baseline (“Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; description 1,285 chars sha 7d3a4bbd…; victim page HTTP 200); RansomLook /api/recent (100 rows; window 2026-12-24 00:20 to 2026-12-26 02:20 UTC; row absent) but /api/group/whitearmor lists 46 posts and the CloudSEK row is unchanged (discovered 2026-12-22 21:21:03Z, magnet null, same screen screenshots/whitearmor/Cracks in the Cloud.png, description sha 7d3a4bbd…; onion location title “Verification”, available false, lastscrape 2026-12-26 01:10 UTC). Onion reachable over Tor this run (9060 and 9150 listening; both ports identical): index / HTTP 302 → /verify?next=/, /api/publications HTTP 403, /post/cracks-in-the-cloud HTTP 200 1,735 B sha256 3bfddacd… byte-identical to the 24 Dec 02:57Z capture, post API HTTP 200 1,956 B sha256 6574faa9…: post 337, release_at null, locked false, released false, views 476 (unchanged), 3 attachments unchanged — cloudsek.png 15,556 B, cloudsek2.png 11,938 B, link “CloudSEK” → http://31.59.102.164:8765 size label “18GB” (link not fetched); no file tree, hash, deadline, price or sample. whitearmor.cc still does not resolve. cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”; newest blog post 22 Dec MOTT.ADB) and no statement on this claim. No new report with its own evidence: hits are the 23–25 Dec IANS copy (Nation Press, ET Now, life.tw, theartofservice), NDTV, cve.now, DeXpose, TMC Insight, jark after dark and social relays (DailyDarkWeb, Ransom_DB, The CyberSec Guru, undergroundintel, Kush Desai, Mukesh Rathaur), all repeating the unverified caveat; the CEO’s 23 Dec LinkedIn statement already captured."
+    },
     {
       "utc": "2026-12-26T02:54:00Z",
       "ist": "2026-12-26 08:24 IST",

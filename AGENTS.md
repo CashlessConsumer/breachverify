@@ -29,6 +29,13 @@ non-India or desk-history items stay on cyber.cashlessconsumer.in.
 - **Collapse rule:** the watcher log `<details class="watch-details">` stays closed
   unless the watch JSON has an entry whose `status` is not `no change` and not
   `baseline` (use `"status": "update"` for findings). Keep the template script as is.
+- **Coalesce empty probes (binding):** never leave one row per empty probe. Consecutive
+  `no change` entries must collapse into a single range row whose note starts
+  **"Nothing new found from X to Y"** (`from_utc`/`from_ist`, `utc`/`ist` = range end,
+  `range_utc`/`range_ist`, `checks`, `status: "no change"`). Watchers prepend their
+  run entry and then run
+  `python3 /home/workspace/Skills/breachverify/scripts/coalesce_watch.py data/<slug>-watch.json`
+  before committing. `update`/`baseline` entries are never merged.
 - Passive claim review only: GET/HEAD on public sources; leak sites over Tor GET only;
   never probe the entity, never log in, never submit forms, never contact the group,
   never download victim data (a single claim sample only if needed — never published),

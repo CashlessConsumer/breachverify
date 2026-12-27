@@ -425,8 +425,8 @@
       body.innerHTML = "";
       d.entries.forEach(function (e) {
         var tr = document.createElement("tr");
-        tr.appendChild(cell(e.ist || "", "mono"));
-        tr.appendChild(cell(e.utc || "", "mono"));
+        tr.appendChild(cell(e.range_ist || e.ist || "", "mono"));
+        tr.appendChild(cell(e.range_utc || e.utc || "", "mono"));
         var td = document.createElement("td");
         var span = document.createElement("span");
         var label = pillFor(e.status);

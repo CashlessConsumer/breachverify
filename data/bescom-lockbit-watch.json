@@ -8,38 +8,13 @@
     {
       "utc": "2026-12-26T23:57:12Z",
       "ist": "2026-12-27 05:27 IST",
+      "from_utc": "2026-12-26T17:58:04Z",
+      "from_ist": "2026-12-26 23:28 IST",
+      "range_utc": "2026-12-26T17:58:04Z – 2026-12-26T23:57:12Z",
+      "range_ist": "2026-12-26 23:28 IST – 2026-12-27 05:27 IST",
+      "checks": 6,
       "status": "no change",
-      "note": "No change: ransomware.live and RansomLook both 404 for BESCOM (no leak-site card); bescom.org and srtpv.bescom.org still time out on 443 from ocitwo (control example.com 200); x_search finds no new post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @KarnatakaCops (only the original @TheThreatWire post, 26 Dec 12:16 UTC, now 43K views); CERT-In pages carry no BESCOM/LockBit mention; no FIR/complaint copy or BESCOM press release. Google News RSS returns only the same 26 Dec restatements (latest Lokmat Times 16:01 UTC); X commentary only — @arnavsharma asks whether data left first, @BlueVigilint notes actor/OT impact unknown — no new evidence, no data-theft or ransom claim, no restoration report."
-    },
-    {
-      "utc": "2026-12-26T22:54:00Z",
-      "ist": "2026-12-27 04:24 IST",
-      "status": "no change",
-      "note": "No change: ransomware.live and RansomLook both 404 for BESCOM (no leak-site card); bescom.org and srtpv.bescom.org still time out on 443 from ocitwo (control example.com 200); x_search finds no new post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @KarnatakaCops (only the original @TheThreatWire post, 26 Dec 12:16 UTC); CERT-In homepage and advisory page carry no BESCOM/LockBit/Karnataka mention; no FIR/complaint copy or BESCOM press release. Google News RSS returns only the same 26 Dec restatements (latest Business Standard 14:42 UTC; also Rediff, Deccan Herald 15:04, Social News XYZ 15:37) — no new evidence, no data-theft or ransom claim, no restoration report."
-    },
-    {
-      "utc": "2026-12-26T21:54:00Z",
-      "ist": "2026-12-27 03:24 IST",
-      "status": "no change",
-      "note": "No change: ransomware.live and RansomLook both 404 for BESCOM (no leak-site card); bescom.org and srtpv.bescom.org still time out on 443 from ocitwo (control example.com 200); no post on @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @KarnatakaCops; CERT-In homepage carries no BESCOM/LockBit/Karnataka mention; no FIR/complaint copy or BESCOM press release. Google News RSS returns only the same 26 Dec restatements of the complaint (latest: Lokmat Times 16:01 UTC) — no new evidence, no data-theft or ransom claim, no restoration report. No official statement or portal-restoration notice found; a search-engine synthesis claiming the portal was restored was unsupported by any cited post and is rejected (hosts still unreachable)."
-    },
-    {
-      "utc": "2026-12-26T20:58:00Z",
-      "ist": "2026-12-27 02:28 IST",
-      "status": "no change",
-      "note": "No change: ransomware.live and RansomLook both 404 for BESCOM (no leak-site card); bescom.org and srtpv.bescom.org still time out on 443 from ocitwo (control example.com 200); no post on @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT or @blrcitypolice; no CERT-In advisory (cert-in.org.in homepage, no BESCOM mention); no FIR/complaint copy or BESCOM press release. New same-day restatement: PTI 'FIR registered over LockBit ransomware attack on BESCOM server' (Udayavani 15:23 UTC) quotes the same complaint; no new evidence, no data-theft or ransom claim. Commentary note: @Simonsky (26 Dec) observes the LockBit 3.0 builder leaked in Sept 2022 and has been used by other gangs (BlooDy reported), so the label names the malware, not the actor; @BlueVigilint repeats 'actor unknown'."
-    },
-    {
-      "utc": "2026-12-26T18:58:54Z",
-      "ist": "2026-12-27 00:28 IST",
-      "status": "no change",
-      "note": "No change: ransomware.live and RansomLook both 404 for BESCOM (no leak-site card); bescom.org and srtpv.bescom.org still time out on 443 from ocitwo (control example.com 200); no post on @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT or @blrcitypolice; no CERT-In advisory referencing BESCOM; no FIR/complaint copy or BESCOM press release. One new restatement (tennews.in 16:10 UTC, 'LockBit 3.0 malware suspected') quotes the same complaint; no new evidence, no data-theft or ransom claim."
-    },
-    {
-      "utc": "2026-12-26T17:58:04Z",
-      "ist": "2026-12-26 23:28 IST",
-      "status": "no change",
-      "note": "No change: ransomware.live and RansomLook both 404 for BESCOM (no leak-site card); bescom.org and srtpv.bescom.org still time out on 443 from ocitwo (control example.com 200); no post on @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT or @blrcitypolice; no CERT-In advisory; no FIR/complaint copy or BESCOM press release. Additional same-day restatements (Rediff 14:31 UTC, Business Standard 14:42, Deccan Herald 15:04, Social News XYZ 15:37, CNBC-TV18) quote the same complaint; no new evidence, no data-theft or ransom claim."
+      "note": "Nothing new found from 2026-12-26 23:28 IST to 2026-12-27 05:27 IST (6 probes). Last probe: ransomware.live and RansomLook both 404 for BESCOM (no leak-site card); bescom.org and srtpv.bescom.org still time out on 443 from ocitwo (control example.com 200); x_search finds no new post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @KarnatakaCops (only the original @TheThreatWire post, 26 Dec 12:16 UTC, now 43K views); CERT-In pages carry no BESCOM/LockBit mention; no FIR/complaint copy or BESCOM press release. Google News RSS returns only the same 26 Dec restatements (latest Lokmat Times 16:01 UTC); X commentary only — @arnavsharma asks whether data left first, @BlueVigilint notes actor/OT impact unknown — no new evidence, no data-theft or ransom claim, no restoration report."
     },
     {
       "utc": "2026-12-26T15:36:21Z",

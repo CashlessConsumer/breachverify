@@ -16,7 +16,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
       "watch": "data/bescom-lockbit-watch.json",
       "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established",
-      "reviewed": "2026-12-26"
+      "reviewed": "2026-12-26",
+      "entity_html": "<strong>BESCOM</strong> — Bangalore Electricity Supply Company, Karnataka state utility (bescom.org · srtpv.bescom.org)",
+      "claim_html": "@TheThreatWire on X (26 Dec 2026 12:16 UTC): “Bangalore Electricity Supply Company Limited (BESCOM) Server Hit by LockBit 3.0 Ransomware Attack” — no link. Same-day reports (The Hindu, The Bengaluru Live, ETV Bharat Kannada) from BESCOM’s complaint: DSPV/SRTPV solar rooftop application server encrypted 24 Dec (3–3.30 p.m.), MySQL 8.0 database, extensions changed to “LockBit”, ransom note on desktop; FIR 25 Dec, IT Act ss.66 and 66(C), Central CEN Crime PS; portal and website inaccessible. Bengaluru Live and ETV Bharat say the server was on Microsoft Azure via M/s Virtual Technologies. From India, both hosts timed out on 443/80; no leak-site card, no BESCOM statement or CERT-In advisory; data theft not established.",
+      "pill_class": "info",
+      "pill_text": "L5 corroborated · FIR reported · data theft not established",
+      "llms_summary": "@TheThreatWire on X (26 Dec 2026 12:16 UTC, status 2136798423294865846) headlined \"Bangalore Electricity Supply Company Limited (BESCOM) Server Hit by LockBit 3.0 Ransomware Attack\", no link attached; same-day reporting by The Hindu (17:29 IST), The Bengaluru Live (17:40 IST) and ETV Bharat Kannada (18:01 IST) quotes BESCOM's written complaint: the DSPV/SRTPV solar rooftop application server was encrypted on 24 Dec between 3 and 3.30 p.m., all files including a MySQL 8.0 database, extensions changed to \"LockBit\", ransom note on the server desktop; FIR registered 25 Dec by the Central CEN Crime PS under IT Act ss.66 and 66(C) on the complaint of Uma H.M. for BESCOM; portal and website inaccessible; Bengaluru Live and ETV Bharat say the server was hosted on Microsoft Azure through M/s Virtual Technologies; our TCP check from an Indian vantage (26 Dec) found bescom.org and srtpv.bescom.org timing out on 443/80; no leak-site card on ransomware.live / RansomLook, no BESCOM statement, no CERT-In advisory; L5 published reporting (corroborated), data theft not established; hourly watcher log."
     },
     {
       "slug": "icmr-fracturedshop",
@@ -31,7 +36,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
       "watch": "data/icmr-fracturedshop-watch.json",
       "status": "unverified claim · 2023 re-list suspected · breach not established",
-      "reviewed": "2026-12-25"
+      "reviewed": "2026-12-25",
+      "entity_html": "<strong>ICMR</strong> — Indian Council of Medical Research, Government of India (icmr.gov.in); listing labels the data \"Aadhar\"",
+      "claim_html": "Telegram channel \"FracturedShop\" post (screenshot 3:13 AM, 15 views), relayed by @TheThreatWire on X 24 Dec 2026: file \"ICMR 100K sample Aadhar.xlsx\" (9 MB), \"As highly requested, Indian Data is back! INDIA ICMR AADHAR DATA IS NOW AVAILABLE $50 per 1M Lines - Message @resituated\"; channel preview shows no posts; matches the October 2023 ICMR-linked 100K-sample claim; UIDAI 24 Dec statement: false and misleading, relates to a 2023 claim, no CIDR breach; no sample viewed, no ICMR statement, no newsroom evidence.",
+      "pill_class": "warn",
+      "pill_text": "L1 captured · 2023 re-list suspected · breach not established",
+      "llms_summary": "a Telegram channel \"FracturedShop\" post (screenshot 3:13 AM, 15 views; relayed by @TheThreatWire on X 24 Dec 2026) offering \"INDIA ICMR AADHAR DATA\" — file \"ICMR 100K sample Aadhar.xlsx\" (9 MB) at $50 per 1M lines, contact @resituated — with \"As highly requested, Indian Data is back!\"; public channel preview t.me/s/FracturedShop shows only service messages (7 Jun 2026), no posts; the file name and pitch match the October 2023 ICMR-linked claim (pwn0001: 815M records, 100K-record sample, $80,000; four arrests reported Dec 2023; UIDAI/Parliament: no CIDR breach); UIDAI 24 Dec 2026 statement (quoting a separate 198 GB Aadhaar listing): claim false and misleading, relates to a 2023 claim, no CIDR breach; ransomware.live has one older Babuk2 row for icmr.gov.in (17 Mar 2025, no size), RansomLook 404; icmr.gov.in HTTP 200, no breach notice; no sample viewed, no ICMR statement; L1 captured, breach not established; hourly watcher log."
     },
     {
       "slug": "cloudsek-whitearmor",
@@ -46,7 +56,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
       "watch": "data/cloudsek-whitearmor-watch.json",
       "status": "verified listing · sample-verified L3 · claimed size contradicted · no vendor confirmation",
-      "reviewed": "2026-12-26"
+      "reviewed": "2026-12-26",
+      "entity_html": "<strong>CloudSEK</strong> — cybersecurity threat-intelligence company, founded 2015; Singapore-registered (claimant and trackers call it Singapore-headquartered), with Indian operations and investors (cloudsek.com)",
+      "claim_html": "WhiteArmor leak-site post “Cracks in the Cloud....” (22 Dec 2026 19:41 UTC) claimed 18 GB of internal data. On 26 Dec its link answered with a plain directory listing: 14,964 files, 1.44 GB. We mirrored 14,844 files and read them — 3,404 alert configs for 20 named clients across 312 named organisations, 4 ServiceNow tenants reporting 76.7M rows, 148 integration tokens in a 100-org slice, 4,860 learner rows, two notification ledgers. Categories match the claim; 18 GB is contradicted (12.5× gap); HubSpot/Salesforce not corroborated; no token tested; CloudSEK has not confirmed.",
+      "pill_class": "info",
+      "pill_text": "L3 sample-verified · 18 GB contradicted · client data real",
+      "llms_summary": "the 22 Dec 2026 WhiteArmor post \"Cracks in the Cloud....\" claiming 18 GB of CloudSEK internal data; its link attachment moved to [host-2] (leak-host IP address withheld) on 26 Dec and served a plain directory listing — 14,964 files, 1,443,627,034 bytes (1.44 GB, a 12.5x gap against the claim). We mirrored 14,844 files (193 MB) and read them: 3,404 alert configurations for the largest 20 clients across 312 named client organisations, 4 ServiceNow tenants reporting 76,741,813 rows, 148 integration tokens in a downloaded 100-organisation slice (418 organisations in the manifest), 4,860 academy learner rows (1,795 distinct address strings vs 1,797 claimed), 972,311 alert-ledger and 178,597 takedown-ledger records, 142 internal service entries and 4,492 routes; MongoDB Atlas admin and Gotenberg bypass present, HubSpot/Salesforce not corroborated. No token tested, no CloudSEK system queried, no client contacted, no PII published. Level: L3 sample-verified; claimed size contradicted; L4 not reached because CloudSEK has not confirmed. Watcher log: data/cloudsek-whitearmor-watch.json."
     },
     {
       "slug": "embassy-of-india-usa-kushsec",
@@ -61,7 +76,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/embassy-of-india-usa-kushsec.html",
       "watch": "data/embassy-of-india-usa-kushsec-watch.json",
       "status": "unverified claim · no leak-site card · breach not established",
-      "reviewed": "2026-12-21"
+      "reviewed": "2026-12-21",
+      "entity_html": "<strong>Embassy of India, Washington D.C.</strong> — Ministry of External Affairs mission, United States (indianembassyusa.gov.in)",
+      "claim_html": "“KushSEC” message (attributed to BlackSect0r and DXQRTXX), relayed by VECERT Analyzer 20 Dec 2026 19:21 UTC: claims 560 current / 50,000 historical records from “the embassy of USA Washington DC”, with a link resolving to indianembassyusa.gov.in; alleged / unconfirmed — one 33-row screenshot that VECERT says resembles an Indian university student roster; no leak-site card, sample, official statement or news coverage.",
+      "pill_class": "warn",
+      "pill_text": "L1 captured · breach not established",
+      "llms_summary": "a message circulated under the alias “KushSEC” (attributed to BlackSect0r and DXQRTXX), relayed by VECERT Analyzer (@VECERTRadar) 20 Dec 2026 19:21:40 UTC — claims 560 current / 50,000 historical records from “the embassy of USA Washington DC”, with a link that resolves to indianembassyusa.gov.in/index (HTTP 301); VECERT labels it alleged / unconfirmed and flags a target-name mismatch and a 33-row screenshot resembling an Indian university student roster (enrolment codes, @sma… emails, Aug–Nov 2026 timestamps); no leak-site card on ransomware.live / RansomLook / Breach House, no sample, no MEA / Embassy / CERT-In statement, no news coverage; indianembassyusa.gov.in HTTP 200 with no breach notice; L1 captured, breach not established; hourly watcher log."
     },
     {
       "slug": "iti-medusalocker",
@@ -76,7 +96,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/iti-medusalocker.html",
       "watch": "data/iti-medusalocker-watch.json",
       "status": "unverified claim · DEMO stub · breach not established",
-      "reviewed": "2026-12-20"
+      "reviewed": "2026-12-20",
+      "entity_html": "<strong>ITI Limited</strong> — Government of India telecom PSU, Bengaluru (itiltd.in; identity inferred)",
+      "claim_html": "MeduzaLocker (“Bavacai”) leak-site card “Iti” (<code>/company/bavagac/</code>): DEMO stub with a $10,000 placeholder and “Data is being prepared for publication.” — no sample, size, domain or deadline; no official or media statement.",
+      "pill_class": "warn",
+      "pill_text": "L1 captured · breach not established",
+      "llms_summary": "the 18 Dec 2026 MeduzaLocker (\"Bavacai\") card \"Iti\" at /company/bavagac/ — DEMO stub, $10,000 placeholder, \"Data is being prepared for publication.\"; ransomware.live 01:10 UTC, sector Government & Defense; RansomLook bavacai post 22:18 UTC; Breach House India index lists country India, Telecommunications; match to ITI Limited (Government of India telecom PSU, Bengaluru, itiltd.in) inferred from name and sector; onion not re-read directly over Tor at check (SOCKS5 host unreachable on 9060/9150); no sample, size, domain, deadline, official statement or news coverage; L1 captured, breach not established; hourly watcher log."
     },
     {
       "slug": "zebu-share-wealth-medusalocker",
@@ -91,7 +116,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/zebu-share-wealth-medusalocker.html",
       "watch": "data/zebu-share-wealth-medusalocker-watch.json",
       "status": "unverified claim · DEMO stub · breach not established",
-      "reviewed": "2026-12-20"
+      "reviewed": "2026-12-20",
+      "entity_html": "<strong>Zebu Share and Wealth Managements</strong> — discount broker, Chennai/Erode, Tamil Nadu (zebuetrade.com)",
+      "claim_html": "MeduzaLocker (“Bavacai”) leak-site card “Zebu Share And Wealth Managements” (<code>/company/bawauag/</code>): DEMO stub with a $10,000 placeholder and “Data is being prepared for publication.” — no sample, size, domain or deadline; no official or media statement.",
+      "pill_class": "warn",
+      "pill_text": "L1 captured · breach not established",
+      "llms_summary": "the 17 Dec 2026 MeduzaLocker (\"Bavacai\") card \"Zebu Share And Wealth Managements\" at /company/bawauag/ — DEMO stub, $10,000 placeholder, \"Data is being prepared for publication.\"; RansomLook bavacai post 13:14 UTC; Breach House India index lists country India, Finance / Legal / Insurance; zebuetrade.com HTTP 200 with no breach notice; matched to the Chennai-headquartered discount broker; onion not re-read directly over Tor at check (SOCKS5 host unreachable on 9060/9150); no sample, size, domain, deadline, official statement or news coverage; L1 captured, breach not established; hourly watcher log."
     },
     {
       "slug": "bank-of-maharashtra-cyber-disclosure",
@@ -106,7 +136,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html",
       "watch": "data/bank-of-maharashtra-cyber-disclosure-watch.json",
       "status": "incident confirmed by entity · scope not disclosed · breach not established",
-      "reviewed": "2026-12-19"
+      "reviewed": "2026-12-19",
+      "entity_html": "<strong>Bank of Maharashtra</strong> — public-sector bank, Pune (BSE 532525 · NSE MAHABANK)",
+      "claim_html": "SEBI LODR Regulation 30 exchange filing <code>AX1/ISD/STEX/98/2026-27</code>: “a cyber security incident involving Bank of Maharashtra”; preliminary findings, no material impact on operations expected, detailed assessment underway — no nature, systems, timing or customer-data impact given.",
+      "pill_class": "warn",
+      "pill_text": "L4 confirmed by entity · breach not established",
+      "llms_summary": "the 19 Dec 2026 SEBI LODR Regulation 30 filing AX1/ISD/STEX/98/2026-27 (signed 13:43 IST) — “a cyber security incident involving Bank of Maharashtra”; preliminary findings, no material impact on operations/business continuity expected, detailed assessment underway, remedial measures being implemented; no nature, systems, timing, customer-data impact or loss; no leak-site listing, CERT-In advisory or customer notice; incident confirmed by the entity (L4), data breach not established; hourly watcher log."
     },
     {
       "slug": "bank-of-india-kenya-app",
@@ -121,22 +156,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/bank-of-india-kenya-app.html",
       "watch": "data/bank-of-india-kenya-app-watch.json",
       "status": "incident confirmed by entity · scope not disclosed · breach not established",
-      "reviewed": "2026-12-20"
-    },
-    {
-      "slug": "wockhardt-ransomware",
-      "entity": "Wockhardt Limited — pharmaceutical manufacturer, Mumbai (BSE 532300 · NSE WOCKPHARMA; wockhardt.com)",
-      "country": "IN",
-      "claim_date": "2026-12-07",
-      "title": "Wockhardt confirms a ransomware attack on its IT systems: four sentences, no scope given",
-      "claim": "SEBI LODR Regulation 30 exchange filing WOCK/SEC/PIT/2026-27/050 dated 7 Dec 2026 (digitally signed 17:43:31 IST by Rashmi Mamtura, Company Secretary): 'the Company has identified a cybersecurity incident involving a ransomware attack' — response protocols initiated, containment and restoration of affected systems with external cybersecurity experts, business continuity focus. No systems, dates, cause, data-impact statement, record count, ransom demand, attribution or CERT-In report. Reported by Business Standard (15 Dec) and Medical Dialogues (19 Dec 2026); no leak-site listing found on ransomware.live or RansomLook (20 Dec 2026).",
-      "level": "L4",
-      "verdict": "incident confirmed by entity — scope not disclosed; data breach not established",
-      "page": "pages/wockhardt-ransomware.html",
-      "url": "https://breachverify.cashlessconsumer.in/pages/wockhardt-ransomware.html",
-      "watch": "data/wockhardt-ransomware-watch.json",
-      "status": "incident confirmed by entity · scope not disclosed · breach not established",
-      "reviewed": "2026-12-20"
+      "reviewed": "2026-12-20",
+      "entity_html": "<strong>Bank of India</strong> — public-sector bank, Mumbai (BSE 532149 · NSE BANKINDIA)",
+      "claim_html": "SEBI LODR Regulation 30 disclosure (19 Dec 2026): unauthorised access attempt on its Kenya mobile banking app (third-party cloud infrastructure) — app suspended, investigation started, Kenya Centre CBS on hold as a precaution; no data-impact statement, attribution or timeline given.",
+      "pill_class": "warn",
+      "pill_text": "L4 confirmed by entity · breach not established",
+      "llms_summary": "the 19 Dec 2026 SEBI LODR Regulation 30 disclosure, signed by Company Secretary Usha Ramsinghani (as ET Legal World names her) — an unauthorised access attempt detected on its mobile application in Kenya, hosted on third-party cloud infrastructure and connected to the bank's dedicated and separate IT infrastructure; Kenya app suspended, investigation initiated, CBS operations of the Kenya Centre put on hold as a precaution; no material impact on domestic operations/financial performance/business continuity; no nature, extent, timing, data-impact statement, attribution or restoration timeline; no leak-site listing, CERT-In advisory or customer notice found; incident confirmed by the entity (L4), data breach not established; hourly watcher log."
     },
     {
       "slug": "jai-industries-bavacai",
@@ -151,7 +176,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/jai-industries-bavacai.html",
       "watch": "data/jai-industries-bavacai-watch.json",
       "status": "unverified claim · DEMO ACCESS preview · breach not established",
-      "reviewed": "2026-12-19"
+      "reviewed": "2026-12-19",
+      "entity_html": "<strong>Jai Industries</strong> — Ahmedabad woodworking &amp; panel-processing machinery (jaiindustries.com; identity inferred)",
+      "claim_html": "MeduzaLocker (“Bavacai”) leak-site card at <code>/company/bawayah/</code>: tracker description claims commercial invoices, e-way bills and inter-unit transfer challans; live card is a DEMO ACCESS preview — two files in Marketing/, page 1 of 99.",
+      "pill_class": "warn",
+      "pill_text": "L1 captured · breach not established",
+      "llms_summary": "the 19 Dec 2026 MeduzaLocker (“Bavacai”) card “Jai Industries” at /company/bawayah/ (RansomLook bavacai post 10:19 UTC; same link posted 18 Dec as “Sales and Shipping Documentation Archive”) — tracker description claims commercial invoices, delivery notes, e-way bills, certificates and inter-unit transfer challans; read over Tor 19 Dec: index card DEMO $10,000 placeholder, DEMO ACCESS page HTTP 200 (4,265 B) showing page 1 of 99 and two files in Marketing/ (scanner.db-wal, scanner.db-shm), no file downloaded; jaiindustries.com HTTP 200 no breach notice; no official or media coverage; L1 captured, breach not established; hourly watcher log."
     },
     {
       "slug": "emmbros-autocomp-bavacai",
@@ -166,37 +196,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/emmbros-autocomp-bavacai.html",
       "watch": "data/emmbros-autocomp-bavacai-watch.json",
       "status": "unverified claim · DEMO stub · breach not established",
-      "reviewed": "2026-12-19"
-    },
-    {
-      "slug": "coal-india-naxalites",
-      "entity": "Coal India group — Ministry of Coal PSUs (CIL, NCL, ECL, SECL, WCL, MCL, CCL, BCCL, CMPDIL, NEC)",
-      "country": "IN",
-      "claim_date": "2026-12-17",
-      "title": "Coal India group: 'Naxalites Cyber Force' 8 TB claim, samples shown, breach not established",
-      "claim": "Telegram channel 'Naxalites Cyber Force': 8 TB exfiltrated from ten Ministry of Coal entities — 1,577,695 invoices, 13,559 purchase orders, 'a domain controller we own'; NCL claim posted 12–13 Dec 2026.",
-      "level": "L1",
-      "verdict": "claim captured — breach and scale not established",
-      "page": "pages/coal-india-naxalites.html",
-      "url": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
-      "watch": "data/coal-india-naxalites-watch.json",
-      "status": "unverified claim · breach not established",
-      "reviewed": "2026-12-18"
-    },
-    {
-      "slug": "gstn-medusalocker",
-      "entity": "GSTN — Goods and Services Tax Network",
-      "country": "IN",
-      "claim_date": "2026-12-17",
-      "title": "GSTN on a MeduzaLocker leak site: one line, no data",
-      "claim": "MeduzaLocker (Bavacai) leak-site card: 'Data is being prepared for publication.'",
-      "level": "L1",
-      "verdict": "breach not established — DEMO stub card; DEMO ACCESS preview lists 10 of 99 names; all 10 files opened are genuine returns for several taxpayers (source not shown; filing-software paths)",
-      "page": "pages/gstn-medusalocker.html",
-      "url": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
-      "watch": "data/gstn-medusalocker-watch.json",
-      "status": "unverified claim · 10 preview files opened (several taxpayers, source not shown) · breach not established",
-      "reviewed": "2026-12-20"
+      "reviewed": "2026-12-19",
+      "entity_html": "<strong>Emmbros Autocomp Ltd</strong> — automotive components manufacturer, Baddi, Himachal Pradesh (emmbros.com)",
+      "claim_html": "MeduzaLocker (“Bavacai”) leak-site card at <code>/company/bakatae/</code>: tracker description claims Infor OS technical documentation, configuration files, certificates and API references; card is a DEMO stub, per-company page 404.",
+      "pill_class": "warn",
+      "pill_text": "L1 captured · breach not established",
+      "llms_summary": "the 19 Dec 2026 MeduzaLocker (“Bavacai”) card “Emmbros Autocomp Ltd” at /company/bakatae/ (RansomLook bavacai post 10:19 UTC) — tracker description claims Infor OS technical documentation, configuration files, certificates and API references for IDM workflows, MES services and microservices; read over Tor 19 Dec: index card DEMO $10,000 placeholder, per-company page HTTP 404; emmbros.com HTTP 200 no breach notice; no official or media coverage; L1 captured, breach not established; hourly watcher log."
     },
     {
       "slug": "ssc-mainlandguest",
@@ -211,7 +216,72 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/ssc-mainlandguest.html",
       "watch": "data/ssc-mainlandguest-watch.json",
       "status": "unverified claim · breach not established",
-      "reviewed": "2026-12-19"
+      "reviewed": "2026-12-19",
+      "entity_html": "<strong>Staff Selection Commission (SSC)</strong> — Government of India (ssc.gov.in)",
+      "claim_html": "“MainlandGuest” forum claim: 25M candidate records / 18M candidates, CAPF 2026 cycle, server access; SSC changed credentials, restricted data movement, did not confirm breach.",
+      "pill_class": "warn",
+      "pill_text": "L1 captured · breach not established",
+      "llms_summary": "the 15-16 Dec 2026 hacking-forum sale post by 'MainlandGuest' ('SELLING [INDIA] [GOV] Staff Selection Commission - 18M candidates · 25M accounts - FREE SAMPLE') — 25M candidate records / 18M candidates tied to CAPF 2026, 70-column 1,000-row sample reviewed by DailyDarkWeb, claimed server access; SSC statement 18 Dec says credentials changed and data movement restricted, candidate data on government-controlled servers, breach not confirmed; no CERT-In advisory; L1 captured, breach not established; hourly watcher log."
+    },
+    {
+      "slug": "coal-india-naxalites",
+      "entity": "Coal India group — Ministry of Coal PSUs (CIL, NCL, ECL, SECL, WCL, MCL, CCL, BCCL, CMPDIL, NEC)",
+      "country": "IN",
+      "claim_date": "2026-12-17",
+      "title": "Coal India group: 'Naxalites Cyber Force' 8 TB claim, samples shown, breach not established",
+      "claim": "Telegram channel 'Naxalites Cyber Force': 8 TB exfiltrated from ten Ministry of Coal entities — 1,577,695 invoices, 13,559 purchase orders, 'a domain controller we own'; NCL claim posted 12–13 Dec 2026.",
+      "level": "L1",
+      "verdict": "claim captured — breach and scale not established",
+      "page": "pages/coal-india-naxalites.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
+      "watch": "data/coal-india-naxalites-watch.json",
+      "status": "unverified claim · breach not established",
+      "reviewed": "2026-12-18",
+      "entity_html": "<strong>Coal India group</strong> — Ministry of Coal: CIL, NCL, ECL, SECL, WCL, MCL, CCL, BCCL, CMPDI, NEC",
+      "claim_html": "“Naxalites Cyber Force” Telegram claim: 8 TB leaked, 1,577,695 invoices, 13,559 POs, domain controller; NCL confirms blocked network activity, no data lost.",
+      "pill_class": "warn",
+      "pill_text": "L1 captured · breach not established",
+      "llms_summary": "the 13-17 Dec 2026 Telegram channel claim against 10 Ministry of Coal entities (CIL, NCL, ECL, SECL, WCL, MCL, CCL, BCCL, CMPDI, NEC) — 8 TB, 1,577,695 invoices, 13,559 purchase orders, 'a domain controller we own'; file screenshots and two CMPDIL contractor payroll samples shown; NCL confirms blocked unauthorised network access on 3 projects and says no data was lost; Singrauli SP denies hack; no Coal India/ministry/CERT-In statement, no tracker entry; L1 captured, breach not established; hourly watcher log."
+    },
+    {
+      "slug": "gstn-medusalocker",
+      "entity": "GSTN — Goods and Services Tax Network",
+      "country": "IN",
+      "claim_date": "2026-12-17",
+      "title": "GSTN on a MeduzaLocker leak site: one line, no data",
+      "claim": "MeduzaLocker (Bavacai) leak-site card: 'Data is being prepared for publication.'",
+      "level": "L1",
+      "verdict": "breach not established — DEMO stub card; DEMO ACCESS preview lists 10 of 99 names; all 10 files opened are genuine returns for several taxpayers (source not shown; filing-software paths)",
+      "page": "pages/gstn-medusalocker.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/gstn-medusalocker.html",
+      "watch": "data/gstn-medusalocker-watch.json",
+      "status": "unverified claim · 10 preview files opened (several taxpayers, source not shown) · breach not established",
+      "reviewed": "2026-12-20",
+      "entity_html": "<strong>GSTN</strong> — Goods and Services Tax Network",
+      "claim_html": "MeduzaLocker (“Bavacai”) leak-site card: “Data is being prepared for publication.” DEMO ACCESS preview lists 10 of 99 sheet names; all 10 files opened (20 Dec) are genuine returns for several taxpayers; source not shown.",
+      "pill_class": "warn",
+      "pill_text": "L1 captured · sample real (several taxpayers) · breach not established",
+      "llms_summary": "the 17 Dec 2026 MeduzaLocker (\"Bavacai\") card \"Goods And Services Network Gstn\" — read over Tor: DEMO stub card ($10,000 placeholder), per-company page 19 Dec 23:21 UTC = HTTP 200 DEMO ACCESS preview (10 of 99 sheet names; 20 Dec: all 10 files opened = genuine offline-utility returns for 7 GSTR-1 / 1 GSTR-2 / 2 GSTR-3B from several taxpayers (filing-software paths), source not shown; page 2 repeats the same 10 names), 116 of 151 board cards stubs; no size, no deadline, no GSTN/CERT-In/ministry statement; L1 captured, breach not established; hourly watcher log."
+    },
+    {
+      "slug": "wockhardt-ransomware",
+      "entity": "Wockhardt Limited — pharmaceutical manufacturer, Mumbai (BSE 532300 · NSE WOCKPHARMA; wockhardt.com)",
+      "country": "IN",
+      "claim_date": "2026-12-07",
+      "title": "Wockhardt confirms a ransomware attack on its IT systems: four sentences, no scope given",
+      "claim": "SEBI LODR Regulation 30 exchange filing WOCK/SEC/PIT/2026-27/050 dated 7 Dec 2026 (digitally signed 17:43:31 IST by Rashmi Mamtura, Company Secretary): 'the Company has identified a cybersecurity incident involving a ransomware attack' — response protocols initiated, containment and restoration of affected systems with external cybersecurity experts, business continuity focus. No systems, dates, cause, data-impact statement, record count, ransom demand, attribution or CERT-In report. Reported by Business Standard (15 Dec) and Medical Dialogues (19 Dec 2026); no leak-site listing found on ransomware.live or RansomLook (20 Dec 2026).",
+      "level": "L4",
+      "verdict": "incident confirmed by entity — scope not disclosed; data breach not established",
+      "page": "pages/wockhardt-ransomware.html",
+      "url": "https://breachverify.cashlessconsumer.in/pages/wockhardt-ransomware.html",
+      "watch": "data/wockhardt-ransomware-watch.json",
+      "status": "incident confirmed by entity · scope not disclosed · breach not established",
+      "reviewed": "2026-12-20",
+      "entity_html": "<strong>Wockhardt</strong> — pharmaceutical manufacturer, Mumbai (BSE 532300 · NSE WOCKPHARMA)",
+      "claim_html": "SEBI LODR Regulation 30 exchange filing <code>WOCK/SEC/PIT/2026-27/050</code> (7 Dec 2026): “a cybersecurity incident involving a ransomware attack”; response protocols initiated, containment and restoration with external experts — no systems, dates, data-impact statement or attribution given; no leak-site listing found.",
+      "pill_class": "warn",
+      "pill_text": "L4 confirmed by entity · breach not established",
+      "llms_summary": "the 7 Dec 2026 SEBI LODR Regulation 30 filing WOCK/SEC/PIT/2026-27/050 (digitally signed 17:43:31 IST by Company Secretary Rashmi Mamtura; BSE PDF sha256 f5fb98f0…) — “a cybersecurity incident involving a ransomware attack”; response protocols initiated, containment and restoration of affected systems with external experts, business continuity focus; no systems, dates, cause, data-impact statement, record count, ransom demand, attribution or CERT-in report; no ransomware.live/RansomLook listing on 20 Dec; wockhardt.com HTTP 200 no breach notice; Business Standard (15 Dec) and Medical Dialogues (19 Dec) reporting; incident confirmed by the entity (L4), data breach not established; hourly watcher log."
     },
     {
       "slug": "licindia-medusalocker",
@@ -226,7 +296,12 @@
       "url": "https://breachverify.cashlessconsumer.in/pages/licindia-medusalocker.html",
       "watch": "data/licindia-medusalocker-watch.json",
       "status": "unverified claim · DEMO stub · breach not established",
-      "reviewed": "2026-12-19"
+      "reviewed": "2026-12-19",
+      "entity_html": "<strong>LIC India</strong> — Life Insurance Corporation of India (licindia.com)",
+      "claim_html": "MeduzaLocker (“Bavacai”) leak-site card “Licindia”, re-posted 18 Dec: claimed branch back-office records (FBP purchase orders, GSTR-1 reconciliation, attendance registers, bank statements); the card is a DEMO stub.",
+      "pill_class": "warn",
+      "pill_text": "L1 captured · breach not established",
+      "llms_summary": "the 9 Dec 2026 MeduzaLocker (\"Bavacai\") card \"Licindia\" (licindia.com), re-posted 18 Dec 22:18 UTC as \"banaoah\" — tracker text claims branch back-office records (FBP purchase orders, GSTR-1 reconciliation, attendance registers, day books, creditor lists, bank statements); read over Tor 19 Dec: DEMO stub card \"Data is being prepared for publication.\", not on the 132-card index (116 DEMO), card HTTP 200 / 1,822 B; ransomware.live has \"Licindia\" since 2 Sep 2026 (\"9 emails extracted\"); no LIC/IRDAI/CERT-In statement, no media coverage; L1 captured, breach not established; hourly watcher log."
     }
   ]
 }

@@ -8,9 +8,6 @@
 <meta name="description" content="On 24 Dec 2026 a Telegram channel 'FracturedShop' offered 'ICMR 100K sample Aadhar.xlsx' (9 MB) at $50 per 1M lines, relayed by @TheThreatWire on X; the seller says 'Indian Data is back'. The 100K-row ICMR Aadhaar claim matches the October 2023 listing that Delhi Police investigated; UIDAI said on 24 Dec the claim is false and misleading and its CIDR was not breached. L1 captured; breach not established.">
 <meta name="theme-color" content="#0a0e0a">
 <link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
@@ -309,7 +306,7 @@
     if (s.indexOf("baseline") !== -1) return "baseline";
     return st || "update";
   }
-  fetch(src, { cache: "no-store" })
+  fetch(src)
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (d) {
       if (!d || !Array.isArray(d.entries)) throw new Error("bad log");

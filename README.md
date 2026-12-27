@@ -37,11 +37,15 @@ is the group's own claim — never proof of a breach.
 breachverify/
 ├── index.html                          hub — verifications table, method, scope
 ├── pages/<slug>.html                   one English claim-verification page per claim
-├── data/claims.json                    machine-readable claim index
-├── data/<slug>-watch.json              hourly watcher log (newest entry first)
+├── data/claims.json                    single source of truth for the claim index
+├── data/<slug>-watch.json              hourly watcher log (coalesced ranges + updates)
 ├── templates/verification-page.html    PAGE TEMPLATE — copy, fill {{TOKENS}}
 ├── templates/watcher.json              watcher log template
-├── css/style.css · js/main.js          shared theme (forked from cyber)
+├── scripts/build_surfaces.py           regen index table + JSON-LD, sitemap.xml, llms.txt from claims.json
+├── scripts/validate.py                 consistency gate run in CI
+├── scripts/coalesce_watch.py           collapse no-change probes into "Nothing new found from X to Y"
+├── scripts/scaffold.py                 scaffold a claim page + watch log
+├── css/style.css · js/main.js          shared theme (forked from cyber; system fonts, no external CDN)
 ├── images/                             favicon, og.png
 ├── sitemap.xml · robots.txt · llms.txt · llms-full.txt
 ├── 404.html · CNAME
@@ -54,9 +58,11 @@ Full runbook and placeholder list: **`Skills/breachverify/SKILL.md`** (workspace
 
 1. `pages/<slug>.html` from `templates/verification-page.html` (fill every `{{TOKEN}}`).
 2. `data/<slug>-watch.json` from `templates/watcher.json` (baseline entry, status `baseline`).
-3. One row in the `#claims` table in `index.html`.
-4. One object in `data/claims.json`.
-5. `sitemap.xml` `<url>`, one line in `llms.txt`, a short block in `llms-full.txt`.
+3. One object in `data/claims.json` (including `entity_html`, `claim_html`, `pill_class`,
+   `pill_text`, `llms_summary` — order in `claims[]` is newest-first).
+4. A short hand-written block in `llms-full.txt`.
+5. Run `python3 scripts/build_surfaces.py` (regenerates the `index.html` table + ItemList
+   JSON-LD, `sitemap.xml`, and the `llms.txt` list), then `python3 scripts/validate.py`.
 6. Commit + push to `main`; GitHub Pages deploys; check the live URL.
 
 ## Collapse rule (checks)
@@ -69,7 +75,10 @@ with `"status": "update"`.
 
 ## Deploy & DNS
 
-- GitHub Pages (Actions → `deploy.yml` copies the static tree to `_site`).
+- GitHub Pages (Actions → `deploy.yml` validates, copies the static tree to `_site`,
+  excluding gitignored working state).
+- Push deploys skip commits that touch only `data/*-watch.json`; an hourly scheduled run
+  (`:17` UTC) publishes watcher logs in one deploy.
 - `CNAME` = `breachverify.cashlessconsumer.in`.
 - DNS: at the `cashlessconsumer.in` DNS manager, add
   `breachverify CNAME cashlessconsumer.github.io` (same mechanism as `cyber`).

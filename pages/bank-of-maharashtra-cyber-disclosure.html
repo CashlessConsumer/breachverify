@@ -8,9 +8,6 @@
 <meta name="description" content="On 19 Dec 2026 Bank of Maharashtra filed a SEBI LODR Regulation 30 disclosure with BSE and NSE reporting a cyber security incident — preliminary findings, no material impact on operations expected, detailed assessment underway. The filing (AX1/ISD/STEX/98/2026-27, signed 13:43 IST) gives no nature, systems, timing, customer-data impact or loss; no leak-site listing, CERT-In advisory or customer notice found. Incident confirmed by the entity (L4); a data breach is not established.">
 <meta name="theme-color" content="#0a0e0a">
 <link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
@@ -304,7 +301,7 @@
     if (s.indexOf("baseline") !== -1) return "baseline";
     return st || "update";
   }
-  fetch(src, { cache: "no-store" })
+  fetch(src)
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (d) {
       if (!d || !Array.isArray(d.entries)) throw new Error("bad log");

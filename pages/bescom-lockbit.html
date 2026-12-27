@@ -8,9 +8,6 @@
 <meta name="description" content="On 24 Dec 2026 BESCOM's DSPV/SRTPV solar rooftop application server was encrypted, in what the company's police complaint calls a LockBit 3.0 attack: all files including a MySQL 8.0 database, extensions changed to 'LockBit', a ransom note on the server desktop. The Central CEN Crime police registered an FIR on 25 Dec under IT Act ss.66 and 66(C). The Hindu (17:29 IST), The Bengaluru Live and ETV Bharat Kannada reported the complaint on 26 Dec; bescom.org and srtpv.bescom.org timed out from an Indian vantage that evening. No leak-site listing, no BESCOM statement, no CERT-In advisory; data theft is not established. Level: L5 published reporting (corroborated).">
 <meta name="theme-color" content="#0a0e0a">
 <link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
@@ -305,7 +302,7 @@
     if (s.indexOf("baseline") !== -1) return "baseline";
     return st || "update";
   }
-  fetch(src, { cache: "no-store" })
+  fetch(src)
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (d) {
       if (!d || !Array.isArray(d.entries)) throw new Error("bad log");

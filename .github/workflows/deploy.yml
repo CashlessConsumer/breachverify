@@ -3,9 +3,15 @@ name: Build & Deploy
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'data/*-watch.json'
   pull_request:
     branches: [main]
     types: [opened, synchronize, reopened]
+  schedule:
+    # Hourly deploy for watcher-log commits (pushes touching only data/*-watch.json skip the push trigger)
+    - cron: '17 * * * *'
+  workflow_dispatch:
 
 concurrency:
   group: pages-${{ github.ref_name }}
@@ -19,10 +25,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Validate claims, logs and surfaces
+        run: |
+          python3 scripts/validate.py
+          python3 scripts/build_surfaces.py --check
+
       - name: Prepare site
         run: |
           mkdir -p _site
           cp -r pages css js data images 404.html index.html CNAME robots.txt sitemap.xml llms.txt llms-full.txt _site/
+          rm -f _site/data/feed-sweep-state.json _site/data/intake-state.json
+          test ! -e _site/data/feed-sweep-state.json
+          test ! -e _site/data/intake-state.json
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

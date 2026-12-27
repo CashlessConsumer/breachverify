@@ -8,9 +8,6 @@
 <meta name="description" content="On 7 Dec 2026 Wockhardt Limited (BSE 532300 · NSE WOCKPHARMA) filed a SEBI LODR Regulation 30 disclosure with BSE and NSE: it had identified a ‘cybersecurity incident involving a ransomware attack’ and was containing it with external experts. The filing (WOCK/SEC/PIT/2026-27/050, digitally signed 17:43 IST) gives no systems, no timing, no data-exposure statement and no attribution. No ransomware group has listed Wockhardt on the trackers reviewed (20 Dec 2026). Incident confirmed by the company (L4); a data breach is not established.">
 <meta name="theme-color" content="#0a0e0a">
 <link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/wockhardt-ransomware.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
@@ -308,7 +305,7 @@
     if (s.indexOf("baseline") !== -1) return "baseline";
     return st || "update";
   }
-  fetch(src, { cache: "no-store" })
+  fetch(src)
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (d) {
       if (!d || !Array.isArray(d.entries)) throw new Error("bad log");

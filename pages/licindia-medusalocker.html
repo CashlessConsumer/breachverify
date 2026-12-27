@@ -8,9 +8,6 @@
 <meta name="description" content="On 9 Dec 2026 the MeduzaLocker (“Bavacai”) leak portal listed LIC India (licindia.com), the tracker description claiming branch back-office records. Read over Tor on 19 Dec: the card is a DEMO stub — “Data is being prepared for publication.” — 116 of 132 board cards are stubs, and no LIC, IRDAI or CERT-In statement exists. L1 captured, breach not established.">
 <meta name="theme-color" content="#0a0e0a">
 <link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/licindia-medusalocker.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
@@ -306,7 +303,7 @@
     if (s.indexOf("baseline") !== -1) return "baseline";
     return st || "update";
   }
-  fetch(src, { cache: "no-store" })
+  fetch(src)
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (d) {
       if (!d || !Array.isArray(d.entries)) throw new Error("bad log");

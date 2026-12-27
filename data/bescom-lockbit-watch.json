@@ -2,19 +2,19 @@
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
   "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established",
-  "last_checked_utc": "2026-12-27T03:10:43Z",
-  "last_checked_ist": "2026-12-27 08:40 IST",
+  "last_checked_utc": "2026-12-27T03:56:00Z",
+  "last_checked_ist": "2026-12-27 09:26 IST",
   "entries": [
     {
-      "utc": "2026-12-27T03:10:43Z",
-      "ist": "2026-12-27 08:40 IST",
+      "utc": "2026-12-27T03:56:00Z",
+      "ist": "2026-12-27 09:26 IST",
       "from_utc": "2026-12-26T17:58:04Z",
       "from_ist": "2026-12-26 23:28 IST",
-      "range_utc": "2026-12-26T17:58:04Z – 2026-12-27T03:10:43Z",
-      "range_ist": "2026-12-26 23:28 IST – 2026-12-27 08:40 IST",
-      "checks": 7,
+      "range_utc": "2026-12-26T17:58:04Z – 2026-12-27T03:56:00Z",
+      "range_ist": "2026-12-26 23:28 IST – 2026-12-27 09:26 IST",
+      "checks": 8,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-26 23:28 IST to 2026-12-27 08:40 IST (7 probes). Last probe: Nothing new beyond restatements: ransomware.live searchvictims/BESCOM 404 and RansomLook /api/search/BESCOM 404 (RansomLook LockBit group dump's single 'bescom' byte-match is inside a screenshot blob, not a victim row); bescom.org and srtpv.bescom.org still time out on 443 from ocitwo (control example.com 200); x_search finds no new post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @KarnatakaCops — commentary only (@cmani, @ivyasaa, @QDaysBrief, Abijita Foundation, NDTV Profit) restating The Hindu; CERT-In home/advisories pages carry no BESCOM/LockBit mention; no FIR/complaint copy or BESCOM press release; new 27 Dec restatements of the same complaint — The New Indian Express 02:41 UTC (adds Uma H.M. is GM, Demand Side Management), The420.in 01:51 UTC (says nothing confirms disruption to electricity supply), wire copies via CNBC-TV18/ETV Bharat English/Rediff — no own evidence, no data-theft or ransom demand, no restoration notice."
+      "note": "Nothing new found from 2026-12-26 23:28 IST to 2026-12-27 09:26 IST (8 probes). Last probe: Nothing new: ransomware.live searchvictims/BESCOM 404, RansomLook /api/search/BESCOM 404; bescom.org and srtpv.bescom.org still time out (000) from ocitwo (control example.com 200); no new post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @TheThreatWire beyond the 26 Dec 12:16 UTC post; CERT-In home and advisory pages carry no BESCOM mention; no FIR/complaint copy or BESCOM press release; Google News RSS returns only restatements (The Hindu, The Bengaluru Live, ETV Bharat, Rediff, IANS copies via Social News XYZ/Lokmat/The Hawk/tennews, Business Standard, Deccan Herald, New Indian Express, The420.in, Bangalore Mirror Crime Files roundup 00:45 UTC) — no own evidence, no data-theft or ransom demand, no restoration notice."
     },
     {
       "utc": "2026-12-26T15:36:21Z",

@@ -1,3 +1,4 @@
 # Agent working state — local only, never published or committed
 data/feed-sweep-state.json
 data/intake-state.json
+data/x-threatwire-state.json

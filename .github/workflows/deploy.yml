@@ -34,9 +34,10 @@ jobs:
         run: |
           mkdir -p _site
           cp -r pages css js data images 404.html index.html CNAME robots.txt sitemap.xml llms.txt llms-full.txt _site/
-          rm -f _site/data/feed-sweep-state.json _site/data/intake-state.json
+          rm -f _site/data/feed-sweep-state.json _site/data/intake-state.json _site/data/x-threatwire-state.json
           test ! -e _site/data/feed-sweep-state.json
           test ! -e _site/data/intake-state.json
+          test ! -e _site/data/x-threatwire-state.json
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

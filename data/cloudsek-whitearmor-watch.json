@@ -2,19 +2,19 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-28T10:54:00Z",
-  "last_checked_ist": "2026-12-28 16:24 IST",
+  "last_checked_utc": "2026-12-28T11:57:00Z",
+  "last_checked_ist": "2026-12-28 17:27 IST",
   "entries": [
     {
-      "utc": "2026-12-28T10:54:00Z",
-      "ist": "2026-12-28 16:24 IST",
+      "utc": "2026-12-28T11:57:00Z",
+      "ist": "2026-12-28 17:27 IST",
       "from_utc": "2026-12-28T10:00:00Z",
       "from_ist": "2026-12-28 15:30 IST",
-      "range_utc": "2026-12-28T10:00:00Z – 2026-12-28T10:54:00Z",
-      "range_ist": "2026-12-28 15:30 IST – 2026-12-28 16:24 IST",
-      "checks": 2,
+      "range_utc": "2026-12-28T10:00:00Z – 2026-12-28T11:57:00Z",
+      "range_ist": "2026-12-28 15:30 IST – 2026-12-28 17:27 IST",
+      "checks": 3,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-28 15:30 IST to 2026-12-28 16:24 IST (2 probes). Last probe: Trackers unchanged: ransomware.live searchvictims/cloudsek sha b60f2f44… (byte-identical to the 27 Dec 11:54 capture; data_size “18 GB”); recentvictims (100 rows; window 2026-12-25T04:29Z to 2026-12-28T02:06Z) and RansomLook /api/recent (100 rows; window 2026-12-26 17:07 to 2026-12-28 03:16 UTC) carry no CloudSEK row; RansomLook group/whitearmor 47 posts, newest still LyondellBasell 2026-12-26 22:56:56, CloudSEK row unchanged (link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false, description 1,285 chars sha 7d3a4bbd…), group onion location title “WhiteArmor”, available false; embedded board snapshot (lastscrape 2026-12-28 08:02:56 UTC) byte-identical to the 10:00 capture — CloudSEK card unchanged (3 file(s), no timer, 598 views). Victim page HTTP 200, “Data claimed 18 GB — as stated by the group”; ransomware.live group profile location title “Verification”, available true. Onion unreachable over Tor (9060 and 9150 listening; 4 attempts on / and /post/cracks-in-the-cloud timed out, http=000). whitearmor.cc still not resolving (NXDOMAIN). cloudsek.com 301 → www.cloudsek.com; /blog (213,333 B, sha 11aefb9c…) and /cloudsek-updates (169,990 B, sha ec8401d8…) HTTP 200 byte-identical to the 17 Dec capture, only the 17 Dec “Cracks in the Armor” article; no statement on the claim. News: nothing newer than the 23–27 Dec relays; no report with its own evidence; no CERT-In/PIB advisory."
+      "note": "Nothing new found from 2026-12-28 15:30 IST to 2026-12-28 17:27 IST (3 probes). Last probe: Trackers unchanged: ransomware.live searchvictims/cloudsek sha b60f2f44… (byte-identical to the 27 Dec 11:54 capture; data_size “18 GB”); recentvictims (100 rows; window 2026-12-24T21:04Z to 2026-12-28T02:06Z) and RansomLook /api/recent (100 rows; window 2026-12-26 17:07 to 2026-12-28 12:15 UTC) carry no CloudSEK row; RansomLook group/whitearmor 47 posts, newest still LyondellBasell 2026-12-26 22:56:56, CloudSEK row unchanged (link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false, description 1,285 chars sha 7d3a4bbd…); RansomLook group JSON byte-identical to the 10:00 capture (embedded board snapshot lastscrape 2026-12-28 08:02:56 UTC) and its onion location title “WhiteArmor”, available false; ransomware.live group profile byte-identical, location title “Verification”, available true; victim page HTTP 200 (“Data claimed 18 GB — as stated by the group”, 58,400 B). Onion unreachable over Tor (9060 and 9150 listening; 4 attempts on / and /post/cracks-in-the-cloud timed out, http=000). whitearmor.cc still not resolving (NXDOMAIN). cloudsek.com 301 → www.cloudsek.com; /blog (213,333 B) and /cloudsek-updates (169,990 B) HTTP 200, same size as the 10:00 capture and differing only in page date stamps, only the 17 Dec “Cracks in the Armor” article; no statement on the claim. News: nothing newer than the 23–27 Dec relays (Techalvo 27 Dec, Inc42 25 Dec, aggregator reposts); no report with its own evidence; no CERT-In/PIB advisory."
     },
     {
       "utc": "2026-12-28T09:30:00Z",

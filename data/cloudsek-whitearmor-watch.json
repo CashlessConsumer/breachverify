@@ -2,9 +2,15 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-27T11:54:00Z",
-  "last_checked_ist": "2026-12-27 17:24 IST",
+  "last_checked_utc": "2026-12-28T09:30:00Z",
+  "last_checked_ist": "2026-12-28 15:00 IST",
   "entries": [
+    {
+      "utc": "2026-12-28T09:30:00Z",
+      "ist": "2026-12-28 15:00 IST",
+      "status": "update",
+      "note": "Update: leak host [host-2]:8765 no longer answers from four vantages (sandbox, ocione, ocitwo and Tor SOCKS 9060/9150; curl 28, http=000; 3+2 attempts in the sandbox and one at 09:24 UTC; [host-1] also closed), so no fresh crawl or HEAD sweep was possible — last verified enumeration stays the 26 Dec mirror (167 dirs, 14,964 files, 1,443,627,034 B). Trackers unchanged: ransomware.live searchvictims/cloudsek sha b60f2f44… (byte-identical to the 27 Dec 11:54 capture; data_size “18 GB”), recentvictims (100 rows; window 2026-12-25T14:11Z to 2026-12-28T01:29Z) and RansomLook /api/recent (100 rows; window 2026-12-26 17:07 to 2026-12-28 03:16 UTC) carry no CloudSEK row; RansomLook group 47 posts, newest still LyondellBasell 2026-12-26 22:56:56 (no new post), CloudSEK row unchanged (link /post/cracks-in-the-cloud, magnet null, description sha 7d3a4bbd…), both group locations available false; board snapshot (lastscrape 2026-12-28 08:02:56 UTC) card unchanged (3 file(s), no timer, 598 views — counter only, was 536). Onion unreachable over Tor (9060 and 9150 listening; 4 attempts on / and /post/cracks-in-the-cloud timed out, http=000). whitearmor.cc still not resolving. cloudsek.com /blog (213,333 B, sha 11aefb9c…) and /cloudsek-updates (169,990 B, sha ec8401d8…) HTTP 200, byte-identical to the 17 Dec capture, only the 17 Dec “Cracks in the Armor” article, no statement on the claim. News: nothing after the 23–24 Dec relays (no report with its own evidence); no CERT-In/PIB advisory. Watcher note: the hourly run had not written since 27 Dec 11:54 UTC because its 27 Dec update sat uncommitted in the working tree and `git pull --rebase` refused (exit 128); that update was committed and pushed at 09:33 UTC on 28 Dec, and this check ran manually."
+    },
     {
       "utc": "2026-12-27T11:54:00Z",
       "ist": "2026-12-27 17:24 IST",

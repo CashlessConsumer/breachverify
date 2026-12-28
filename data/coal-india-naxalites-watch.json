@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-28T14:51:00Z",
-  "last_checked_ist": "2026-12-28 20:21 IST",
+  "last_checked_utc": "2026-12-28T15:50:00Z",
+  "last_checked_ist": "2026-12-28 21:20 IST",
   "entries": [
+    {
+      "utc": "2026-12-28T15:50:00Z",
+      "ist": "2026-12-28 21:20 IST",
+      "status": "update",
+      "note": "Update: new Telegram post on @naxalitescyberforce2 — msg 113, 28 Dec 15:43:08 UTC, one image, 9 views: \"Naxalbari's path is the path of India's liberation ... A Call to All Naxals On 31st December Something Big is Going To Happen. Be Ready a Chance for You, A Gift For You, A Help for You. Be Ready for the Gift it will be use Full in your Operations.\" #Naxals #NCF #India #CallFromNaxals — restates the 31 December deadline as a call to all Naxals; no files, samples, file tree or size attached; first post since msg 89 (23 Dec 12:51 UTC) apart from bot-spam lines; preview now 14 messages (ids 49–113), 87,667 B, sha256 70c48f9ed47fd4ca…; sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still 0 message widgets; @Naxalites81, @Naxalmodi and @NaxalitesCyber 404 via fxTwitter, @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC); xforums.st thread ...721043/ 302 to \"One More Step - Browser Check\" interstitial; no ransomware.live \"naxal*\" group (462) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/naxal (all 404 no victims), RansomLook groups 689, no search hit (note: ransomware.live rate-limited the first groups call this run; retried after 65 s → 462); no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim; pacms.coalindia.in still NXDOMAIN at the authoritative coalindia.in nameservers (ns-1088.awsdns-08.org; Google and Cloudflare DoH status 3); coal.gov.in 200; www.coalindia.in 403 to sandbox (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200."
+    },
     {
       "utc": "2026-12-28T14:51:00Z",
       "ist": "2026-12-28 20:21 IST",

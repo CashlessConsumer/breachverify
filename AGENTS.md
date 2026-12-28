@@ -70,6 +70,7 @@ non-India or desk-history items stay on cyber.cashlessconsumer.in.
 
 - **GSTN × MeduzaLocker hourly watcher** (automation `57a8dfed-27f1-437b-8634-574566fc3bbd`): updates `data/gstn-medusalocker-watch.json` hourly, commits/pushes; Telegram only on a real finding.
 - **Daily India Breach Claim Verification** (automation `4b9d621b-8491-4db8-baa4-d750f5820d47`, 08:30 IST, TokenRouter DS4.1 Flash): scans for new India-entity breach claims, scaffolds a baseline page from the template, registers it in `claims.json`, runs `build_surfaces.py` + `validate.py`, pushes, and Telegrams only when it adds a page. State: `data/intake-state.json` (local-only, gitignored).
+- **TheThreatWire × India breach watch** (automation `ecdcf231-d130-40f6-ab37-d1216620ac71`, every 6h at :12, TokenRouter DS4.1 Flash): reads @TheThreatWire's X timeline (`bird user-tweets @TheThreatWire -n 60 --json`), filters India-entity breach claims, dedupes, verifies new ones into baseline pages (max 2/run; ambiguous → candidates). State: `data/x-threatwire-state.json` (local-only, gitignored, not deployed); run log: `CyberOpsec/notes/breachverify-threatwire-log.md`; Telegram only on a new page.
 - **Hourly watchers** (Coal India `02f2323e-…`, CloudSEK `e52079c4-…`, ICMR `0f5b139f-…`, BESCOM `94d25d3f-…`): each appends its log, runs `coalesce_watch.py`, commits and pushes. Watch-only pushes skip the push deploy trigger; the hourly scheduled workflow (`17 * * * *` UTC) publishes them in one deploy. A page-affecting change (update/HTML) pushes and deploys immediately.
 
 ## Structure
@@ -80,7 +81,7 @@ scripts/build_surfaces.py   regenerate index table + JSON-LD, sitemap.xml, llms.
 scripts/validate.py         repo consistency gate (run in CI before deploy)
 scripts/coalesce_watch.py   collapse consecutive no-change watch entries into ranges
 scripts/scaffold.py         scaffold a new claim page + watch log
-data/feed-sweep-state.json · data/intake-state.json   gitignored working state (not deployed)
+data/feed-sweep-state.json · data/intake-state.json · data/x-threatwire-state.json   gitignored working state (not deployed)
 sitemap.xml · robots.txt · llms.txt · llms-full.txt · 404.html · CNAME
 .github/workflows/deploy.yml   validate → copy to _site (minus working state); push deploys unless
                                only data/*-watch.json changed; hourly schedule at :17 UTC deploys watch logs

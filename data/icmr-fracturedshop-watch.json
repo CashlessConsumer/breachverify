@@ -2,19 +2,19 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2026-12-28T01:20:01Z",
-  "last_checked_ist": "2026-12-28 06:50 IST",
+  "last_checked_utc": "2026-12-28T09:22:20Z",
+  "last_checked_ist": "2026-12-28 14:52 IST",
   "entries": [
     {
-      "utc": "2026-12-28T01:20:01Z",
-      "ist": "2026-12-28 06:50 IST",
+      "utc": "2026-12-28T09:22:20Z",
+      "ist": "2026-12-28 14:52 IST",
       "from_utc": "2026-12-25T00:20:00Z",
       "from_ist": "2026-12-25 05:50 IST",
-      "range_utc": "2026-12-25T00:20:00Z – 2026-12-28T01:20:01Z",
-      "range_ist": "2026-12-25 05:50 IST – 2026-12-28 06:50 IST",
-      "checks": 65,
+      "range_utc": "2026-12-25T00:20:00Z – 2026-12-28T09:22:20Z",
+      "range_ist": "2026-12-25 05:50 IST – 2026-12-28 14:52 IST",
+      "checks": 66,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-25 05:50 IST to 2026-12-28 06:50 IST (65 probes). Last probe: x_search since 27 Dec on @UIDAI/@TheThreatWire/@DailyDarkWeb returned nothing on ICMR/Aadhaar/FracturedShop (no new @UIDAI statement); t.me/s/FracturedShop 200 (25,667 B) with only the two 7 Jun 2026 service messages, no posts; icmr.gov.in home 200 (180,958 B), 0 breach/leak/aadhaar/ransom/fracturedshop hits; uidai.gov.in via ocitwo 200 (557,646 B → /en), 0 ICMR/breach/ransom/fractured hits; ransomware.live searchvictims/ICMR unchanged — single 2025-03-17 babuk2 row (data_size null); RansomLook /api/search/ICMR 404; CERT-In advisory list 200 (75,391 B), 0 ICMR/UIDAI/Aadhaar hits; 3 news searches (day) — ICMR cancer-trial and Aadhaar-deadline stories only, nothing on the claim; tehran exchange DailyDarkWeb item unrelated. File not downloaded or viewed."
+      "note": "Nothing new found from 2026-12-25 05:50 IST to 2026-12-28 14:52 IST (66 probes). Last probe: x_search since 27 Dec on @UIDAI/@TheThreatWire/@DailyDarkWeb (two queries) returned nothing on ICMR/Aadhaar/FracturedShop or @resituated; t.me/s/FracturedShop 200 (25,663 B) with only the two 7 Jun 2026 service messages, no posts; icmr.gov.in home 200 (180,964 B), 0 breach/leak/aadhaar/ransom/fracturedshop hits; uidai.gov.in via ocitwo 200 (557,646 B → /en), 0 ICMR/breach/ransom/fracturedshop hits (3 'leak' hits are 'Aadhaar helps plug leakages' card copy); ransomware.live searchvictims/ICMR unchanged — single 2025-03-17 babuk2 row (data_size null); RansomLook /api/search/ICMR 404; CERT-In advisory list 200 (75,391 B), 0 ICMR/UIDAI/Aadhaar hits; 3 news searches (day) — ICMR cancer-trial, KFD vaccine and Aadhaar-deadline stories only, nothing on the claim. File not downloaded or viewed."
     },
     {
       "utc": "2026-12-24T23:30:00Z",

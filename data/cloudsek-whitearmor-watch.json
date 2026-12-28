@@ -2,19 +2,25 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-27T00:07:00Z",
-  "last_checked_ist": "2026-12-27 05:37 IST",
+  "last_checked_utc": "2026-12-27T11:54:00Z",
+  "last_checked_ist": "2026-12-27 17:24 IST",
   "entries": [
     {
-      "utc": "2026-12-27T00:07:00Z",
-      "ist": "2026-12-27 05:37 IST",
+      "utc": "2026-12-27T11:54:00Z",
+      "ist": "2026-12-27 17:24 IST",
+      "status": "update",
+      "note": "Update: ransomware.live searchvictims/cloudsek now carries data_size “18 GB” (was null at the 10:05 UTC check; sha b60f2f44… — this is the only field that changed; description 1,285 chars sha 7d3a4bbd…, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, country blank, ransom null, no magnet, same screenshot), and the victim page (HTTP 200) now renders “Data claimed: 18 GB — as stated by the group”. recentvictims (100 rows; window 2026-12-24T01:39Z to 2026-12-27T04:56Z) does not carry the row; RansomLook /api/recent (100 rows; window 2026-12-26 14:18 to 2026-12-27 11:34 UTC; row absent) and the ransomlook group page list the CloudSEK row unchanged (discovered 2026-12-22 21:21:03Z, link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false, description sha 7d3a4bbd…), the group board snapshot (lastscrape 2026-12-27 10:02:12 UTC, location title “WhiteArmor”, available true) shows the CloudSEK card unchanged (12/22/2026 07:41 PM, “3 file(s)”, 536 views, no timer). Onion unreachable over Tor this run (9060 and 9150 listening; 4 GET attempts on index / and /post/cracks-in-the-cloud across both ports timed out, curl 28). whitearmor.cc still does not resolve (NXDOMAIN). cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”) and no statement on this claim. No new report with its own evidence: hits are relays only (Techalvo, shattered.io, TMC Insight, ThreatCluster, Nation Press, DeXpose, mallory.ai, theartofservice, DailyDarkWeb and jark after dark, Instagram reels) and social posts quoting the BreachVerify 26 Dec measurement, all repeating the unverified caveat; no CERT-In/PIB advisory."
+    },
+    {
+      "utc": "2026-12-27T10:05:00Z",
+      "ist": "2026-12-27 15:35 IST",
       "from_utc": "2026-12-26T02:54:00Z",
       "from_ist": "2026-12-26 08:24 IST",
-      "range_utc": "2026-12-26T02:54:00Z – 2026-12-27T00:07:00Z",
-      "range_ist": "2026-12-26 08:24 IST – 2026-12-27 05:37 IST",
-      "checks": 12,
+      "range_utc": "2026-12-26T02:54:00Z – 2026-12-27T10:05:00Z",
+      "range_ist": "2026-12-26 08:24 IST – 2026-12-27 15:35 IST",
+      "checks": 13,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-26 08:24 IST to 2026-12-27 05:37 IST (12 probes). Last probe: Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-12-23T18:34Z to 2026-12-26T18:44Z) does not carry the row, searchvictims/cloudsek byte-identical to baseline (sha 273d188b…; “Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; description 1,285 chars sha 7d3a4bbd…; victim page HTTP 200); RansomLook /api/recent (100 rows; window 2026-12-26 14:17 to 2026-12-26 23:23 UTC; row absent); /api/group/whitearmor lists 47 posts with the CloudSEK row unchanged (discovered 2026-12-22 21:21:03Z, link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false) and the group onion location “Verification” now flagged available false (lastscrape 2026-12-26 21:55:55 UTC, was true at 22:54). Onion unreachable over Tor this run (9060 and 9150 listening; 4 GET attempts on index / and /post/cracks-in-the-cloud across both ports timed out, 000, plus 2 retries on 9060 for the post; post content not observable). whitearmor.cc still does not resolve (NXDOMAIN). cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200, both pages byte-identical to the 26 Dec captures, carrying only the 17 Dec WhiteArmor research article (“Cracks in the Armor”) and no statement on this claim. No new report with its own evidence: hits are the 23–25 Dec IANS/Inc42 copy (ET Now, New Kerala, Nation Press, ThreatCluster, TMC Insight, theartofservice, shattered.io roundup), the mallory.ai aggregator, jark after dark and DailyDarkWeb/Ransom_DB relays and cve.now’s source roundup, all repeating the unverified caveat; the CEO’s 23 Dec LinkedIn statement already captured; no CERT-In/PIB advisory."
+      "note": "Nothing new found from 2026-12-26 08:24 IST to 2026-12-27 15:35 IST (13 probes). Last probe: Trackers unchanged: ransomware.live recentvictims (100 rows; window 2026-12-24T01:39Z to 2026-12-27T04:56Z) does not carry the row, searchvictims/cloudsek byte-identical to baseline (sha 273d188b…; “Cracks in the Cloud....”, Whitearmor, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, data_size null, country blank, ransom null, no magnet, same screenshot; description 1,285 chars sha 7d3a4bbd…; victim page HTTP 200); RansomLook /api/recent (100 rows; window 2026-12-26 14:17 to 2026-12-26 23:23 UTC; row absent); /api/group/whitearmor lists 47 posts with the CloudSEK row unchanged (discovered 2026-12-22 21:21:03Z, link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false, description sha 7d3a4bbd…), the group onion location title now reads “WhiteArmor” (was “Verification”), available false, lastscrape 2026-12-27 01:05:21 UTC (whitearmor.cc location also available false). Onion unreachable over Tor this run (9060 and 9150 listening; 4 GET attempts on index / and /post/cracks-in-the-cloud across both ports timed out, curl 28, plus 2 retries per path on 9060; post content not observable). whitearmor.cc still does not resolve (NXDOMAIN). cloudsek.com (301 → www.cloudsek.com), /blog and /cloudsek-updates HTTP 200 with only the 17 Dec WhiteArmor research article (“Cracks in the Armor”; still the top blog post) and no statement on this claim. No new report with its own evidence: hits are the 23–25 Dec IANS/Inc42 copy (ET Now, Nation Press, TMC Insight, ThreatCluster, shattered.io, theartofservice, cve.now), the mallory.ai aggregator, DeXpose, jark after dark and DailyDarkWeb/Ransom_DB relays, plus two new social relays (a YouTube Short and an Instagram reel) repeating the unverified claim; the CEO’s 23 Dec LinkedIn statement already captured; no CERT-In/PIB advisory."
     },
     {
       "utc": "2026-12-26T00:54:00Z",

@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="breachverify.cashlessconsumer.in — India breach-claim verification by CashlessConsumer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@logic">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "CloudSEK on the WhiteArmor leak site: the files are real, the 18 GB is not", "description": "WhiteArmor's 22 Dec 2026 post naming CloudSEK (cloudsek.com) claimed 18 GB of internal data and showed nothing. On 26 December its link answered with a plain directory listing: 14,964 files, 1,443,627,034 bytes — 1.44 GB, 12.5x less than claimed. We mirrored 14,844 files (193 MB) and read them. The corpus is CloudSEK operational data: 3,404 alert configs across 312 named client organisations, 4 ServiceNow tenants reporting 76.7M rows, 148 integration tokens in a 100-org slice, 4,860 academy learner rows and two notification ledgers (972,311 and 178,597 records). The categories match the claim; the 18 GB figure and the HubSpot/Salesforce claim do not. Token liveness not tested; CloudSEK has not confirmed. L3 sample-verified: the client exposure is real, the claimed size is not.", "url": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "2026-12-23", "dateModified": "2026-12-26"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "CloudSEK on the WhiteArmor leak site: the files are real, the 18 GB is not", "description": "WhiteArmor's 22 Dec 2026 post naming CloudSEK (cloudsek.com) claimed 18 GB of internal data and showed nothing. On 26 December its link answered with a plain directory listing: 14,964 files, 1,443,627,034 bytes — 1.44 GB, 12.5x less than claimed. We mirrored 14,844 files (193 MB) and read them. The corpus is CloudSEK operational data: 3,404 alert configs across 312 named client organisations, 4 ServiceNow tenants reporting 76.7M rows, 148 integration tokens in a 100-org slice, 4,860 academy learner rows and two notification ledgers (972,311 and 178,597 records). The categories match the claim; the 18 GB figure and the HubSpot/Salesforce claim do not. Token liveness not tested; CloudSEK has not confirmed. L3 sample-verified: the client exposure is real, the claimed size is not.", "url": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "2026-12-23", "dateModified": "2026-12-27"}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -286,7 +286,7 @@
             <tr><td>Victim name on the board</td><td>“Cracks in the Cloud....” (post title) · CloudSEK · cloudsek.com</td></tr>
             <tr><td>Claim text</td><td>“We hold CloudSEK’s full internal stack: 143 mapped internal services with env vars and credentials, their AWS infrastructure configs (EKS, RDS, EC2), 4,860 academy learner records with 1,797 emails, a leaked MongoDB Atlas admin connection with bcrypt hashes and OTPs, HubSpot and Salesforce data, internal docs via a Gotenberg auth bypass, and their support and incident operations. 18GB.”</td></tr>
             <tr><td>Date claimed / first seen</td><td>22 Dec 2026 19:41 UTC (card timestamp; ransomware.live attackdate matches). cti.fyi intercept 20:07:59 UTC; RansomLook 21:21:03 UTC; Breachsense reports 21 Dec 2026 (conflicts with the card; not used).</td></tr>
-            <tr><td>Ransom demand / data size / domain</td><td>Ransom demand: none published. Data size: 18 GB, prose only. Domain: blank on ransomware.live; cti.fyi records cloudsek.com. Deadline: none.</td></tr>
+            <tr><td>Ransom demand / data size / domain</td><td>Ransom demand: none published. Data size: 18 GB, claimed in the post text and on the link label; ransomware.live’s <code>data_size</code> field was blank through the 10:05 UTC check on 27 Dec and has carried “18 GB” from the 11:54 UTC check (the tracker repeats the group’s figure). Domain: blank on ransomware.live; cti.fyi records cloudsek.com. Deadline: none.</td></tr>
             <tr><td>Publication state</td><td>Public post, read at source on the onion 23 Dec 15:54 UTC (read again at 21:54 UTC, 332 views). 3 attachments: <code>cloudsek.png</code> (15,556 B) and <code>cloudsek2.png</code> (11,938 B) — chat screenshots, opened by the operator at 16:19 UTC — and link “CloudSEK” → <code>[host-1]</code> (no response from here). Not locked, no release timer, not marked released; 264 views at 15:54 UTC, 275 at 16:18 UTC. No file tree, archive size, hash or sample of CloudSEK data observed. On 24 Dec 00:02 UTC the board briefly moved behind a password gate: the index, post and public API all redirected (HTTP 303) to a <code>/login</code> page titled “VX UNDERGROUND — file repository · private archive” (no credential attempted). By 02:57 UTC the standard WhiteArmor board was back — index and post pages byte-identical to the 15:54 UTC capture, post metadata unchanged (same 3 attachments, no timer, not locked, not released), 344 views. On 26 Dec 00:54 UTC the post page and post JSON were unchanged in text (476 views; release_at null, locked false, released false) but the link attachment “CloudSEK” now points at <code>[host-2]</code> with a size label “18GB” (it was <code>[host-1]</code> with no size through 25 Dec 21:54 UTC; that host never answered), and the board index moved behind a human-verification captcha: <code>/</code> → HTTP 302 to <code>/verify?next=/</code> (HTTP 200, 6,079 B, “Human verification”), <code>/api/publications</code> HTTP 403 <code>{"error":"Captcha required"}</code> (not solved, no form submitted). By 26 Dec the link host itself was up: <code>[host-2]</code> served a plain directory listing of 14,964 files, 1.44 GB measured, which we then read — see <a href="#corpus">What the files actually contain</a>.</td></tr>
           </tbody>
         </table>
@@ -328,6 +328,13 @@
       instead of the ~31 KB listing. No file tree, file name, hash, deadline, price or sample
       appeared on the post itself. A size label on a link the group itself hosts is the group’s own
       number; it is not an archive size we can check.</p>
+      <p><strong>27 Dec 11:54 UTC.</strong> The ransomware.live <code>searchvictims/cloudsek</code> record
+      changed in one field: <code>data_size</code> now reads “18 GB” (null at the 10:05 UTC check;
+      the title, description, attack date 2026-12-22 19:41 UTC, discovery 21:15:47 UTC, blank country,
+      null ransom, no magnet and the screenshot URL are unchanged). The victim page renders a block
+      “Data claimed 18 GB — as stated by the group”. The tracker is repeating the group’s number;
+      it adds no files, size or sample. On the same check the RansomLook row and the group board card
+      were unchanged (3 file(s), no timer), and the onion did not answer over Tor on either port.</p>
       <p><strong>What the two PNGs contain.</strong> Both are dark-themed chat screenshots, 3
       message bubbles in all, with no visible sender, handle, timestamp or phone chrome:
       <code>cloudsek.png</code> (423×165 px) — “Well then please go ahead, your parents will go to
@@ -484,9 +491,9 @@
             </tr>
             <tr>
               <td>“18GB”</td>
-              <td>WhiteArmor, post text and link label</td>
+              <td>WhiteArmor, post text and link label; since 27 Dec also the ransomware.live <code>data_size</code> field (a relay of the claim)</td>
               <td><strong>Contradicted</strong></td>
-              <td>The listing measures 1.44 GB (1.34 GiB) — a 12.5× gap. A second host, compression or an inflated number could explain it; the group has said nothing. The label was added to the link, and a label is not an archive.</td>
+              <td>The listing measures 1.44 GB (1.34 GiB) — a 12.5× gap. A second host, compression or an inflated number could explain it; the group has said nothing. The label was added to the link, and a label is not an archive. Since 27 Dec the tracker repeats the group’s figure in its <code>data_size</code> field; that is a relay, not a measurement.</td>
             </tr>
             <tr>
               <td>143 internal services with env vars and credentials</td>
@@ -657,7 +664,7 @@
       <code>cashlessconsumer.zo.space</code> (owner sign-in).</p>
       <ul>
         <li>Claim relays: <a href="https://x.com/CTI__Updates/status/2135486532119069015" rel="noopener">@CTI__Updates, 22 Dec 2026 21:23:59 UTC</a> · <a href="https://x.com/Ransom_DB/status/2135491770276356241" rel="noopener">@Ransom_DB, 22 Dec 2026 21:44:48 UTC</a></li>
-        <li>ransomware.live: <a href="https://www.ransomware.live/id/Q3JhY2tzIGluIHRoZSBDbG91ZC4uLi5AV2hpdGVhcm1vcg==" rel="noopener">victim page “Cracks in the Cloud....” @ Whitearmor</a> · API <code>v2/recentvictims</code> (row archived)</li>
+        <li>ransomware.live: <a href="https://www.ransomware.live/id/Q3JhY2tzIGluIHRoZSBDbG91ZC4uLi5AV2hpdGVhcm1vcg==" rel="noopener">victim page “Cracks in the Cloud....” @ Whitearmor</a> · API <code>v2/recentvictims</code> (row archived) · 27 Dec 11:54 UTC: API <code>v2/searchvictims/cloudsek</code> <code>data_size</code> null → “18 GB”, victim page 58,588 B, sha256 <code>de47f7d5…</code> (both archived)</li>
         <li>RansomLook: <a href="https://www.ransomlook.io/group/whitearmor" rel="noopener">group whitearmor</a> · API <code>api/recent</code> (row archived: post <code>/post/cracks-in-the-cloud</code>, discovered 2026-12-22 21:21:03 UTC)</li>
         <li>cti.fyi: <a href="https://cti.fyi/victims/cracks-in-the-cloud.html" rel="noopener">“Cracks in the Cloud....”</a> (intercept 2026-12-22 20:07:59 UTC) · <a href="https://cti.fyi/victims/response-regarding-the-recent-cloudsek-article.html" rel="noopener">the group’s 18 Dec post</a></li>
         <li>Breachsense aggregator page repeats the claim (no evidence; its date, 21 Dec, differs from the card): <a href="https://www.breachsense.com/breaches/cloudsek-data-breach/" rel="noopener">breachsense.com</a></li>
@@ -684,7 +691,7 @@
       <a href="https://x.com/logic" target="_blank" rel="noopener">@logic</a>
       <a href="../index.html#method">Method &amp; Ethics</a>
     </div>
-    <span class="f-note">Claim verification · No PII published · Leaked files handled offline, never executed, no credential used · Human-supervised agentic work · Reviewed 2026-12-26</span>
+    <span class="f-note">Claim verification · No PII published · Leaked files handled offline, never executed, no credential used · Human-supervised agentic work · Reviewed 2026-12-27</span>
     <span class="f-note f-privacy">Analytics: cookieless, aggregate-only page counts via self-hosted GoatCounter — no cookies, no stored IP addresses or user agents; country, referrer and page path are kept only as totals.</span>
   </div>
 </footer>

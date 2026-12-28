@@ -2,19 +2,19 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2026-12-27T22:22:20Z",
-  "last_checked_ist": "2026-12-28 03:52 IST",
+  "last_checked_utc": "2026-12-28T00:21:36Z",
+  "last_checked_ist": "2026-12-28 05:51 IST",
   "entries": [
     {
-      "utc": "2026-12-27T22:22:20Z",
-      "ist": "2026-12-28 03:52 IST",
+      "utc": "2026-12-28T00:21:36Z",
+      "ist": "2026-12-28 05:51 IST",
       "from_utc": "2026-12-25T00:20:00Z",
       "from_ist": "2026-12-25 05:50 IST",
-      "range_utc": "2026-12-25T00:20:00Z – 2026-12-27T22:22:20Z",
-      "range_ist": "2026-12-25 05:50 IST – 2026-12-28 03:52 IST",
-      "checks": 63,
+      "range_utc": "2026-12-25T00:20:00Z – 2026-12-28T00:21:36Z",
+      "range_ist": "2026-12-25 05:50 IST – 2026-12-28 05:51 IST",
+      "checks": 64,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-25 05:50 IST to 2026-12-28 03:52 IST (63 probes). Last probe: x_search (since 24 Dec) on @UIDAI/@TheThreatWire/@DailyDarkWeb shows nothing newer than the recorded 24 Dec items — @UIDAI posting Aadhaar Seva Kendra Mysore, address-update FAQ, MBU at ages 5 and 15, Global ID-Tech Summit 2027; @TheThreatWire and @DailyDarkWeb nothing new on ICMR/FracturedShop; t.me/s/FracturedShop 200 (25,667 B), still only the two 7 Jun 2026 service messages (created, renamed), 7 subscribers, no posts; icmr.gov.in home 200 (180,958 B) and /press-releases 200 (118,046 B), 0 breach/leak/Aadhaar/ransom/press hits; uidai.gov.in 307→/hi 200 via ocitwo (557,646 B) and /en/media 200 (305,932 B), 0 ICMR/breach/ransom hits; ransomware.live searchvictims/ICMR unchanged — single 2025-03-17 babuk2 row (data_size null); RansomLook /api/search/ICMR 404; CERT-In advisory page via ocitwo 200 (75,391 B; nav shell only), 0 ICMR/Aadhaar/UIDAI hits; news (day) for 'ICMR Aadhaar data leak' / 'FracturedShop Telegram data sale' / 'ICMR Aadhaar 100K sample Aadhar xlsx' returned nothing relevant; no trackers, no newsroom report with own evidence, no statement from ICMR/UIDAI/MeitY/Health Ministry. File not downloaded or viewed."
+      "note": "Nothing new found from 2026-12-25 05:50 IST to 2026-12-28 05:51 IST (64 probes). Last probe: x_search since 24 Dec on @UIDAI/@TheThreatWire/@DailyDarkWeb shows nothing newer than the recorded 24 Dec items — @DailyDarkWeb 27–28 Dec posts are PepsiCo, pvpiq.pl, INDmoney, Finary, UNAM (no ICMR/FracturedShop), no new @UIDAI statement; t.me/s/FracturedShop 200 (25,665 B), still only the two 7 Jun 2026 service messages (created, renamed), no posts; icmr.gov.in home 200 (180,958 B), 0 breach/leak/Aadhaar/ransom hits; uidai.gov.in via ocitwo 200 (557,646 B → /hi), 0 ICMR/breach/ransom/fractured hits; ransomware.live searchvictims/ICMR unchanged — single 2025-03-17 babuk2 row (data_size null); RansomLook /api/search/ICMR 404; CERT-In advisory list via ocitwo 200 (75,391 B), 0 ICMR/Aadhaar/UIDAI hits; news (day) for 'ICMR Aadhaar data leak' / 'FracturedShop Telegram data sale ICMR Aadhaar' / 'ICMR Aadhaar 100K sample data' returned nothing relevant; no trackers, no newsroom report with own evidence, no new statement. File not downloaded or viewed."
     },
     {
       "utc": "2026-12-24T23:30:00Z",

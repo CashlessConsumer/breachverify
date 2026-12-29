@@ -2,19 +2,19 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-29T01:50:00Z",
-  "last_checked_ist": "2026-12-29 07:20 IST",
+  "last_checked_utc": "2026-12-29T03:50:00Z",
+  "last_checked_ist": "2026-12-29 09:20 IST",
   "entries": [
     {
-      "utc": "2026-12-29T01:50:00Z",
-      "ist": "2026-12-29 07:20 IST",
+      "utc": "2026-12-29T03:50:00Z",
+      "ist": "2026-12-29 09:20 IST",
       "from_utc": "2026-12-28T16:50:00Z",
       "from_ist": "2026-12-28 22:20 IST",
-      "range_utc": "2026-12-28T16:50:00Z – 2026-12-29T01:50:00Z",
-      "range_ist": "2026-12-28 22:20 IST – 2026-12-29 07:20 IST",
-      "checks": 9,
+      "range_utc": "2026-12-28T16:50:00Z – 2026-12-29T03:50:00Z",
+      "range_ist": "2026-12-28 22:20 IST – 2026-12-29 09:20 IST",
+      "checks": 10,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-28 22:20 IST to 2026-12-29 07:20 IST (9 probes). Last probe: Telegram @naxalitescyberforce2 public preview 15 messages (ids 50–115), max id 115 (28 Dec 23:51:03 UTC bot-spam line from @core_protect_bot) — claim posts unchanged: latest claim post still msg 113 (28 Dec 15:43 UTC \"A Call to All Naxals\" 31 December countdown, already alerted) and msg 89 (23 Dec 12:51 UTC \"31 December, We Publish\"); preview 91,973 B sha256 d904bddc59de1540…; sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still 0 message widgets (control @durov 20 widgets, max id 584); @Naxalites81, @Naxalmodi and @NaxalitesCyber all 404 via fxTwitter, @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC); xforums.st thread ...721043/ 302 (browser-check interstitial), content not read; no ransomware.live \"naxal*\" group (463) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/naxal/eastern coalfields/western coalfields (all 404 no victims), RansomLook groups 691, no search hit for coalfields/naxalites/coal india/coalindia/naxal; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim (news search returns company knowledge-cards and unrelated items only); pacms.coalindia.in still NXDOMAIN (Google and Cloudflare DoH status 3); coal.gov.in 200; www.coalindia.in 403 to sandbox (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200."
+      "note": "Nothing new found from 2026-12-28 22:20 IST to 2026-12-29 09:20 IST (10 probes). Last probe: Telegram @naxalitescyberforce2 public preview 15 messages (ids 50–115), max id 115 (28 Dec 23:51:03 UTC bot-spam line from @core_protect_bot) — claim posts unchanged: latest claim post still msg 113 (28 Dec 15:43 UTC \"A Call to All Naxals\" 31 December countdown, already alerted) and msg 89 (23 Dec 12:51 UTC \"31 December, We Publish\"); sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still 0 message widgets (control @durov 20 widgets); @Naxalites81, @Naxalmodi and @NaxalitesCyber all 404 via fxTwitter, @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC); xforums.st thread ...721043/ 302 (browser-check interstitial), content not read; no ransomware.live \"naxal*\" group (463) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/naxal/eastern coalfields/western coalfields (all 404 no victims), RansomLook groups 691, no search hit for coalfields/naxalites/coal india/coalindia/naxal; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim (news search returns company knowledge-cards and unrelated items only; X search since 27 Dec returns no Coal India/Naxalites cyber post); pacms.coalindia.in still NXDOMAIN (Google and Cloudflare DoH status 3); coal.gov.in 200; www.coalindia.in now HTTP 200 — first response since baseline, serves the normal Coal India homepage (124,370 B, no cyber/breach notice; was 403 to sandbox on all prior runs); www.nclcil.in 403 (baseline); breachverify page 200."
     },
     {
       "utc": "2026-12-28T15:50:00Z",

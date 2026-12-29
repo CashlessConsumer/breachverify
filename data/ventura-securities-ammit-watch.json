@@ -1,0 +1,15 @@
+{
+  "claim": "Ventura Securities Limited × Ammit leak-site claim (19.5 GB: client KYC, PAN/Aadhaar IDs, trading history, employee salary/bank details, SEBI compliance records, source code; deadline 2027-01-02 02:00 UTC)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/ventura-securities-ammit.html",
+  "status": "unverified claim · leak page behind captcha · no sample · breach not established",
+  "last_checked_utc": "2026-12-29T18:57:00Z",
+  "last_checked_ist": "2026-12-30 00:27 IST",
+  "entries": [
+    {
+      "utc": "2026-12-29T18:57:00Z",
+      "ist": "2026-12-30 00:27 IST",
+      "status": "baseline",
+      "note": "Baseline from desk verification 29 Dec 2026: Ammit index (RansomLook crawl 18:00 UTC) lists “Ventura Securities Limited” with countdown to 2027-01-02 02:00 UTC; /leak/6c21eab3-… GET over Tor 18:57 UTC = HTTP 200, 5,600 B captcha gate (not solved); ransomware.live discovered 27 Dec 11:17 UTC (19.5 GB, deadline 2027-01-02 02:00 UTC); RansomLook post 25 Dec 21:19 UTC; Breach House India “Pending” 27 Dec; venturasecurities.com HTTP 403 to our GET; no Ventura statement, SEBI/exchange filing or CERT-In advisory found."
+    }
+  ]
+}

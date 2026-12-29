@@ -1,0 +1,15 @@
+{
+  "claim": "Aster DM Healthcare × Redwire leak-site claim (7,330,671 records on 825,360 patients claimed from UAE hospital facilities; leak date 2026-12-24)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/aster-dm-redwire.html",
+  "status": "unverified claim · leak-site card read · no sample verified · breach not established",
+  "last_checked_utc": "2026-12-29T18:57:00Z",
+  "last_checked_ist": "2026-12-30 00:27 IST",
+  "entries": [
+    {
+      "utc": "2026-12-29T18:57:00Z",
+      "ist": "2026-12-30 00:27 IST",
+      "status": "baseline",
+      "note": "Baseline from desk verification 29 Dec 2026: Redwire published page read over Tor 18:57 UTC (HTTP 200, 17,754 B, sha256 2f5f5985…) — article “Aster DM Healthcare” with leak date 2026-12-24, 305 MB compressed / 6.1 GB uncompressed, 7,330,671 records on 825,360 patients from “their UAE facilities”, gofile.io link not opened; ransomware.live countryvictims/IN row discovered 22 Dec 21:36 UTC; RansomLook post 25 Dec 01:19 UTC; asterdmhealthcare.com HTTP 200 no notice; no statement by Aster or UAE authorities found; Aster DM Healthcare Ltd sold the GCC business (incl. UAE hospitals, Medcare) on 3 Apr 2024."
+    }
+  ]
+}

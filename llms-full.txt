@@ -12,6 +12,42 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## Aster DM Healthcare × Redwire leak-site claim — https://breachverify.cashlessconsumer.in/pages/aster-dm-redwire.html
+
+22 Dec 2026 21:36 UTC: ransomware.live recorded a Redwire leak-site card "Aster DM Healthcare"
+(asterdmhealthcare.com) claiming 7,330,671 patient records for 825,360 unique patients — 305 MB
+compressed, 6.1 GB uncompressed — from "the hospital information systems across their UAE
+facilities", with names, dates of birth, nationalities, mobile numbers, emails, home addresses,
+Emirates ID references and clinical data (labs, vitals, diagnoses, prescriptions, vaccinations,
+progress notes, billing). We read the Redwire published page over Tor on 29 Dec 2026 18:57 UTC
+(HTTP 200, 17,754 B, sha256 2f5f5985…): the article carries leak date 2026-12-24 and one gofile.io
+download link (not opened; no sample viewed); the same page carries a separate "Medcare" card
+(Aster's Dubai/Sharjah brand, 125 GB). RansomLook post 25 Dec 01:19 UTC; Breach House entry moved
+pending to leaked 25-26 Dec (darkeye.io); 4Tify lists it among eleven Redwire entries marked
+published. The card names an India-registered brand, but Aster DM Healthcare Ltd (BSE 540975,
+NSE ASTERDM, Bengaluru) completed the sale of its GCC business — the UAE hospitals, Aster DM
+Healthcare FZC and the Medcare brand — to a Fajr Capital-led consortium (65%; Moopen family 35%)
+on 3 April 2024, so the UAE systems described sit with the separated GCC company. asterdmhealthcare.com
+answered HTTP 200 with no breach notice; no statement from Aster (India or GCC) or UAE authorities,
+no CERT-In advisory, no newsroom report with independent evidence found. Level: L1 captured — card
+read, no sample verified, breach not established. Watcher log: data/aster-dm-redwire-watch.json.
+
+## Ventura Securities Limited × Ammit leak-site claim — https://breachverify.cashlessconsumer.in/pages/ventura-securities-ammit.html
+
+27 Dec 2026 11:17 UTC: ransomware.live discovered an Ammit leak-site listing "Ventura Securities
+Limited" (www.venturasecurities.com) claiming 19.5 GB — "We own their network. Trading platform,
+databases, file servers, everything. Client KYC documents, signed contract notes, PAN cards,
+Aadhaar IDs, trading history. Employee salaries, bank details. SEBI compliance records,
+accounting, bank transfers, source code. All backups wiped. Nothing left to restore." RansomLook
+post 25 Dec 2026 21:19 UTC; deadline 2 Jan 2027 02:00 UTC. RansomLook's crawl of the Ammit index
+(29 Dec 18:00 UTC) lists Ventura with a countdown to 2027-01-02 02:00 UTC plus "Workmate + ITVis"
+and two masked rows. /leak/6c21eab3-6706-48ed-be31-6a2553f6b975 GET over Tor 29 Dec 18:57 UTC =
+HTTP 200, 5,600 B captcha gate ("Enter the code from the image"), not solved; no file list, count,
+sample or hash seen. venturasecurities.com returned HTTP 403 to our GET (bot filtering). Breach
+House India "Pending" 27 Dec. No Ventura statement, SEBI/BSE/NSE filing, CERT-In advisory or
+newsroom report with its own evidence found; Ammit is an emerging group with one tracked victim.
+Level: L1 captured — breach not established. Watcher log: data/ventura-securities-ammit-watch.json.
+
 ## BESCOM × LockBit 3.0 ransomware — https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html
 
 26 Dec 2026: @TheThreatWire (X, status 2136798423294865846, 12:16 UTC) posted "Bangalore

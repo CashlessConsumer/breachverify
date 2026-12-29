@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<!--
+  breachverify.cashlessconsumer.in — verification page template
+  -------------------------------------------------------------
+  Verification page (generated from templates/verification-page.html; tokens filled).
+  Author it with pages/-relative links (../css, ../js, ../data), as below.
+  The hourly watcher log is a <details> block, closed by default. Its script opens it
+  automatically ONLY when the watch JSON contains an entry whose status is not
+  "no change" and not "baseline". Keep that behaviour: no findings -> collapsed.
+  Registration checklist (also in Skills/breachverify/SKILL.md):
+   1. pages/<slug>.html (this template, filled)
+   2. data/<slug>-watch.json (templates/watcher.json copied; page field = canonical URL)
+   3. index.html: add one row in #claims table
+   4. data/claims.json: add the claim object
+   5. sitemap.xml: add <url>
+   6. llms.txt: add one line under Verifications
+  Never: download victim files beyond a claim sample, publish PII, contact the extortion group,
+  or probe the target. Passive claim review only. See https://cyber.cashlessconsumer.in/about.html
+-->
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="CashlessConsumer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ventura Securities: Ammit leak-site claim of 19.5 GB — client KYC, PAN and Aadhaar data alleged | BreachVerify · CashlessConsumer</title>
+<meta name="description" content="On 27 Dec 2026 the emerging Ammit extortion group listed Ventura Securities Limited (venturasecurities.com), claiming 19.5 GB including client KYC documents, signed contract notes, PAN cards, Aadhaar IDs, trading history, employee salaries and bank details, SEBI compliance records, accounting, bank transfers and source code, and 'all backups wiped'. ransomware.live discovered the listing 27 Dec 11:17 UTC with a publication deadline of 2 Jan 2027 02:00 UTC; RansomLook first recorded the post on 25 Dec 21:19 UTC. The Ammit index (RansomLook crawl, 29 Dec 18:00 UTC) shows the name with a countdown to 2 Jan 02:00 UTC; the leak page itself is a captcha gate we did not solve. venturasecurities.com returned HTTP 403 to our GET; no Ventura statement, SEBI/exchange filing, CERT-In advisory or newsroom report with its own evidence found; no sample seen. Level: L1 captured — breach not established.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/ventura-securities-ammit.html">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CashlessConsumer · BreachVerify">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ventura Securities: Ammit leak-site claim of 19.5 GB — client KYC, PAN and Aadhaar data alleged">
+<meta property="og:description" content="On 27 Dec 2026 the emerging Ammit extortion group listed Ventura Securities Limited (venturasecurities.com), claiming 19.5 GB including client KYC documents, signed contract notes, PAN cards, Aadhaar IDs, trading history, employee salaries and bank details, SEBI compliance records, accounting, bank transfers and source code, and 'all backups wiped'. ransomware.live discovered the listing 27 Dec 11:17 UTC with a publication deadline of 2 Jan 2027 02:00 UTC; RansomLook first recorded the post on 25 Dec 21:19 UTC. The Ammit index (RansomLook crawl, 29 Dec 18:00 UTC) shows the name with a countdown to 2 Jan 02:00 UTC; the leak page itself is a captcha gate we did not solve. venturasecurities.com returned HTTP 403 to our GET; no Ventura statement, SEBI/exchange filing, CERT-In advisory or newsroom report with its own evidence found; no sample seen. Level: L1 captured — breach not established.">
+<meta property="og:url" content="https://breachverify.cashlessconsumer.in/pages/ventura-securities-ammit.html">
+<meta property="og:image" content="https://breachverify.cashlessconsumer.in/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="breachverify.cashlessconsumer.in — India breach-claim verification by CashlessConsumer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@logic">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ventura Securities: Ammit leak-site claim of 19.5 GB — client KYC, PAN and Aadhaar data alleged", "description": "On 27 Dec 2026 the emerging Ammit extortion group listed Ventura Securities Limited (venturasecurities.com), claiming 19.5 GB including client KYC documents, signed contract notes, PAN cards, Aadhaar IDs, trading history, employee salaries and bank details, SEBI compliance records, accounting, bank transfers and source code, and 'all backups wiped'. ransomware.live discovered the listing 27 Dec 11:17 UTC with a publication deadline of 2 Jan 2027 02:00 UTC; RansomLook first recorded the post on 25 Dec 21:19 UTC. The Ammit index (RansomLook crawl, 29 Dec 18:00 UTC) shows the name with a countdown to 2 Jan 02:00 UTC; the leak page itself is a captcha gate we did not solve. venturasecurities.com returned HTTP 403 to our GET; no Ventura statement, SEBI/exchange filing, CERT-In advisory or newsroom report with its own evidence found; no sample seen. Level: L1 captured — breach not established.", "url": "https://breachverify.cashlessconsumer.in/pages/ventura-securities-ammit.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "2026-12-29", "dateModified": "2026-12-29"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">◆</span> breachverify<span class="tld">.cashlessconsumer.in</span></a>
+    <span class="folio" aria-hidden="true">India breach-claim verification · CyberOpsec</span>
+    <nav class="links" id="primary-nav" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#claims">All verifications</a>
+      <a href="../index.html#method">Method</a>
+      <a href="https://cyber.cashlessconsumer.in/" target="_blank" rel="noopener">CyberOpsec ↗</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+  </div>
+</header>
+
+<details class="disclosure">
+  <summary>
+    <div class="inner">
+      <span class="ai-badge">Agentic work</span> We use standard / unablated GLM 5.3 Flash / DeepSeek 4.1 Flash with Zero Data Retention for our work <span class="dblink"><span class="chev" aria-hidden="true">▸</span> what this means</span>
+    </div>
+  </summary>
+  <div class="d-body">
+    <div class="inner">
+      <p>Everything on this site is <b>agentic cyber work</b>: AI agents running on
+      <b>Zo Computer</b> plan the probes, execute read-only scans, analyse the results and
+      draft the findings — using <b>standard / unablated GLM 5.3 Flash and DeepSeek 4.1 Flash</b>, run with <b>Zero Data Retention</b>. A human steers and monitors
+      every stage. No scan runs, no finding is disclosed and no text is published without human
+      review and sign-off.</p>
+      <p>The machine does the legwork at speed and scale; the intent, the ethics and the
+      accountability are human.</p>
+    </div>
+  </div>
+</details>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="inner">
+      <div class="crumb"><a href="../index.html">breachverify</a> / Ventura Securities · Ammit leak-site claim</div>
+      <span class="kicker">🛡️ Claim verification · ransomware / data-extortion leak site (Ammit) · Indian stockbroker · KYC, PAN, Aadhaar data claimed</span>
+      <h1>Ventura Securities: Ammit leak-site claim of 19.5 GB — client KYC, PAN and Aadhaar data alleged</h1>
+      <p class="lede">
+        On 27 December 2026 ransomware.live recorded a new leak-site listing by Ammit naming Ventura Securities Limited, an Indian stockbroking firm (venturasecurities.com): &ldquo;We own their network&rdquo;, client KYC documents, signed contract notes, PAN cards, Aadhaar IDs, trading history, employee salaries and bank details, SEBI compliance records, accounting, bank transfers and source code — 19.5 GB, with a publication deadline of 2 January 2027 02:00 UTC. RansomLook recorded the same post on 25 December 2026 21:19 UTC. The Ammit index shows the Ventura row with a countdown; the leak page itself answers with a captcha screen we did not solve. No Ventura statement, SEBI or exchange filing, or newsroom report with its own evidence was found, and no sample was shown. Level: L1 captured — breach not established.
+      </p>
+      <p class="small" style="color:var(--muted);margin-top:14px">
+        <b>Watcher note:</b> an hourly watcher re-checks the trackers, the leak source and
+        official/media channels. Latest result and full log:
+        <a href="#watch">Watcher log</a>.
+      </p>
+      <div class="stats">
+        <div class="stat-card"><div class="num">27 Dec · 11:17 UTC</div><div class="label">ransomware.live discovery of the Ammit listing “Ventura Securities Limited” (RansomLook first recorded it 25 Dec 21:19 UTC)</div></div>
+        <div class="stat-card"><div class="num">19.5 GB</div><div class="label">size ransomware.live records “as stated by the group”; no file count, file tree or sample seen</div></div>
+        <div class="stat-card"><div class="num">2 Jan 2027 · 02:00 UTC</div><div class="label">publication deadline on the Ammit index countdown for the Ventura row (RansomLook crawl, 29 Dec 18:00 UTC)</div></div>
+        <div class="stat-card"><div class="num">0</div><div class="label">Ventura statements, SEBI/exchange filings, CERT-In advisories, samples or independent confirmations found (29 Dec 2026)</div></div>
+      </div>
+      <div class="cta-row">
+        <a class="cta ghost" href="../index.html#claims">All breach verifications</a>
+        <a class="cta ghost" href="#watch">Hourly watcher log</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block"><div class="inner prose">
+    <div class="callout">
+      <div class="co-title">TL;DR</div>
+      <ul style="margin-bottom:0">
+        <li><strong>The claim:</strong> Ammit leak site, listing “Ventura Securities Limited” (www.venturasecurities.com): “We own their network. Trading platform, databases, file servers, everything. Client KYC documents, signed contract notes, PAN cards, Aadhaar IDs, trading history. Employee salaries, bank details. SEBI compliance records, accounting, bank transfers, source code. All backups wiped. Nothing left to restore.” 19.5 GB claimed; deadline 2 Jan 2027 02:00 UTC.</li>
+        <li><strong>What the source actually shows:</strong> The Ammit index as crawled by RansomLook on 29 Dec 2026 18:00 UTC carries a row “Ventura Securities Limited” with a countdown ending 2027-01-02 02:00 UTC and an Open link to <code>/leak/6c21eab3-6706-48ed-be31-6a2553f6b975</code>; requesting that page over Tor on 29 Dec 18:57 UTC returned a 5,600-byte captcha screen (“Captcha — Enter the code from the image — Verify”), which we did not solve. The claim text quoted is the paragraph ransomware.live and RansomLook both mirror. The same Ammit index lists three other entries — one named “Workmate + ITVis” and two masked. Trackers: ransomware.live (discovered 27 Dec 11:17 UTC, 19.5 GB, deadline 2 Jan 2027 02:00 UTC), RansomLook (post 25 Dec 21:19 UTC), Breach House India (“Pending”, 27 Dec).</li>
+        <li><strong>What we could not find:</strong> Any statement from Ventura Securities, SEBI/BSE/NSE filing, CERT-In advisory, or newsroom report with its own evidence; any file listing, sample, count or hash; any confirmation from the captcha-gated leak page itself (not solved). venturasecurities.com returned HTTP 403 to our GET from the server — bot filtering, not a breach indicator. Ammit is a newly emerged group with one tracked victim; ransomware.live says to treat the claim with caution until independently verified.</li>
+        <li><strong>Our level:</strong> <strong>L1 · captured</strong> — a leak-site listing exists and the group's text is preserved by two trackers; no sample, no confirmation; breach not established.</li>
+        <li><strong>If you are a customer:</strong> If you hold a Ventura account: the claim is unverified, but it names KYC documents, PAN and Aadhaar numbers and trading history. Treat any call, SMS, WhatsApp or email citing “the Ventura leak”, a KYC re-check or a funds request as a phishing attempt until you confirm it on Ventura's own site or helpline; never share OTPs or install remote-access apps. Watch the group's 2 Jan 2027 deadline.</li>
+      </ul>
+    </div>
+
+    <details class="mini-toc" open>
+      <summary>On this page</summary>
+      <nav aria-label="On this page">
+        <a href="#claim"><span class="toc-n">01</span>The claim, as posted</a>
+        <a href="#source"><span class="toc-n">02</span>What the source actually shows</a>
+        <a href="#verification"><span class="toc-n">03</span>Our verification</a>
+        <a href="#watch"><span class="toc-n">04</span>Hourly watcher log</a>
+        <a href="#limits"><span class="toc-n">05</span>What we did not do</a>
+        <a href="#settle"><span class="toc-n">06</span>What would actually settle it</a>
+        <a href="#advice"><span class="toc-n">07</span>If you are a customer of Ventura Securities</a>
+        <a href="#pays"><span class="toc-n">08</span>Who pays</a>
+        <a href="#method"><span class="toc-n">09</span>Method &amp; sources</a>
+      </nav>
+    </details>
+  </div></section>
+
+  <section class="block alt" id="claim">
+    <div class="inner prose">
+      <h2>The claim, as posted</h2>
+      <p>Ammit is a newly emerged extortion group. ransomware.live records its listing of Ventura Securities Limited on 27 December 2026 at 11:17 UTC (published 11:17:23 UTC) and notes the claim should be treated with caution until independently verified; RansomLook's own post record for the same title is dated 25 December 2026 21:19 UTC, and Breach House's India index shows the entry from 27 December as “Pending”. In a crawl of the Ammit index on 29 December 18:00 UTC, RansomLook captured a table row “Ventura Securities Limited” with a countdown timer ending 2 January 2027 02:00 UTC and an Open link to the leak page. The group's text, as carried by both trackers:</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="What the claimant asserts (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Field</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><td>Source</td><td>Ammit leak site (Tor): <code>ammitrds…onion/leak/6c21eab3-6706-48ed-be31-6a2553f6b975</code> — HTTP 200, 5,600 B, a captcha gate (“Enter the code from the image”), not solved; the group's index as captured by RansomLook's crawler (updated 2026-12-29 18:00:16 UTC) lists “Ventura Securities Limited”. Mirrors: ransomware.live victim page <a href="https://www.ransomware.live/id/VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ=" rel="noopener">VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ=</a> (discovered 27 Dec 2026 11:17:26 UTC); RansomLook post (group <code>ammit</code>, discovered 25 Dec 2026 21:19:15 UTC, misp_uuid <code>9f401d35-34ed-57b5-b848-b00bab75378f</code>).</td></tr>
+            <tr><td>Victim name on the board</td><td>Ventura Securities Limited — Indian stockbroking and wealth-management firm (venturasecurities.com); trackers: country IN, Financial Services</td></tr>
+            <tr><td>Claim text</td><td>“We own their network. Trading platform, databases, file servers, everything. Client KYC documents, signed contract notes, PAN cards, Aadhaar IDs, trading history. Employee salaries, bank details. SEBI compliance records, accounting, bank transfers, source code. All backups wiped. Nothing left to restore. Data: finance, trading, personal data, identity documents, salaries, banks, source code.”</td></tr>
+            <tr><td>Date claimed / first seen</td><td>Post recorded 25 Dec 2026 21:19 UTC (RansomLook) and discovered 27 Dec 2026 11:17 UTC (ransomware.live, published 11:17:23 UTC); Breach House India entry 27 Dec 2026.</td></tr>
+            <tr><td>Ransom demand / data size / domain</td><td>Data size 19.5 GB (ransomware.live, “as stated by the group”); no record count, file tree, sample or hash in the listing text the trackers mirror; domain www.venturasecurities.com; publication deadline 2 Jan 2027 02:00 UTC on the Ammit index countdown (ransomware.live: 2027-01-02 02:00:00 UTC). The ransomware.live victim page also shows third-party infostealer/credential-exposure signals (HudsonRock; ParanoidLab) — prior unrelated exposures, not evidence of this claim.</td></tr>
+            <tr><td>Publication state</td><td>Pending. The Ammit countdown ends 2 Jan 2027 02:00 UTC; the leak page answers with a captcha (not solved); no file listing or sample seen. Breach House India index: “Pending”, 27 Dec 2026.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="source">
+    <div class="inner prose">
+      <h2>What the source actually shows</h2>
+      <p><p><strong>The leak site.</strong> RansomLook's crawl of the Ammit index (updated 29 December 2026 18:00:16 UTC) holds a table of active listings: “Ventura Securities Limited”, a second row named “Workmate + ITVis”, and two blurred names, each with a countdown and an “Open” link. Ventura's countdown ends 2 January 2027 02:00 UTC. We requested <code>/leak/6c21eab3-6706-48ed-be31-6a2553f6b975</code> over Tor on 29 December 2026 at 18:57 UTC: HTTP 200, 5,600 bytes — a captcha page (“Captcha · Enter the code from the image · Verify”) with a five-minute gate cookie. We did not solve the captcha, so the group's text quoted on this page is the paragraph that ransomware.live and RansomLook both mirror; RansomLook stores a screenshot for the post and no description, and ransomware.live records 19.5 GB and the 2 January 02:00 UTC deadline.</p><p><strong>Who Ammit is.</strong> ransomware.live labels Ammit an emerging group and its listing of Ventura as one to treat with caution until independently verified; the tracking write-ups note Ammit has a single tracked victim and no public toolset or research history yet (The Night Desk, 27 Dec). The Ammit index shows no earlier named victims.</p><p><strong>What was checked.</strong> venturasecurities.com answered HTTP 403 to our plain GET from this server (browser filtering — not a breach indicator), so we could not look for a notice on the home page. Web searches on 29 December 2026 found tracker and aggregator write-ups only — Prompt IT Intel (25–26 Dec), GrayscaleInsight (26 Dec), malware.news (26 Dec), The Night Desk (27–28 Dec), QPulse (27 Dec), Breachsense (28 Dec), Neon on Security (27 Dec) — and no Ventura statement, no SEBI or BSE/NSE filing, no CERT-In advisory, and no mainstream newsroom report with its own evidence. The trackers carry no file count, file list or hash. Breach House's India index lists the entry as Pending from 27 Dec 2026.</p></p>
+    </div>
+  </section>
+
+  <section class="block alt" id="verification">
+    <div class="inner prose">
+      <h2>Our verification</h2>
+      <p>We score claims, not vibes. The rubric is the same on every BreachVerify page:
+      <strong>L0</strong> rumour, <strong>L1</strong> captured (claim archived), <strong>L2</strong>
+      inventory-consistent, <strong>L3</strong> sample-verified, <strong>L4</strong> corroborated by
+      an independent source, <strong>L5</strong> published reporting.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Claim scores (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Claim</th><th scope="col">Asserted by</th><th scope="col">Level</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Ammit holds 19.5 GB from Ventura Securities Limited — client KYC, PAN/Aadhaar IDs, trading history, employee salary and bank details, SEBI compliance records and source code — and has wiped all backups</td>
+              <td>Ammit leak site (captcha-gated /leak page; index read via RansomLook crawl 29 Dec 18:00 UTC); mirrored by ransomware.live (discovered 27 Dec 2026 11:17 UTC) and RansomLook (post 25 Dec 21:19 UTC); Breach House India entry 27 Dec</td>
+              <td><strong>L1 · captured</strong></td>
+              <td>The listing exists — the index, two tracker records and Breach House carry it — and the group's text is preserved by the trackers. We could not read the leak page (captcha) and saw no sample, file tree or count, and no independent source has confirmed it. “All backups wiped” is the group's assertion.</td>
+            </tr>
+            <tr>
+              <td>A breach occurred at Ventura Securities and client or employee data has been taken</td>
+              <td>Only Ammit's own text</td>
+              <td><strong>Not established</strong></td>
+              <td>No Ventura statement, SEBI/exchange filing, CERT-In advisory or newsroom report with its own evidence; no sample seen; Ammit is brand new (one tracked victim) and ransomware.live itself warns to treat the claim with caution. The card names KYC, PAN and Aadhaar — the highest-risk categories — which also makes it valuable to inflate.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>One line:</strong> A new group, Ammit, says it holds 19.5 GB of Ventura Securities' client KYC, PAN/Aadhaar and trading data with a 2 January 2027 deadline; the listing is real (L1 captured), no sample was shown, and neither Ventura nor any regulator has confirmed it.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="watch">
+    <div class="inner prose">
+      <details class="watch-details" id="watch-details">
+        <summary>
+          <span class="watch-title">Hourly watcher log</span>
+          <span class="watch-summary" id="watch-summary">loading…</span>
+        </summary>
+        <div class="watch-body">
+          <p>A watcher re-checks the tracker APIs, the source, and official/news channels every hour,
+          and appends one line to the log below. It stays silent unless something new surfaces. The
+          machine-readable log is
+          <a href="../data/ventura-securities-ammit-watch.json">ventura-securities-ammit-watch.json</a>.</p>
+          <p class="small" id="watch-status" style="color:var(--muted)">Loading watcher log…</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Hourly watcher log (table, scrolls horizontally)">
+            <table id="watch-table">
+              <thead><tr><th scope="col">Checked (IST)</th><th scope="col">Checked (UTC)</th><th scope="col">Status</th><th scope="col">What was seen</th></tr></thead>
+              <tbody id="watch-body">
+                <tr><td colspan="4">Loading… If this stays empty, read the <a href="../data/ventura-securities-ammit-watch.json">JSON log</a>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <noscript><p class="small">JavaScript is off — read the <a href="../data/ventura-securities-ammit-watch.json">JSON log</a> directly.</p></noscript>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="block" id="limits">
+    <div class="inner prose">
+      <h2>What we did not do</h2>
+      <ul>
+        <li>We did not download any file from the listing beyond a claim sample — no sample was viewed and no file downloaded; the leak page was a captcha gate.</li>
+        <li>We did not contact the group or use any negotiation handle on the board.</li>
+        <li>We did not probe Ventura Securities’s systems. This is a claim review of what the source and its
+        mirrors say. We sent ordinary GETs to the public home page only.</li>
+        <li>We published no personal data.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="settle">
+    <div class="inner prose">
+      <h2>What would actually settle it</h2>
+      <ol>
+        <li><strong>A sample, a file tree, or a size.</strong> A file listing or sample (never published here) matching Ventura's systems would move this from captured to sample-verified; the leak page is captcha-gated and we did not solve it.</li>
+        <li><strong>A statement from Ventura Securities.</strong> A statement from Ventura Securities, a SEBI or exchange filing, a CERT-In advisory, or a newsroom report with its own evidence saying what systems were involved, how many clients or employees are affected, and whether data left the network.</li>
+        <li><strong>A CERT-In advisory or ministry statement.</strong> Not public by default; if one appears, it will be after remediation.</li>
+        <li><strong>Time.</strong> Placeholder cards either turn into published listings within days or sit as stubs.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="advice">
+    <div class="inner prose">
+      <h2>If you are a customer of Ventura Securities</h2>
+      <div class="callout">
+        <div class="co-title">What this claim does and does not mean for you</div>
+        <ul style="margin-bottom:0">
+          <li>The claim names KYC documents, PAN and Aadhaar numbers and trading history — the material used for impersonation and account takeover. It is not confirmation of a breach, but the group's deadline is 2 January 2027. Verify through Ventura's official app or support line; never share OTPs or passwords; check your demat and bank statements for unfamiliar activity.</li>
+          <li><strong>The harm to watch is the phishing wave.</strong> Expect calls, SMS, WhatsApp or mail citing
+          “the Ventura Securities data leak” — fake refunds, fake notices and re-verification requests. Go to the
+          official app or site by typing the address yourself.</li>
+          <li><strong>If one arrives:</strong> don’t click, and report it on
+          <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> or 1930.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="pays">
+    <div class="inner prose">
+      <h2>Who pays</h2>
+      <p>If the claim is real, Ventura's clients pay — the KYC documents they handed over years ago become a route to impersonation and fraud — and the firm carries SEBI and DPDP Act exposure; the extortion demand lands on Ventura. If it is inflated, the first cost falls on the people who spend the week before 2 January worrying about messages they cannot verify.</p>
+    </div>
+  </section>
+
+  <section class="block" id="method">
+    <div class="inner prose">
+      <h2>Method &amp; sources</h2>
+      <p>Read-only claim verification, 2026-12-29 (IST). We fetched the tracker APIs and victim
+      records, read the source directly, and searched for official or media coverage. Full desk notes:
+      <code>CyberOpsec/notes/2026-12-29-ventura-securities-ammit-claim.md</code>.</p>
+      <ul>
+        <li>Ammit leak site (Tor): index captured by RansomLook (updated 2026-12-29 18:00:16 UTC); <code>/leak/6c21eab3-6706-48ed-be31-6a2553f6b975</code> GET 29 Dec 2026 18:57 UTC → HTTP 200, 5,600 B, captcha gate, sha256 <code>c42ff39359f31e166eef22827fb15a47da2823c156c08d881a57e7614acf6749</code>. No captcha solved; no file accessed.</li><li>ransomware.live <code>/v2/countryvictims/IN</code> (29 Dec 2026, 621 rows) — Ventura Securities Limited, Ammit, discovered 2026-12-27T11:17:26Z, data_size “19.5 GB”, website www.venturasecurities.com, deadline 2027-01-02 02:00:00Z; victim page <a href="https://www.ransomware.live/id/VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ=" rel="noopener">ransomware.live/id/…</a>.</li><li>RansomLook <code>/api/search?q=Ventura Securities</code> (29 Dec 2026) — post “Ventura Securities Limited”, group ammit, discovered 2026-12-25 21:19:15 UTC, link <code>/leak/6c21eab3-6706-48ed-be31-6a2553f6b975</code>, misp_uuid <code>9f401d35-34ed-57b5-b848-b00bab75378f</code>; <code>/api/group/ammit</code> (29 Dec 2026) — index source listing “Ventura Securities Limited” with countdown to 2027-01-02 02:00 UTC, “Workmate + ITVis” and two masked rows.</li><li>Breach House India index, <a href="https://breach.house/country/IN" rel="noopener">breach.house/country/IN</a> (29 Dec 2026) — “Ventura Securities Limited | Ransomware | Ammit | Finance / Legal / Insurance | 27 Dec 2026 | Pending”.</li><li>Aggregator write-ups (not independent confirmation): Prompt IT Intel, “Ammit names Ventura Securities Limited as a ransomware victim”, 25–26 Dec 2026: <a href="https://www.promptit.com/intel/ventura-securities-limited-ammit-ransomware/" rel="noopener">promptit.com/intel/…</a>; GrayscaleInsight event, 26 Dec 2026: <a href="https://www.grayscaleinsight.com/cti/event/ventura-securities-limited-falls-victim-to-ammit-ransomware/" rel="noopener">grayscaleinsight.com/cti/event/…</a>; The Night Desk, 27 Dec 2026: <a href="https://www.securityyy.com/en/incidents/09r7ygq1sm" rel="noopener">securityyy.com/en/incidents/09r7ygq1sm</a>; QPulse, 27 Dec 2026: <a href="https://qpulse.quasarcybertech.com/news/11899/ammit-ransomware-group-claims-breach-of-ventura-securities-limited" rel="noopener">qpulse.quasarcybertech.com/news/11899/…</a>; Breachsense: <a href="https://www.breachsense.com/breaches/ventura-securities-data-breach/" rel="noopener">breachsense.com/breaches/ventura-securities-data-breach/</a>.</li><li>Entity site: venturasecurities.com GET 29 Dec 2026 → HTTP 403 (bot filtering); no notice page readable.</li><li>Negative checks, 29 Dec 2026: web searches (news) — no Ventura statement, SEBI/BSE/NSE filing, CERT-In advisory or mainstream newsroom report; no sample viewed.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <span class="f-brand"><span class="mark" aria-hidden="true">◆</span> breachverify<span>.cashlessconsumer.in</span> — India breach-claim verification</span>
+    <div class="f-links">
+      <a href="https://cashlessconsumer.in">cashlessconsumer.in</a>
+      <a href="https://x.com/logic" target="_blank" rel="noopener">@logic</a>
+      <a href="../index.html#method">Method &amp; Ethics</a>
+    </div>
+    <span class="f-note">Read-only claim verification · No PII published · No data downloaded · Human-supervised agentic work · Reviewed 2026-12-29</span>
+    <span class="f-note f-privacy">Analytics: cookieless, aggregate-only page counts via self-hosted GoatCounter — no cookies, no stored IP addresses or user agents; country, referrer and page path are kept only as totals.</span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  var src = "../data/ventura-securities-ammit-watch.json";
+  var body = document.getElementById("watch-body");
+  var status = document.getElementById("watch-status");
+  function cell(text, cls) {
+    var td = document.createElement("td");
+    if (cls) td.className = cls;
+    td.textContent = text;
+    return td;
+  }
+  function pillFor(st) {
+    var s = (st || "").toLowerCase();
+    if (s.indexOf("no change") !== -1) return "no change";
+    if (s.indexOf("baseline") !== -1) return "baseline";
+    return st || "update";
+  }
+  fetch(src)
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) {
+      if (!d || !Array.isArray(d.entries)) throw new Error("bad log");
+      if (status) {
+        while (status.firstChild) status.removeChild(status.firstChild);
+        var lb = document.createElement("b"); lb.textContent = "Last checked: ";
+        status.appendChild(lb);
+        status.appendChild(document.createTextNode((d.last_checked_ist || d.last_checked_utc || "—") + " · "));
+        var sb = document.createElement("b"); sb.textContent = "Status: ";
+        status.appendChild(sb);
+        status.appendChild(document.createTextNode(d.status || "—"));
+      }
+      body.innerHTML = "";
+      d.entries.forEach(function (e) {
+        var tr = document.createElement("tr");
+        tr.appendChild(cell(e.range_ist || e.ist || "", "mono"));
+        tr.appendChild(cell(e.range_utc || e.utc || "", "mono"));
+        var td = document.createElement("td");
+        var span = document.createElement("span");
+        var label = pillFor(e.status);
+        span.className = "pill " + (label === "no change" ? "ok" : label === "baseline" ? "info" : "warn");
+        span.textContent = label;
+        td.appendChild(span);
+        tr.appendChild(td);
+        tr.appendChild(cell(e.note || ""));
+        body.appendChild(tr);
+      });
+      var details = document.getElementById("watch-details");
+      var wsum = document.getElementById("watch-summary");
+      var lastchk = d.last_checked_ist || d.last_checked_utc || "—";
+      var findings = (d.entries || []).filter(function (en) {
+        var st = (en.status || "").toLowerCase();
+        return st.indexOf("no change") === -1 && st.indexOf("baseline") === -1;
+      });
+      if (wsum) {
+        wsum.textContent = findings.length
+          ? findings.length + " finding" + (findings.length > 1 ? "s" : "") + " · last checked " + lastchk
+          : "no findings · last checked " + lastchk;
+      }
+      if (details) { if (findings.length) details.open = true; else details.open = false; }
+    })
+    .catch(function (err) {
+      if (status) status.textContent = "Watcher log unavailable (" + err.message + ") — read ventura-securities-ammit-watch.json.";
+    });
+})();
+</script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/breachverify/count" async src="https://stats.cashlessconsumer.in/breachverify/count.js"></script>
+</body>
+</html>

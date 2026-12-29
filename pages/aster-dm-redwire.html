@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<!--
+  breachverify.cashlessconsumer.in — verification page template
+  -------------------------------------------------------------
+  Verification page (generated from templates/verification-page.html; tokens filled).
+  Author it with pages/-relative links (../css, ../js, ../data), as below.
+  The hourly watcher log is a <details> block, closed by default. Its script opens it
+  automatically ONLY when the watch JSON contains an entry whose status is not
+  "no change" and not "baseline". Keep that behaviour: no findings -> collapsed.
+  Registration checklist (also in Skills/breachverify/SKILL.md):
+   1. pages/<slug>.html (this template, filled)
+   2. data/<slug>-watch.json (templates/watcher.json copied; page field = canonical URL)
+   3. index.html: add one row in #claims table
+   4. data/claims.json: add the claim object
+   5. sitemap.xml: add <url>
+   6. llms.txt: add one line under Verifications
+  Never: download victim files beyond a claim sample, publish PII, contact the extortion group,
+  or probe the target. Passive claim review only. See https://cyber.cashlessconsumer.in/about.html
+-->
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="CashlessConsumer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aster DM Healthcare: Redwire claims 7.3M patient records from UAE facilities | BreachVerify · CashlessConsumer</title>
+<meta name="description" content="On 22 Dec 2026 the Redwire extortion group listed Aster DM Healthcare (asterdmhealthcare.com), claiming 305 MB compressed / 6.1 GB uncompressed — 7,330,671 patient records on 825,360 patients from the group's UAE hospital information systems, with names, dates of birth, nationalities, mobile numbers, emails, home addresses and Emirates ID references, plus lab results, vital signs, diagnoses, prescriptions, vaccinations, progress notes and billing records. We read the Redwire published page over Tor on 29 Dec 2026 18:57 UTC: the card carries the leak date 2026-12-24 and a gofile.io download link (not opened). The card names an India-linked brand, but the listed Indian company, Aster DM Healthcare Ltd (BSE 540975 · NSE ASTERDM, Bengaluru), sold its GCC business — including the UAE hospitals and the Medcare brand — to a Fajr Capital-led consortium on 3 April 2024, so the UAE systems described sit with the separated GCC company. No statement from Aster or UAE authorities found; no sample verified. Level: L1 captured — breach not established.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/aster-dm-redwire.html">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CashlessConsumer · BreachVerify">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Aster DM Healthcare: Redwire claims 7.3M patient records from UAE facilities">
+<meta property="og:description" content="On 22 Dec 2026 the Redwire extortion group listed Aster DM Healthcare (asterdmhealthcare.com), claiming 305 MB compressed / 6.1 GB uncompressed — 7,330,671 patient records on 825,360 patients from the group's UAE hospital information systems, with names, dates of birth, nationalities, mobile numbers, emails, home addresses and Emirates ID references, plus lab results, vital signs, diagnoses, prescriptions, vaccinations, progress notes and billing records. We read the Redwire published page over Tor on 29 Dec 2026 18:57 UTC: the card carries the leak date 2026-12-24 and a gofile.io download link (not opened). The card names an India-linked brand, but the listed Indian company, Aster DM Healthcare Ltd (BSE 540975 · NSE ASTERDM, Bengaluru), sold its GCC business — including the UAE hospitals and the Medcare brand — to a Fajr Capital-led consortium on 3 April 2024, so the UAE systems described sit with the separated GCC company. No statement from Aster or UAE authorities found; no sample verified. Level: L1 captured — breach not established.">
+<meta property="og:url" content="https://breachverify.cashlessconsumer.in/pages/aster-dm-redwire.html">
+<meta property="og:image" content="https://breachverify.cashlessconsumer.in/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="breachverify.cashlessconsumer.in — India breach-claim verification by CashlessConsumer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@logic">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Aster DM Healthcare: Redwire claims 7.3M patient records from UAE facilities", "description": "On 22 Dec 2026 the Redwire extortion group listed Aster DM Healthcare (asterdmhealthcare.com), claiming 305 MB compressed / 6.1 GB uncompressed — 7,330,671 patient records on 825,360 patients from the group's UAE hospital information systems, with names, dates of birth, nationalities, mobile numbers, emails, home addresses and Emirates ID references, plus lab results, vital signs, diagnoses, prescriptions, vaccinations, progress notes and billing records. We read the Redwire published page over Tor on 29 Dec 2026 18:57 UTC: the card carries the leak date 2026-12-24 and a gofile.io download link (not opened). The card names an India-linked brand, but the listed Indian company, Aster DM Healthcare Ltd (BSE 540975 · NSE ASTERDM, Bengaluru), sold its GCC business — including the UAE hospitals and the Medcare brand — to a Fajr Capital-led consortium on 3 April 2024, so the UAE systems described sit with the separated GCC company. No statement from Aster or UAE authorities found; no sample verified. Level: L1 captured — breach not established.", "url": "https://breachverify.cashlessconsumer.in/pages/aster-dm-redwire.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "2026-12-29", "dateModified": "2026-12-29"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">◆</span> breachverify<span class="tld">.cashlessconsumer.in</span></a>
+    <span class="folio" aria-hidden="true">India breach-claim verification · CyberOpsec</span>
+    <nav class="links" id="primary-nav" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#claims">All verifications</a>
+      <a href="../index.html#method">Method</a>
+      <a href="https://cyber.cashlessconsumer.in/" target="_blank" rel="noopener">CyberOpsec ↗</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+  </div>
+</header>
+
+<details class="disclosure">
+  <summary>
+    <div class="inner">
+      <span class="ai-badge">Agentic work</span> We use standard / unablated GLM 5.3 Flash / DeepSeek 4.1 Flash with Zero Data Retention for our work <span class="dblink"><span class="chev" aria-hidden="true">▸</span> what this means</span>
+    </div>
+  </summary>
+  <div class="d-body">
+    <div class="inner">
+      <p>Everything on this site is <b>agentic cyber work</b>: AI agents running on
+      <b>Zo Computer</b> plan the probes, execute read-only scans, analyse the results and
+      draft the findings — using <b>standard / unablated GLM 5.3 Flash and DeepSeek 4.1 Flash</b>, run with <b>Zero Data Retention</b>. A human steers and monitors
+      every stage. No scan runs, no finding is disclosed and no text is published without human
+      review and sign-off.</p>
+      <p>The machine does the legwork at speed and scale; the intent, the ethics and the
+      accountability are human.</p>
+    </div>
+  </div>
+</details>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="inner">
+      <div class="crumb"><a href="../index.html">breachverify</a> / Aster DM Healthcare · Redwire leak-site claim</div>
+      <span class="kicker">🛡️ Claim verification · ransomware · data-extortion leak site (Redwire) · UAE hospital facilities · India-linked brand</span>
+      <h1>Aster DM Healthcare: Redwire claims 7.3M patient records from UAE facilities</h1>
+      <p class="lede">
+        On 22 December 2026 the Redwire extortion group added a card for &ldquo;Aster DM Healthcare&rdquo; (asterdmhealthcare.com), claiming 7,330,671 patient records on 825,360 patients — 305 MB compressed, 6.1 GB uncompressed — from &ldquo;the hospital information systems across their UAE facilities&rdquo;. We read the Redwire published page over Tor on 29 December 2026 18:57 UTC: the Aster article is there with leak date 24 December 2026 and a gofile.io download link we did not open. The card uses an India-registered brand, but Aster DM Healthcare Limited (BSE 540975, NSE ASTERDM) separated its GCC business — the UAE hospitals including the Medcare brand — on 3 April 2024; the systems the card describes are with the GCC company. No statement by Aster or UAE authorities was found; no sample was verified. Level: L1 captured — the claim exists, the breach is not established.
+      </p>
+      <p class="small" style="color:var(--muted);margin-top:14px">
+        <b>Watcher note:</b> an hourly watcher re-checks the trackers, the leak source and
+        official/media channels. Latest result and full log:
+        <a href="#watch">Watcher log</a>.
+      </p>
+      <div class="stats">
+        <div class="stat-card"><div class="num">22 Dec · 21:36 UTC</div><div class="label">first tracker listing of Redwire's “Aster DM Healthcare” card (ransomware.live; published 21:36:05 UTC)</div></div>
+        <div class="stat-card"><div class="num">7,330,671 records</div><div class="label">on 825,360 patients claimed by Redwire (305 MB compressed / 6.1 GB uncompressed) — from UAE facilities</div></div>
+        <div class="stat-card"><div class="num">24 Dec 2026</div><div class="label">leak date on the Redwire published page (read over Tor 29 Dec 18:57 UTC); ransomware.live shows the card as “Published”</div></div>
+        <div class="stat-card"><div class="num">0</div><div class="label">statements from Aster (India or GCC) or UAE authorities, samples or independent confirmations found (29–30 Dec 2026)</div></div>
+      </div>
+      <div class="cta-row">
+        <a class="cta ghost" href="../index.html#claims">All breach verifications</a>
+        <a class="cta ghost" href="#watch">Hourly watcher log</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block"><div class="inner prose">
+    <div class="callout">
+      <div class="co-title">TL;DR</div>
+      <ul style="margin-bottom:0">
+        <li><strong>The claim:</strong> Redwire leak site, card “Aster DM Healthcare” (asterdmhealthcare.com): 7,330,671 patient records for 825,360 patients (305 MB compressed, 6.1 GB uncompressed) from “the hospital information systems across their UAE facilities”, with names, dates of birth, nationalities, mobile numbers, emails, home addresses, Emirates ID references and clinical data; leak date 24 Dec 2026; a gofile.io download link.</li>
+        <li><strong>What the source actually shows:</strong> We read Redwire's own published page over Tor on 29 Dec 2026 18:57 UTC (HTTP 200, 17,754 B): the Aster article is there under an <code>&lt;h3&gt;</code> heading with leak date <code>2026-12-24</code> and the same text ransomware.live (discovered 22 Dec 21:36 UTC) and RansomLook (25 Dec 01:19 UTC) mirror; a gofile.io download link sits at the end. The same page carries a separate Redwire card for Medcare (Aster's Dubai/Sharjah brand), 125 GB (leak date 24 Dec). Trackers mark the Aster card published/leaked (ransomware.live; Breach House moved pending → leaked between 25 and 26 Dec, per darkeye.io; 4Tify, 27 Dec).</li>
+        <li><strong>What we could not find:</strong> Any statement from Aster DM Healthcare Limited, the GCC company or UAE authorities; any sample, file tree or independent confirmation; any evidence the data came from the Indian operations or Indian patients. The tracker's “country IN” tag is a guess from the brand's India listing: the card itself says “UAE facilities”, and on 3 April 2024 Aster DM Healthcare Ltd completed the sale of its GCC business — including Aster DM Healthcare FZC and the Medcare hospitals — to a Fajr Capital-led consortium (65%; Moopen family 35%).</li>
+        <li><strong>Our level:</strong> <strong>L1 · captured</strong> — the leak-site card and its claimed file listing exist and were read; the data is the group's own claim and is not verified; breach not established.</li>
+        <li><strong>If you are a customer:</strong> If you use Aster hospitals in India: the card names UAE facilities, and the UAE business is no longer part of the Indian listed company — this claim does not say your Indian records were taken. Both groups of patients: expect messages citing “the Aster data leak”; check through Aster's own app/site/appointment line, and do not click links in unexpected calls, SMS or email.</li>
+      </ul>
+    </div>
+
+    <details class="mini-toc" open>
+      <summary>On this page</summary>
+      <nav aria-label="On this page">
+        <a href="#claim"><span class="toc-n">01</span>The claim, as posted</a>
+        <a href="#source"><span class="toc-n">02</span>What the source actually shows</a>
+        <a href="#verification"><span class="toc-n">03</span>Our verification</a>
+        <a href="#watch"><span class="toc-n">04</span>Hourly watcher log</a>
+        <a href="#limits"><span class="toc-n">05</span>What we did not do</a>
+        <a href="#settle"><span class="toc-n">06</span>What would actually settle it</a>
+        <a href="#advice"><span class="toc-n">07</span>If you are a customer of Aster DM Healthcare</a>
+        <a href="#pays"><span class="toc-n">08</span>Who pays</a>
+        <a href="#method"><span class="toc-n">09</span>Method &amp; sources</a>
+      </nav>
+    </details>
+  </div></section>
+
+  <section class="block alt" id="claim">
+    <div class="inner prose">
+      <h2>The claim, as posted</h2>
+      <p>Redwire is a data-extortion group first tracked in early December 2026; trackers describe it as an emerging group that posts claims in batches and does not claim to encrypt systems (Ransomnews, 25 Dec; 4Tify, 27 Dec). The Aster DM Healthcare card was first recorded by ransomware.live on 22 December 2026 at 21:36 UTC (published timestamp 21:36:05 UTC); an earlier snapshot carried by Brandefense/ATLAS shows it as “Pending” with a 24 December deadline. RansomLook recorded the same post on 25 December 2026 01:19 UTC. The text, as mirrored by both trackers and as it appears on the Redwire published page:</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="What the claimant asserts (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Field</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><td>Source</td><td>Redwire leak site, published page (Tor GET, 29 Dec 2026 18:57 UTC, HTTP 200, 17,754 B, sha256 <code>2f5f59850d297fdf748f8f29607f998c25f6df0804b91f668321ee6f59ad0458</code>): <code>redwire3i…onion/published.html#Aster DM Healthcare</code>. Mirrors: ransomware.live victim page <a href="https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl" rel="noopener">QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl</a> (discovered 22 Dec 2026 21:36:29 UTC); RansomLook post (group <code>redwire</code>, discovered 25 Dec 2026 01:19:54 UTC, misp_uuid <code>7ebf3bec-2c0b-5099-868e-6a5a4c75d3ed</code>).</td></tr>
+            <tr><td>Victim name on the board</td><td>Aster DM Healthcare — hospital group with an India-listed company (Aster DM Healthcare Ltd, BSE 540975 · NSE ASTERDM, Bengaluru) and a separately owned GCC business; the card names asterdmhealthcare.com and "UAE facilities"</td></tr>
+            <tr><td>Claim text</td><td>“Aster DM Healthcare is one of the largest and most trusted private hospital groups in Asia and the Gulf (asterdmhealthcare.com, $496M revenue). Today, we are leaking the following data (305 MB compressed, 6.1 GB uncompressed): 7,330,671 patient records for 825,360 unique patients from the hospital information systems across their UAE facilities, with names, dates of birth, nationalities, mobile numbers, email addresses, home addresses and Emirates ID references, together with clinical data covering lab results, vital signs, diagnoses, prescriptions, vaccinations, doctors' progress notes, billing records, and full patient encounter histories.”</td></tr>
+            <tr><td>Date claimed / first seen</td><td>First listed 22 Dec 2026 21:36 UTC (ransomware.live; published 21:36:05 UTC); leak date on the card 2026-12-24; RansomLook post 25 Dec 2026 01:19:54 UTC; Breach House status moved pending → leaked 25–26 Dec (darkeye.io, 26 Dec).</td></tr>
+            <tr><td>Ransom demand / data size / domain</td><td>No ransom figure shown. Size claimed: 305 MB compressed / 6.1 GB uncompressed. Count claimed: 7,330,671 records for 825,360 unique patients. Domain on the card: asterdmhealthcare.com. Attachment: a gofile.io download link (not opened, no file downloaded). ransomware.live's <code>data_size</code> field is null (the size is in the card text only); a Redwire “Medcare” card (Aster's Dubai/Sharjah brand), leak date 24 Dec, claims 125 GB.</td></tr>
+            <tr><td>Publication state</td><td>Published. ransomware.live shows “Status: Published | Leak date: 2026-12-24” and the Redwire published page carries the article (29 Dec 18:57 UTC). 4Tify (27 Dec) lists Aster among eleven Redwire entries marked published; Breach House's entry moved pending → leaked between 25 and 26 Dec per darkeye.io (Breach House's India index does not list an Aster row). No sample viewed by us.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="source">
+    <div class="inner prose">
+      <h2>What the source actually shows</h2>
+      <p><p><strong>The card itself.</strong> Redwire's published page, read over Tor on 29 December 2026 18:57 UTC (HTTP 200, 17,754 B), carries an article headed “Aster DM Healthcare” with <code>LEAK DATE: 2026-12-24</code>, the 305 MB / 6.1 GB and 7,330,671-record text quoted above, and one gofile.io download link. The article sits among other Redwire published entries including “Medcare” (leak date 24 Dec; “125 GB”; “535 tables”; “16,143 [patient forms] with Emirates ID numbers”) — Medcare is Aster's premium hospital brand in Dubai and Sharjah — and US firms 1-800Accountant, Wellthy, Little Otter Health, Regence and Premier Inc. We did not open the download link, the gofile page or any sample.</p><p><strong>What the card is naming.</strong> The domain on the card, asterdmhealthcare.com, is that of Aster DM Healthcare Limited — incorporated in Bengaluru, listed on BSE (540975) and NSE (ASTERDM) — but the data is expressly from “their UAE facilities”. On 3 April 2024 Aster DM Healthcare Limited completed the separation of its India and GCC businesses: a consortium led by Fajr Capital acquired 65% of Aster GCC (the Moopen family retaining 35% with operating rights), and the GCC entities — including Aster DM Healthcare FZC, Aster DM Healthcare LLC and Medcare Hospital LLC — left the listed Indian group (company release, 3 Apr 2024; Aster DM Healthcare Ltd annual report FY2024-25: the GCC business is classified as a discontinued operation and its subsidiaries are no longer consolidated). The Indian listed company runs hospitals, clinics and pharmacies in India; the UAE facilities named by Redwire belong to the GCC company. Whether the data is authentic, which systems it came from, and whether any Indian patients' records are in it is not established by the card.</p><p><strong>What we could observe.</strong> asterdmhealthcare.com answered HTTP 200 to our plain GET on 29 December 2026 (311,852 B of HTML) and its home page carries no Redwire, ransomware or breach notice. Web searches on 29 December found trackers, aggregators and AI-generated news summaries only — Brandefense ATLAS, darkeye.io (26 Dec), Ransomnews (25 Dec), The Night Desk (23 Dec), Prompt IT Intel (22 Dec), 4Tify (27 Dec) — and no statement from Aster DM Healthcare (India or GCC), no UAE or Indian authority statement, no CERT-In advisory, and no mainstream newsroom report with its own evidence. On the trackers: ransomware.live <code>countryvictims/IN</code> (621 rows, 29 Dec) carries the row with country IN and activity Healthcare; RansomLook carries the post; Breach House's India index (29 Dec) has no Aster row. Neither tracker claims to have verified the data.</p></p>
+    </div>
+  </section>
+
+  <section class="block alt" id="verification">
+    <div class="inner prose">
+      <h2>Our verification</h2>
+      <p>We score claims, not vibes. The rubric is the same on every BreachVerify page:
+      <strong>L0</strong> rumour, <strong>L1</strong> captured (claim archived), <strong>L2</strong>
+      inventory-consistent, <strong>L3</strong> sample-verified, <strong>L4</strong> corroborated by
+      an independent source, <strong>L5</strong> published reporting.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Claim scores (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Claim</th><th scope="col">Asserted by</th><th scope="col">Level</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Redwire holds 7,330,671 records on 825,360 patients from Aster DM Healthcare's UAE hospital systems (305 MB compressed, 6.1 GB uncompressed) and published them on 24 Dec 2026</td>
+              <td>Redwire leak site — published page read over Tor 29 Dec 2026 18:57 UTC; mirrored by ransomware.live (discovered 22 Dec 2026 21:36 UTC) and RansomLook (25 Dec 2026 01:19 UTC); marked published/leaked by trackers</td>
+              <td><strong>L1 · captured</strong></td>
+              <td>The card and its claimed counts exist and were read directly; the files claim is the group's own assertion. We opened no sample and saw no file listing; no statement, regulator or newsroom has confirmed it. Redwire is an emerging group (first entries 1 Dec 2026 per trackers) and publishes claims in batches.</td>
+            </tr>
+            <tr>
+              <td>The data belongs to the Indian-listed Aster DM Healthcare Ltd or its Indian hospitals</td>
+              <td>Nobody — the card says “UAE facilities”; the India tag comes from the brand</td>
+              <td><strong>Not established · context contradicts</strong></td>
+              <td>Aster DM Healthcare Ltd (BSE 540975 · NSE ASTERDM, Bengaluru) sold its GCC business — including the UAE hospitals, Aster DM Healthcare FZC and the Medcare brand — to a Fajr Capital-led consortium on 3 April 2024 (company release; FY2024-25 annual report). The systems the card describes sit with the GCC company; no evidence links the claim to the Indian company's systems or to Indian patients' records.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>One line:</strong> Redwire's card for Aster DM Healthcare claims 7.3 million records from “UAE facilities”; the listing is real (L1 captured), the data is unverified, and the UAE hospitals have belonged to the separated GCC company since April 2024, not to the Indian listed company.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="watch">
+    <div class="inner prose">
+      <details class="watch-details" id="watch-details">
+        <summary>
+          <span class="watch-title">Hourly watcher log</span>
+          <span class="watch-summary" id="watch-summary">loading…</span>
+        </summary>
+        <div class="watch-body">
+          <p>A watcher re-checks the tracker APIs, the source, and official/news channels every hour,
+          and appends one line to the log below. It stays silent unless something new surfaces. The
+          machine-readable log is
+          <a href="../data/aster-dm-redwire-watch.json">aster-dm-redwire-watch.json</a>.</p>
+          <p class="small" id="watch-status" style="color:var(--muted)">Loading watcher log…</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Hourly watcher log (table, scrolls horizontally)">
+            <table id="watch-table">
+              <thead><tr><th scope="col">Checked (IST)</th><th scope="col">Checked (UTC)</th><th scope="col">Status</th><th scope="col">What was seen</th></tr></thead>
+              <tbody id="watch-body">
+                <tr><td colspan="4">Loading… If this stays empty, read the <a href="../data/aster-dm-redwire-watch.json">JSON log</a>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <noscript><p class="small">JavaScript is off — read the <a href="../data/aster-dm-redwire-watch.json">JSON log</a> directly.</p></noscript>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="block" id="limits">
+    <div class="inner prose">
+      <h2>What we did not do</h2>
+      <ul>
+        <li>We did not download any file from the listing beyond a claim sample — no sample was viewed and no file downloaded; we read only the group's published page and the trackers.</li>
+        <li>We did not contact the group or use any negotiation handle on the board.</li>
+        <li>We did not probe Aster DM Healthcare’s systems. This is a claim review of what the source and its
+        mirrors say. We sent ordinary GETs to the public home page only.</li>
+        <li>We published no personal data.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="settle">
+    <div class="inner prose">
+      <h2>What would actually settle it</h2>
+      <ol>
+        <li><strong>A sample, a file tree, or a size.</strong> A verified sample or file tree (never published here) showing hospital information system data attributed to the named UAE facilities would move this from captured to sample-verified; the gofile.io link on the Redwire page was not opened.</li>
+        <li><strong>A statement from Aster DM Healthcare.</strong> A statement from Aster DM Healthcare Limited (India) and from the GCC company saying which systems were involved, which patient population is affected, whether any Indian patients or Indian operations are included, and whether UAE or Indian authorities were notified.</li>
+        <li><strong>A CERT-In advisory or ministry statement.</strong> Not public by default; if one appears, it will be after remediation.</li>
+        <li><strong>Time.</strong> Placeholder cards either turn into published listings within days or sit as stubs.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="advice">
+    <div class="inner prose">
+      <h2>If you are a customer of Aster DM Healthcare</h2>
+      <div class="callout">
+        <div class="co-title">What this claim does and does not mean for you</div>
+        <ul style="margin-bottom:0">
+          <li>The card names UAE hospital systems. The Indian listed company (Aster DM Healthcare Ltd) sold the UAE business in April 2024: if you use Aster hospitals in India, this claim does not say your records were taken. Whatever the outcome, verify health-record and insurance messages through Aster's own app or appointment line; expect phishing citing “Aster data leak”.</li>
+          <li><strong>The harm to watch is the phishing wave.</strong> Expect calls, SMS, WhatsApp or mail citing
+          “the Aster DM Healthcare data leak” — fake refunds, fake notices and re-verification requests. Go to the
+          official app or site by typing the address yourself.</li>
+          <li><strong>If one arrives:</strong> don’t click, and report it on
+          <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> or 1930.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="pays">
+    <div class="inner prose">
+      <h2>Who pays</h2>
+      <p>If the files are real, the patients of the UAE facilities carry the risk — medical records with date of birth, nationality and Emirates ID references touch identity, insurance and employment — and they carry the phishing wave that follows. If the claim is inflated, the reputational cost falls on a brand shared by two companies: the Indian listed company (whose website the card names) and the GCC company that runs the hospitals. That split makes “not us” easy for both and accountability hard to pin.</p>
+    </div>
+  </section>
+
+  <section class="block" id="method">
+    <div class="inner prose">
+      <h2>Method &amp; sources</h2>
+      <p>Read-only claim verification, 2026-12-29 (IST). We fetched the tracker APIs and victim
+      records, read the source directly, and searched for official or media coverage. Full desk notes:
+      <code>CyberOpsec/notes/2026-12-29-aster-dm-redwire-claim.md</code>.</p>
+      <ul>
+        <li>Redwire leak site, published page (Tor GET 29 Dec 2026 18:57 UTC, HTTP 200, 17,754 B, sha256 <code>2f5f59850d297fdf748f8f29607f998c25f6df0804b91f668321ee6f59ad0458</code>): article “Aster DM Healthcare”, leak date 2026-12-24, 305 MB compressed / 6.1 GB uncompressed; also “Medcare” (125 GB). No file or download link opened.</li><li>ransomware.live <code>/v2/countryvictims/IN</code> (29 Dec 2026, 621 rows) — Aster DM Healthcare, Redwire, discovered 2026-12-22T21:36:29Z, published 21:36:05Z, activity Healthcare, website asterdmhealthcare.com; victim page <a href="https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl" rel="noopener">ransomware.live/id/…</a>.</li><li>RansomLook <code>/api/search?q=Aster DM</code> (29 Dec 2026) — post “Aster DM Healthcare”, group redwire, discovered 2026-12-25 01:19:54 UTC, misp_uuid <code>7ebf3bec-2c0b-5099-868e-6a5a4c75d3ed</code>, description as quoted.</li><li>darkeye.io, “Pending → leaked: groups post files they say are from University Hospitals, Aster and Freedom Mortgage”, 26 Dec 2026: <a href="https://darkeye.io/blog/university-hospitals-aster-freedom-mortgage-leaked" rel="noopener">darkeye.io/blog/university-hospitals-aster-freedom-mortgage-leaked</a>; 4Tify, “Redwire claims 22 victims in five days, none confirmed”, 27 Dec 2026: <a href="https://4tify.io/news/redwire-claims-22-victims-in-five-days-none-confirmed" rel="noopener">4tify.io/news/…</a>; Ransomnews, “Redwire lists Navient, Freedom Mortgage and 17 others”, 25 Dec 2026: <a href="https://ransomnews.com/redwire-navient-freedom-mortgage-christmas-claims-2026/" rel="noopener">ransomnews.com/…</a>; Brandefense ATLAS victim page: <a href="https://atlas.brandefense.io/ransomware-intelligence/victims/asterdmhealthcare-com" rel="noopener">atlas.brandefense.io/…/asterdmhealthcare-com</a>; The Night Desk, 23 Dec 2026: <a href="https://www.securityyy.com/en/incidents/07mgg1s1o1" rel="noopener">securityyy.com/en/incidents/07mgg1s1o1</a>.</li><li>Aster DM Healthcare, “Aster DM Healthcare concludes separation of India and GCC businesses”, 3 Apr 2024: <a href="https://www.asterdmhealthcare.com/newsroom/aster-dm-healthcare-concludes-separation-of-india-and-gcc-businesses" rel="noopener">asterdmhealthcare.com/newsroom/…</a>; Aster DM Healthcare Ltd annual report FY2024-25 (NSE filing, 11 Aug 2025): GCC business sold to Alpha GCC Holdings Limited on 3 Apr 2024 (USD 907.6M), classified as discontinued operations.</li><li>Entity site: asterdmhealthcare.com GET 29 Dec 2026 → HTTP 200, 311,852 B; no Redwire, ransomware or breach notice on the home page.</li><li>Negative checks, 29 Dec 2026: web searches (news) — no statement by Aster DM Healthcare or UAE authorities, no CERT-In advisory, no newsroom report with independent evidence; Breach House India index (1,047 records) — no Aster row; no sample viewed.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <span class="f-brand"><span class="mark" aria-hidden="true">◆</span> breachverify<span>.cashlessconsumer.in</span> — India breach-claim verification</span>
+    <div class="f-links">
+      <a href="https://cashlessconsumer.in">cashlessconsumer.in</a>
+      <a href="https://x.com/logic" target="_blank" rel="noopener">@logic</a>
+      <a href="../index.html#method">Method &amp; Ethics</a>
+    </div>
+    <span class="f-note">Read-only claim verification · No PII published · No data downloaded · Human-supervised agentic work · Reviewed 2026-12-29</span>
+    <span class="f-note f-privacy">Analytics: cookieless, aggregate-only page counts via self-hosted GoatCounter — no cookies, no stored IP addresses or user agents; country, referrer and page path are kept only as totals.</span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  var src = "../data/aster-dm-redwire-watch.json";
+  var body = document.getElementById("watch-body");
+  var status = document.getElementById("watch-status");
+  function cell(text, cls) {
+    var td = document.createElement("td");
+    if (cls) td.className = cls;
+    td.textContent = text;
+    return td;
+  }
+  function pillFor(st) {
+    var s = (st || "").toLowerCase();
+    if (s.indexOf("no change") !== -1) return "no change";
+    if (s.indexOf("baseline") !== -1) return "baseline";
+    return st || "update";
+  }
+  fetch(src)
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) {
+      if (!d || !Array.isArray(d.entries)) throw new Error("bad log");
+      if (status) {
+        while (status.firstChild) status.removeChild(status.firstChild);
+        var lb = document.createElement("b"); lb.textContent = "Last checked: ";
+        status.appendChild(lb);
+        status.appendChild(document.createTextNode((d.last_checked_ist || d.last_checked_utc || "—") + " · "));
+        var sb = document.createElement("b"); sb.textContent = "Status: ";
+        status.appendChild(sb);
+        status.appendChild(document.createTextNode(d.status || "—"));
+      }
+      body.innerHTML = "";
+      d.entries.forEach(function (e) {
+        var tr = document.createElement("tr");
+        tr.appendChild(cell(e.range_ist || e.ist || "", "mono"));
+        tr.appendChild(cell(e.range_utc || e.utc || "", "mono"));
+        var td = document.createElement("td");
+        var span = document.createElement("span");
+        var label = pillFor(e.status);
+        span.className = "pill " + (label === "no change" ? "ok" : label === "baseline" ? "info" : "warn");
+        span.textContent = label;
+        td.appendChild(span);
+        tr.appendChild(td);
+        tr.appendChild(cell(e.note || ""));
+        body.appendChild(tr);
+      });
+      var details = document.getElementById("watch-details");
+      var wsum = document.getElementById("watch-summary");
+      var lastchk = d.last_checked_ist || d.last_checked_utc || "—";
+      var findings = (d.entries || []).filter(function (en) {
+        var st = (en.status || "").toLowerCase();
+        return st.indexOf("no change") === -1 && st.indexOf("baseline") === -1;
+      });
+      if (wsum) {
+        wsum.textContent = findings.length
+          ? findings.length + " finding" + (findings.length > 1 ? "s" : "") + " · last checked " + lastchk
+          : "no findings · last checked " + lastchk;
+      }
+      if (details) { if (findings.length) details.open = true; else details.open = false; }
+    })
+    .catch(function (err) {
+      if (status) status.textContent = "Watcher log unavailable (" + err.message + ") — read aster-dm-redwire-watch.json.";
+    });
+})();
+</script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/breachverify/count" async src="https://stats.cashlessconsumer.in/breachverify/count.js"></script>
+</body>
+</html>

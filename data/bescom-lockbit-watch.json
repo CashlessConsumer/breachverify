@@ -2,19 +2,19 @@
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
   "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established · LockBit 3.0 family attribution disputed (InternalTool2M analysis, 29 Dec)",
-  "last_checked_utc": "2026-12-30T17:56:58Z",
-  "last_checked_ist": "2026-12-30 23:26 IST",
+  "last_checked_utc": "2026-12-30T18:59:22Z",
+  "last_checked_ist": "2026-12-31 00:29 IST",
   "entries": [
     {
-      "utc": "2026-12-30T17:56:58Z",
-      "ist": "2026-12-30 23:26 IST",
+      "utc": "2026-12-30T18:59:22Z",
+      "ist": "2026-12-31 00:29 IST",
       "from_utc": "2026-12-30T06:56:46Z",
       "from_ist": "2026-12-30 12:26 IST",
-      "range_utc": "2026-12-30T06:56:46Z – 2026-12-30T17:56:58Z",
-      "range_ist": "2026-12-30 12:26 IST – 2026-12-30 23:26 IST",
-      "checks": 12,
+      "range_utc": "2026-12-30T06:56:46Z – 2026-12-30T18:59:22Z",
+      "range_ist": "2026-12-30 12:26 IST – 2026-12-31 00:29 IST",
+      "checks": 13,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-30 12:26 IST to 2026-12-30 23:26 IST (12 probes). Last probe: ransomware.live searchvictims/BESCOM 404 ('No victims found'); RansomLook /api/search/BESCOM 404; recent 100-row victim lists on both clean (only 'mccabes.com' substring). bescom.org and srtpv.bescom.org time out (000, 20 s) from ocitwo, control example.com 200. Google News RSS: newest BESCOM item still 28 Dec 11:35 UTC (CXO Digitalpulse). web_search (news, 1 day) for BESCOM ransomware / LockBit FIR cyber / solar rooftop portal down: no BESCOM story. x_search since 30 Dec: no post from @TheThreatWire, @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT or @blrcitypolice on BESCOM; only @DFIR_Radar's 30 Dec 00:02 UTC InternalTool2M relay (already logged) and @xsuchanti's 16:36 UTC incident-thread mention. CERT-In home and AdvisoryHomepage.jsp (200, via ocitwo) carry no BESCOM/LockBit entry; no FIR/complaint copy, BESCOM press release or police/state statement published."
+      "note": "Nothing new found from 2026-12-30 12:26 IST to 2026-12-31 00:29 IST (13 probes). Last probe: ransomware.live searchvictims/BESCOM 404; RansomLook /api/search/BESCOM 404; recent 100-row lists on both show no BESCOM row (only 'mccabes.com' substring). bescom.org and srtpv.bescom.org time out (000, 20 s) from sandbox and ocitwo, control example.com 200. Google News RSS newest item still 28 Dec 11:35 UTC. web_search (news, 1 day) for BESCOM ransomware / LockBit FIR cyber / solar rooftop portal down: no new story. x_search since 30 Dec: no post from @TheThreatWire, @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT or @blrcitypolice on BESCOM (only routine helpline replies); @xsuchanti 30 Dec incident-thread mention already logged. CERT-In home and AdvisoryHomepage.jsp (200, via ocitwo) carry no BESCOM/LockBit entry; no FIR/complaint copy, BESCOM press release or police/state statement."
     },
     {
       "utc": "2026-12-30T06:02:46Z",

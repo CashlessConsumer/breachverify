@@ -2,19 +2,19 @@
   "claim": "CloudSEK × WhiteArmor claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/cloudsek-whitearmor.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-30T07:53:00Z",
-  "last_checked_ist": "2026-12-30 13:23 IST",
+  "last_checked_utc": "2026-12-30T08:53:00Z",
+  "last_checked_ist": "2026-12-30 14:23 IST",
   "entries": [
     {
-      "utc": "2026-12-30T07:53:00Z",
-      "ist": "2026-12-30 13:23 IST",
+      "utc": "2026-12-30T08:53:00Z",
+      "ist": "2026-12-30 14:23 IST",
       "from_utc": "2026-12-28T10:00:00Z",
       "from_ist": "2026-12-28 15:30 IST",
-      "range_utc": "2026-12-28T10:00:00Z – 2026-12-30T07:53:00Z",
-      "range_ist": "2026-12-28 15:30 IST – 2026-12-30 13:23 IST",
-      "checks": 15,
+      "range_utc": "2026-12-28T10:00:00Z – 2026-12-30T08:53:00Z",
+      "range_ist": "2026-12-28 15:30 IST – 2026-12-30 14:23 IST",
+      "checks": 16,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-28 15:30 IST to 2026-12-30 13:23 IST (15 probes). Last probe: Trackers unchanged: ransomware.live searchvictims/cloudsek sha b60f2f44… (byte-identical to the 27 Dec 11:54 capture; data_size “18 GB”, description 1,285 chars sha 7d3a4bbd…, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, country blank, ransom null, no magnet, same screenshot); recentvictims (100 rows; window 2026-12-27T09:39Z to 2026-12-30T03:25Z) and RansomLook /api/recent (100 rows; window 2026-12-28 13:15 to 2026-12-30 07:15 UTC) carry no CloudSEK row; RansomLook group/whitearmor 48 posts (newest still “Klinikk Hausken”, 2026-12-28 14:19:28 UTC), CloudSEK row unchanged (link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false, description 1,285 chars sha 7d3a4bbd…), group onion location title “WhiteArmor”, available true (lastscrape 2026-12-30 07:04:13 UTC); ransomware.live group profile byte-identical (sha b424e755…); victim page HTTP 200, 58,650 B (Updated: 2026-12-30 07:50 UTC, “Data claimed 18 GB”). Onion partly reachable over Tor (9060 and 9150 listening): index / returned an empty reply (curl 52) on 9060 and timed out on 9150; /post/cracks-in-the-cloud on 9060 returned HTTP 302 → /wa-verify?next=… — a “Human verification” captcha page (HTTP 200, 5,596 B sha 10c9fcb3…; not solved, no form submitted), and timed out on 9150. Post content not observable; no file count, size, hash, deadline, price or download link seen. whitearmor.cc still not resolving (NXDOMAIN). cloudsek.com 301 → www.cloudsek.com HTTP 200 (237,067 B sha 7d21c131…); /blog (213,421 B, sha 4d166de8…) and /cloudsek-updates (170,078 B, sha 0e7b3749…) HTTP 200, same sizes as the 07:00 capture, only the 17 Dec “Cracks in the Armor” article; no statement on the claim. News: relays only (CN-SEC Chinese article on the BreachVerify L3 page — files real, 18 GB false — and reposts; ferdousazad, Zubiqo, Mallory, Techalvo, shattered.io, startupspotlightindia, theartofservice, Nation Press, ThreatCluster, cybernexora, dailyaibrief, nstartup, MitchelLake, Yahoo Taiwan/商傳媒, Tholth and Neha Dhone Instagram, DailyDarkWeb and Ghost St Badmus X posts); no report with its own evidence; no CERT-In/PIB advisory."
+      "note": "Nothing new found from 2026-12-28 15:30 IST to 2026-12-30 14:23 IST (16 probes). Last probe: Trackers unchanged: ransomware.live searchvictims/cloudsek sha b60f2f44… (byte-identical to the 27 Dec 11:54 capture; data_size “18 GB”, description 1,285 chars sha 7d3a4bbd…, attackdate 2026-12-22T19:41Z, discovered 21:15:47Z, country blank, ransom null, no magnet, same screenshot); recentvictims (100 rows; window 2026-12-27T09:39Z to 2026-12-30T03:25Z) and RansomLook /api/recent (100 rows; window 2026-12-28 17:04 to 2026-12-30 09:44 UTC) carry no CloudSEK row; RansomLook group/whitearmor 48 posts (newest still “Klinikk Hausken”, 2026-12-28 14:19:28 UTC), CloudSEK row unchanged (link /post/cracks-in-the-cloud, magnet null, screen screenshots/whitearmor/Cracks in the Cloud.png, private false, description 1,285 chars sha 7d3a4bbd…), group onion location title “WhiteArmor”, available true (lastscrape 2026-12-30 08:05:44 UTC); ransomware.live group profile byte-identical (sha b424e755…; location title “Verification”, available true); victim page HTTP 200, 58,650 B (Updated: 2026-12-30 08:20 UTC, “Data claimed 18 GB”). Onion unreachable over Tor this run (9060 and 9150 listening; 6 GET attempts on / and /post/cracks-in-the-cloud across both ports timed out, curl 28); post content not observable. whitearmor.cc still not resolving (NXDOMAIN). cloudsek.com 301 → www.cloudsek.com HTTP 200 (237,067 B); /blog (213,421 B) and /cloudsek-updates (170,078 B) HTTP 200, only the 17 Dec “Cracks in the Armor” article (blog cards rotated, no new post); no statement on the claim. News: relays only (CN-SEC Chinese article on the BreachVerify L3 page — files real, 18 GB false — and reposts; ET Now, Nation Press, TMC Insight, cybernexora, MENAFN/IANS, newkerala, thehawk, startupspotlightindia, Mallory, MitchelLake, theartofservice, ferdousazad, gazetebirlik, Yahoo Taiwan/LINE Today, Tholth Instagram, DailyDarkWeb and NationPress X posts); no report with its own evidence; no CERT-In/PIB advisory."
     },
     {
       "utc": "2026-12-28T09:30:00Z",

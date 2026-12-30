@@ -2,19 +2,19 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-29T23:52:00Z",
-  "last_checked_ist": "2026-12-30 05:22 IST",
+  "last_checked_utc": "2026-12-30T01:50:00Z",
+  "last_checked_ist": "2026-12-30 07:20 IST",
   "entries": [
     {
-      "utc": "2026-12-29T23:52:00Z",
-      "ist": "2026-12-30 05:22 IST",
+      "utc": "2026-12-30T01:50:00Z",
+      "ist": "2026-12-30 07:20 IST",
       "from_utc": "2026-12-28T16:50:00Z",
       "from_ist": "2026-12-28 22:20 IST",
-      "range_utc": "2026-12-28T16:50:00Z – 2026-12-29T23:52:00Z",
-      "range_ist": "2026-12-28 22:20 IST – 2026-12-30 05:22 IST",
-      "checks": 23,
+      "range_utc": "2026-12-28T16:50:00Z – 2026-12-30T01:50:00Z",
+      "range_ist": "2026-12-28 22:20 IST – 2026-12-30 07:20 IST",
+      "checks": 25,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-28 22:20 IST to 2026-12-30 05:22 IST (23 probes). Last probe: Telegram @naxalitescyberforce2 public preview 14 messages (ids 49–113), max id 113 (28 Dec 15:43:08 UTC) — claim posts unchanged: latest claim post still msg 113 (28 Dec 15:43 UTC \"A Call to All Naxals\" 31 December countdown, already alerted) and msg 89 (23 Dec 12:51 UTC \"31 December, We Publish\"); preview 87,751 B sha256 b4cbcbf02d507a42…; sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still 0 message widgets (control @durov 20 widgets, max id 585); no ransomware.live \"naxal*\" or \"coal*\" group (463) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/naxal (all 404 no victims), RansomLook groups 691, no search hit for coalfields/naxalites/coal india/coalindia/naxal; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim (news search returns company knowledge-cards, option pages and unrelated items only; X search since 28 Dec returns no relevant post); pacms.coalindia.in still NXDOMAIN (Google and Cloudflare DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (WAF/bot block baseline, no notice); www.nclcil.in 403 (baseline); breachverify page 200."
+      "note": "Nothing new found from 2026-12-28 22:20 IST to 2026-12-30 07:20 IST (25 probes). Last probe: Telegram @naxalitescyberforce2 public preview 15 messages (ids 50–120), max id 120 (29 Dec 23:53:01 UTC bot-spam line) — claim posts unchanged: latest claim post still msg 113 (28 Dec 15:43 UTC \"A Call to All Naxals\" 31 December countdown, already alerted) and msg 89 (23 Dec 12:51 UTC \"31 December, We Publish\"); preview 92,160 B sha256 9eff938236a5a24a…; sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each); old @naxalitescyberforce and @naxalitescyberforce1 still 0 message widgets (control @durov 20 widgets); no ransomware.live \"naxal*\" or \"coal*\" group (463) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/naxal/eastern coalfields (all 404 no victims), RansomLook groups 691, no search hit for coalfields/naxalites/coal india/coalindia/naxal; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim (news search returns CIL/NCL/Ministry knowledge-cards, Chinakuri coverage, cybersec year-enders and unrelated items only; X search since 28 Dec returns no relevant post); pacms.coalindia.in still NXDOMAIN (Google and Cloudflare DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (WAF/bot block baseline, no notice); www.nclcil.in 403 (baseline); breachverify page 200."
     },
     {
       "utc": "2026-12-28T15:50:00Z",

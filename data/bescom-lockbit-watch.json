@@ -2,19 +2,19 @@
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
   "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established",
-  "last_checked_utc": "2026-12-30T02:55:00Z",
-  "last_checked_ist": "2026-12-30 08:25 IST",
+  "last_checked_utc": "2026-12-30T04:59:51Z",
+  "last_checked_ist": "2026-12-30 10:29 IST",
   "entries": [
     {
-      "utc": "2026-12-30T02:55:00Z",
-      "ist": "2026-12-30 08:25 IST",
+      "utc": "2026-12-30T04:59:51Z",
+      "ist": "2026-12-30 10:29 IST",
       "from_utc": "2026-12-26T17:58:04Z",
       "from_ist": "2026-12-26 23:28 IST",
-      "range_utc": "2026-12-26T17:58:04Z – 2026-12-30T02:55:00Z",
-      "range_ist": "2026-12-26 23:28 IST – 2026-12-30 08:25 IST",
-      "checks": 33,
+      "range_utc": "2026-12-26T17:58:04Z – 2026-12-30T04:59:51Z",
+      "range_ist": "2026-12-26 23:28 IST – 2026-12-30 10:29 IST",
+      "checks": 34,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-26 23:28 IST to 2026-12-30 08:25 IST (33 probes). Last probe: ransomware.live searchvictims/BESCOM 404 ('No victims found') and RansomLook /api/search/BESCOM 404; recent-victim lists (100 rows each) contain no BESCOM row (one 'mccabescom.png' filename false positive); bescom.org and srtpv.bescom.org still 000/timeout (20 s) from ocitwo with control example.com 200, and 000 from the sandbox; Google News RSS (3-day window) has no BESCOM item newer than 28 Dec 11:35 UTC; CERT-In pages show no BESCOM/LockBit entry; x_search since 29 Dec: no post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @TheThreatWire on BESCOM; no FIR/complaint copy, BESCOM press release or police/state statement."
+      "note": "Nothing new found from 2026-12-26 23:28 IST to 2026-12-30 10:29 IST (34 probes). Last probe: ransomware.live searchvictims/BESCOM 404 ('No victims found') and RansomLook /api/search/BESCOM 404; recent-victim lists (100 rows each) contain no BESCOM row (one 'mccabes.com' filename false positive); bescom.org and srtpv.bescom.org still time out (000, 20 s) from ocitwo with control example.com 200; Google News RSS (3-day window) has no BESCOM item newer than 28 Dec 11:35 UTC; web_search (news, 1 day) returns only syndicated restatements of the 26–28 Dec reports; CERT-In pages return no BESCOM/LockBit entry; x_search since 28 Dec: no post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @TheThreatWire on BESCOM; no FIR/complaint copy, BESCOM press release or police/state statement."
     },
     {
       "utc": "2026-12-26T15:36:21Z",

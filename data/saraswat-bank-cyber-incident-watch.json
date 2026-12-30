@@ -1,0 +1,15 @@
+{
+  "claim": "Saraswat Co-operative Bank × cyber incident, digital channels on hold (entity statement, 27 Dec 2026)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/saraswat-bank-cyber-incident.html",
+  "status": "incident confirmed by entity · digital channels on hold · cause and scope not disclosed · no data breach established",
+  "last_checked_utc": "2026-12-30T09:00:00Z",
+  "last_checked_ist": "2026-12-30 14:30 IST",
+  "entries": [
+    {
+      "utc": "2026-12-30T09:00:00Z",
+      "ist": "2026-12-30 14:30 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: Saraswat Bank X statement 27 Dec 2026 07:02 UTC (status 2137081784768901266) — retail and corporate mobile banking, internet banking and website 'temporarily put on hold as a matter of precaution due to a cyber incident. No customer account is impacted'; @TheThreatWire 2137100387652149338 08:16 UTC. MD & CEO Arti Patil to HT: accounts unaffected, aim to restart Monday; forensic auditors called in; The Hindu/PTI: branch operations resumed 28 Dec; PTI: ATM withdrawals affected, forensic audit underway, RBI 'reportedly' informed (not confirmed). Checks 30 Dec 09:00 UTC: saraswatbank.com 302→www.saraswat.bank.in 504 (cert expired 3 Dec 2026), saraswat.bank.in 504; last @SaraswatBank post still the 27 Dec notice; ransomware.live /v2/searchvictims/saraswat 'No victims found'; RansomLook q=saraswat no posts; Breach House India no row; no CERT-In advisory; no data breach established."
+    }
+  ]
+}

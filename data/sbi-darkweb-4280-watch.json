@@ -1,0 +1,15 @@
+{
+  "claim": "State Bank of India × October 2026 dark-web data exposure (Lok Sabha reply, 4,280 customers)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/sbi-darkweb-4280.html",
+  "status": "data exposure confirmed by government reply and bank filing · 4,280 customers (28 Dec 2026) vs 3,897 records (21 Oct 2026) vs ~3.75 lakh records surfaced · no leak-site card",
+  "last_checked_utc": "2026-12-30T09:00:00Z",
+  "last_checked_ist": "2026-12-30 14:30 IST",
+  "entries": [
+    {
+      "utc": "2026-12-30T09:00:00Z",
+      "ist": "2026-12-30 14:30 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: Lok Sabha written reply 28 Dec 2026 (MoS Finance Pankaj Chaudhary, reported by CNBC TV18 20:47 IST) — CERT-In observed exposure of certain SBI records on the dark web in October 2026, informed the bank, shared remedial measures; 4,280 customers affected; customers notified by SMS/email/WhatsApp after an independent forensic investigation; no material impact on operations. SBI Reg 30 filing 21 Oct 2026 (alerts 16 Oct from threat-intel provider, Defence Cyber Agency, CERT-In): ~3.75 lakh records surfaced, 3,897 customer records with PII, no passwords/PINs/OTPs. Maharashtra Cyber arrested a 20-year-old Kerala student on 11 Dec 2026 (FIR Belapur PS). @TheThreatWire posts 2137742884233240824 and 2137777673808249033 (29 Dec). Checks 30 Dec: ransomware.live/RansomLook no SBI row for this incident; Breach House India no October 2026 SBI row; no CERT-In advisory; sbi.co.in 301→sbi.bank.in (404), onlinesbi.sbi 200; count discrepancy (3,897 → 4,280) unexplained."
+    }
+  ]
+}

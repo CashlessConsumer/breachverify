@@ -12,6 +12,46 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## State Bank of India × October 2026 dark-web data exposure (Lok Sabha reply, 4,280 customers) — https://breachverify.cashlessconsumer.in/pages/sbi-darkweb-4280.html
+
+28 Dec 2026: a written reply in the Lok Sabha by Minister of State for Finance Pankaj Chaudhary said
+CERT-In observed the exposure of certain State Bank of India records on the dark web in October 2026,
+informed the bank and shared remedial measures, and that 4,280 customers were affected; after an
+independent forensic investigation SBI notified affected customers by SMS, email and WhatsApp, and
+there was no material impact on operations, financial performance or business continuity. Reported by
+CNBC TV18 at 20:47 IST (and NDTV Profit, Financial Express, Firstpost, India Today, Digit);
+@TheThreatWire relayed it on 29 Dec 2026 (posts 2137742884233240824 and 2137777673808249033). The
+reply sits on SBI's own Regulation 30 filing of 21 Oct 2026 ("Incident involving Data Loss"): alerts
+on 16 Oct from its threat-intelligence provider, the Defence Cyber Agency and CERT-In; ~3.75 lakh
+records on the dark web; a preliminary analysis of 3,897 customer records with PII (names, registered
+mobile numbers, date of birth, gender, email, residential addresses; no passwords, PINs or OTPs;
+CERT-In-empanelled forensic agency). Maharashtra Cyber arrested a 20-year-old Kerala student on 11 Dec
+2026 (FIR Belapur PS; police described ~3.75 lakh records linked to about 3,500 customers; Times of
+India cites 4,280). Checks 30 Dec 2026: no SBI card on ransomware.live or RansomLook for this
+incident; no October 2026 SBI row on Breach House India; no CERT-In advisory; sbi.co.in 301-redirects
+to sbi.bank.in (404 page), onlinesbi.sbi returns 200 at onlinesbi.sbi.bank.in; no incident notice
+seen. Level: L4 corroborated (government reply + SBI filing; L5 reporting) — data exposure confirmed;
+the jump from 3,897 to 4,280 and the data fields involved are unexplained. Watcher log:
+data/sbi-darkweb-4280-watch.json.
+
+## Saraswat Co-operative Bank × cyber incident, digital channels on hold (entity statement, 27 Dec 2026) — https://breachverify.cashlessconsumer.in/pages/saraswat-bank-cyber-incident.html
+
+27 Dec 2026 07:02 UTC: Saraswat Co-operative Bank posted on X (status 2137081784768901266) that its
+retail and corporate mobile banking, internet banking and website were "temporarily put on hold as a
+matter of precaution due to a cyber incident. No customer account is impacted. Bank will restore the
+services shortly." @TheThreatWire relayed it at 08:16 UTC (status 2137100387652149338). MD & CEO Arti
+Patil told Hindustan Times no customer account was impacted, the bank aimed to restart digital
+services by Monday morning, and IT and forensic auditors were called in; The Hindu and PTI reported
+branch operations resumed on Monday 28 Dec, PTI noting ATM cash withdrawals were affected, a forensic
+audit underway, and the bank "reportedly" informing the RBI and other authorities (not confirmed).
+No cause, systems, data impact or restoration confirmation given. Checks 30 Dec 2026 09:00 UTC:
+saraswatbank.com 302 → www.saraswat.bank.in → HTTP 504 (certificate on *.saraswatbank.com expired
+3 Dec 2026); saraswat.bank.in HTTP 504; @SaraswatBank's latest post is still the 27 Dec notice;
+ransomware.live /v2/searchvictims/saraswat "No victims found"; RansomLook q=saraswat no posts; no
+Breach House India row; no CERT-In advisory. Level: L4 corroborated by the entity (with L5 reporting)
+— incident confirmed, cause and any data breach not established. Watcher log:
+data/saraswat-bank-cyber-incident-watch.json.
+
 ## Aster DM Healthcare × Redwire leak-site claim — https://breachverify.cashlessconsumer.in/pages/aster-dm-redwire.html
 
 22 Dec 2026 21:36 UTC: ransomware.live recorded a Redwire leak-site card "Aster DM Healthcare"

@@ -2,19 +2,19 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2026-12-30T19:20:00Z",
-  "last_checked_ist": "2026-12-31 00:50 IST",
+  "last_checked_utc": "2026-12-30T20:23:00Z",
+  "last_checked_ist": "2026-12-31 01:53 IST",
   "entries": [
     {
-      "utc": "2026-12-30T19:20:00Z",
-      "ist": "2026-12-31 00:50 IST",
+      "utc": "2026-12-30T20:23:00Z",
+      "ist": "2026-12-31 01:53 IST",
       "from_utc": "2026-12-25T00:20:00Z",
       "from_ist": "2026-12-25 05:50 IST",
-      "range_utc": "2026-12-25T00:20:00Z – 2026-12-30T19:20:00Z",
-      "range_ist": "2026-12-25 05:50 IST – 2026-12-31 00:50 IST",
-      "checks": 104,
+      "range_utc": "2026-12-25T00:20:00Z – 2026-12-30T20:23:00Z",
+      "range_ist": "2026-12-25 05:50 IST – 2026-12-31 01:53 IST",
+      "checks": 105,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-25 05:50 IST to 2026-12-31 00:50 IST (104 probes). Last probe: x_search (since 30 Dec, @UIDAI/@TheThreatWire/@DailyDarkWeb): no ICMR/100K sample/FracturedShop/resituated posts; @TheThreatWire and @DailyDarkWeb no posts on 30 Dec; @UIDAI only routine support replies on OTP/mobile-number updates (e.g. 2138264831342055448, 2138264406064857163, 2138264169099255883), no new statement. 3 news searches (topic=news, time_range=day): noise only. t.me/s/FracturedShop 200 (25,663 B): still only the two 7 Jun 2026 service messages, zero posts. icmr.gov.in 200 (182,108 B): 0 breach/leak/aadhaar/fracturedshop/uidai/ransom hits. uidai.gov.in via ocitwo 200 (555,466 B, /en): 0 ICMR/breach/fracturedshop/ransom hits; 'leak' hits are the 'Aadhaar helps plug leakages in service delivery' video tagline. ransomware.live unchanged (single 2025-03-17 babuk2 row icmr.gov.in, data_size null); RansomLook /api/search/ICMR 404. CERT-In PUBVLNOTES01 (53,737 B) and PUBADVLIST (75,391 B) via ocitwo 200, 0 ICMR/UIDAI/Aadhaar/FracturedShop hits. File not downloaded or viewed."
+      "note": "Nothing new found from 2026-12-25 05:50 IST to 2026-12-31 01:53 IST (105 probes). Last probe: x_search (since 30 Dec, @UIDAI/@TheThreatWire/@DailyDarkWeb): no ICMR/100K sample/FracturedShop/resituated posts; @TheThreatWire only its 29 Dec post 2137979778615644616 on the Ahmedabad APK-arrest case (mentions Aadhaar, not ICMR); @UIDAI only routine support reply 2138264406064857163 on mobile-number updates, no new statement; @DailyDarkWeb nothing. 3 news searches (topic=news, time_range=day): noise only. t.me/s/FracturedShop 200 (25,665 B): still only the two 7 Jun 2026 service messages (created, renamed), zero posts. icmr.gov.in 200 (182,108 B): 0 breach/leak/aadhaar/fracturedshop/uidai/ransom hits. uidai.gov.in via ocitwo 200 (556,287 B): 0 ICMR/breach/fracturedshop/ransom hits. ransomware.live unchanged (single 2025-03-17 babuk2 row icmr.gov.in, data_size null); RansomLook /api/search/ICMR 404. CERT-In PUBVLNOTES01 (53,737 B) and PUBADVLIST (75,391 B) via ocitwo 200, 0 ICMR/UIDAI/Aadhaar/FracturedShop hits (JS-rendered listing). File not downloaded or viewed."
     },
     {
       "utc": "2026-12-24T23:30:00Z",

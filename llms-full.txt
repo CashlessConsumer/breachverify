@@ -12,6 +12,31 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## Jio Payments Bank × cyber incident in a Business Correspondent vendor system (entity filing, 30 Dec 2026) — https://breachverify.cashlessconsumer.in/pages/jio-payments-bank-vendor-breach.html
+
+30 Dec 2026: Jio Financial Services told NSE and BSE that its wholly owned subsidiary Jio Payments Bank
+detected a cyber incident on 19 December 2026 in a vendor system used to manage the bank's Business
+Correspondent network. The affected system was shut down within 32 minutes; forensic investigation,
+root-cause analysis and remediation were completed; CERT-In and RBI CSITE-RBI were informed; the company
+says no material impact and nothing undisclosed under SEBI LODR 2015 (clarification issued in reply to
+exchange queries dated 29 Dec about reports alleging ₹3.63 crore was siphoned off in 17 minutes; quoted
+by PTI via YourStory and IANS via BizzBuzz/MorungExpress). @TheThreatWire summed up the filing on X at
+10:50 UTC, 30 Dec 2026 (status 2138226115303117035, no link): "Jio Payments Bank reported a cyber
+incident on Dec 30, 2026 involving a vendor system used to manage its Business Correspondent network.
+Affected system shut down within 32 minutes... Incident originally identified on December 19, 2026 and
+reported to CERT-In and RBI CSITE. No material impact... part of the December 2026 India banking
+cyberattack wave." Media reports of a Navi Mumbai Cyber Police FIR (filed 24 Dec by the bank's nodal
+manager) say 110–111 unauthorised IMPS transfers moved ₹3.63 crore on 19 Dec between 14:48 and 15:05 IST
+from virtual accounts of Business Correspondent agents via the system of vendor EpikInDiFi Software &
+Solutions; about ₹68 lakh has been frozen in mule accounts; ordinary customer accounts were not the
+entry point; the filing did not confirm the amount. Checks 30 Dec 2026 ~15:20 UTC: jiopaymentsbank.com
+(49.40.25.24) timed out over HTTPS and HTTP from the sandbox and from ocitwo (Mumbai) — no status code;
+jfs.in HTTP 200; ransomware.live /v2/searchvictims/EpikInDiFi "No victims found"; RansomLook q=Jio
+Payments Bank and EpikInDiFi no posts; no Breach House India row; no CERT-In advisory; no leak-site card.
+Level: L4 corroborated by the parent's exchange clarification (L5 reporting by PTI, IANS, ET; the fraud
+amount is L5 reporting of an FIR) — incident confirmed, no data breach alleged or established. Watcher
+log: data/jio-payments-bank-vendor-breach-watch.json.
+
 ## State Bank of India × October 2026 dark-web data exposure (Lok Sabha reply, 4,280 customers) — https://breachverify.cashlessconsumer.in/pages/sbi-darkweb-4280.html
 
 28 Dec 2026: a written reply in the Lok Sabha by Minister of State for Finance Pankaj Chaudhary said

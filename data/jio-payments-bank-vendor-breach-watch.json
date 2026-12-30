@@ -1,0 +1,15 @@
+{
+  "claim": "Jio Payments Bank × entity filing · cyber incident · vendor system · police FIR (30 Dec 2026)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/jio-payments-bank-vendor-breach.html",
+  "status": "incident confirmed by parent company (L4) · vendor system for BC network · ₹3.63 crore IMPS fraud reported in FIR, not confirmed by company · no data breach alleged",
+  "last_checked_utc": "2026-12-30T15:25:00Z",
+  "last_checked_ist": "2026-12-30 20:55 IST",
+  "entries": [
+    {
+      "utc": "2026-12-30T15:25:00Z",
+      "ist": "2026-12-30 20:55 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: JFS stock-exchange clarification 30 Dec 2026 — Jio Payments Bank cyber incident identified 19 Dec 2026 in a vendor system managing the Business Correspondent network; system shut down within 32 minutes; forensic investigation, root-cause analysis and remediation complete; CERT-In and RBI CSITE-RBI informed; no material impact; nothing undisclosed under SEBI LODR. Reports of a Navi Mumbai Cyber Police FIR (filed 24 Dec) say 110–111 unauthorised IMPS transfers moved ₹3.63 crore on 19 Dec 14:48–15:05 IST via vendor EpikInDiFi Software & Solutions; ~₹68 lakh frozen; company filing did not confirm the amount. @TheThreatWire 2138226115303117035, 30 Dec 10:50 UTC, no link. Checks 30 Dec ~15:20 UTC: jiopaymentsbank.com 49.40.25.24 timed out from sandbox and ocitwo (India); jfs.in 200; ransomware.live searchvictims EpikInDiFi 'No victims found', Jio no Jio Payments Bank card; RansomLook q=Jio Payments Bank / EpikInDiFi empty; Breach House India no Jio row; no CERT-In advisory; no leak-site card, no data breach established."
+    }
+  ]
+}

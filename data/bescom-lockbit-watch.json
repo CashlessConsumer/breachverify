@@ -1,10 +1,16 @@
 {
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
-  "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established",
-  "last_checked_utc": "2026-12-30T04:59:51Z",
-  "last_checked_ist": "2026-12-30 10:29 IST",
+  "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established · LockBit 3.0 family attribution disputed (InternalTool2M analysis, 29 Dec)",
+  "last_checked_utc": "2026-12-30T06:02:46Z",
+  "last_checked_ist": "2026-12-30 11:32 IST",
   "entries": [
+    {
+      "utc": "2026-12-30T06:02:46Z",
+      "ist": "2026-12-30 11:32 IST",
+      "status": "update",
+      "note": "Update — different malware-family attribution: OALABS Research, 'InternalTool2M (LockBit 3.0 Imposter)' (29 Dec 2026, research.openanalysis.net), says the publicly reported BESCOM details (24 Dec 3–3.30 p.m. window; '.lockbit' extension; LOCKBIT-README.md note in each folder; MySQL stopped before encryption; 'LOCKBIT 3.0' note title) fit InternalTool2M — C++ ransomware posing as LockBit 3.0, builds compiled 22 Dec and 24 Dec 05:27 UTC — better than original LockBit 3.0; explicitly not proof (no sample, hash, Tor address or note text from the BESCOM attack published; note filename or LBG1 marker would confirm; nothing links InternalTool2M to the LockBit group). Relayed by @DFIR_Radar 30 Dec 00:02 UTC. Page updated with the attribution caveat; level stays L5 for the incident. Still no leak-site card (ransomware.live searchvictims/BESCOM 404, RansomLook search/BESCOM 404; recent 100-row lists show no BESCOM row — one 'mccabes.com' false positive); bescom.org and srtpv.bescom.org time out (000, 20 s) from ocitwo with control example.com 200; CERT-In pages (via ocitwo) carry no BESCOM/LockBit entry; Google News RSS has no item newer than 28 Dec 11:35 UTC; web_search (news, 1 day) shows only aggregator restatements (Yehey, Strongthium, CyberSIXT); no FIR/complaint copy, BESCOM press release or police/state statement."
+    },
     {
       "utc": "2026-12-30T04:59:51Z",
       "ist": "2026-12-30 10:29 IST",

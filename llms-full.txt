@@ -66,7 +66,11 @@ on ports 443 and 80; control example.com:443 opened. No ransomware.live or Ranso
 listing for BESCOM; no BESCOM statement on @NammaBESCOM / @mdbescom; no CERT-In advisory.
 Level: L5 published reporting (corroborated incident) — the complaint/FIR is reported by
 three newsrooms, the LockBit 3.0 label is the complaint's and no sample was analysed, and
-whether any data was taken is not established. Hourly watcher log:
+whether any data was taken is not established. Update 30 Dec 2026: OALABS Research,
+"InternalTool2M (LockBit 3.0 Imposter)" (29 Dec) says the public BESCOM details fit
+InternalTool2M, a LockBit-3.0-impersonating family, better than original LockBit 3.0 —
+explicitly not proof (no sample, hash or note text published). Family attribution disputed;
+no leak-site card, BESCOM statement or CERT-In advisory as of 30 Dec. Hourly watcher log:
 data/bescom-lockbit-watch.json.
 
 ## ICMR × "FracturedShop" Telegram claim — https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html

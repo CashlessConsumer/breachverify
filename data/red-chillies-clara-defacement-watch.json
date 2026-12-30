@@ -1,0 +1,15 @@
+{
+  "claim": "Red Chillies Entertainment (redchillies.com) and Redchillies.vfx (redchilliesvfx.com) × 'Hacked by Clara' website defacement claims (29–30 Dec 2026)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/red-chillies-clara-defacement.html",
+  "status": "29 Dec redchillies.com defacement: L5 published reporting, no official confirmation · 30 Dec Redchillies.vfx defacement: L1 single-source, not established · no data leak, sample or leak-site card",
+  "last_checked_utc": "2026-12-30T20:55:00Z",
+  "last_checked_ist": "2026-12-31 02:25 IST",
+  "entries": [
+    {
+      "utc": "2026-12-30T20:55:00Z",
+      "ist": "2026-12-31 02:25 IST",
+      "status": "baseline",
+      "note": "Baseline from desk verification. Claim: @TheThreatWire 29 Dec 2026 06:23 UTC (2137796656573935653, one photo) 'Shah Rukh Khan's production house Red Chillies Entertainment is HACKED!'; and 30 Dec 2026 15:22 UTC (2138294596643836005, one image) 'Hacked by Clara! Shah Rukh Khan's Red Chillies VFX website hacked today, a day after Red Chillies Entertainment was hacked... The site returned around 7:35 PM, then was hacked again at 7:39 PM. Official statement still awaited.' 29 Dec: >12 Indian outlets (NDTV Profit, Moneycontrol, Mint, News18, India Today, CNBC TV18, BusinessToday, Storyboard18, Firstpost, News9live, Cinema Express, 123telugu, Gulf News, Daily Jagran) reported the 'Hacked by Clara' page and unreachable site; News9live cites an unnamed source close to the production house confirming defacement; NDTV Profit says the company did not respond; no official statement; site reportedly back online later 29 Dec. 30 Dec: no news coverage found of a Redchillies.vfx defacement. Checks 30 Dec 2026 20:49–20:55 UTC: redchillies.com HTTP 200 (AmazonS3/CloudFront, last-modified 30 Dec 18:17:43 GMT, title 'Red Chillies Entertainment', 67,321 bytes, no 'Clara'); redchilliesvfx.com HTTP 200 with JS anti-bot interstitial 'One moment, please...'; ransomware.live /v2/searchvictims/redchillies 'No victims found'; RansomLook q=red chillies empty; Breach House India /country/IN (109 rows) no Red Chillies row; no CERT-In advisory; no leak-site card, sample, file tree or ransom demand."
+    }
+  ]
+}

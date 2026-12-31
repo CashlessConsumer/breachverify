@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-31T07:50:00Z",
-  "last_checked_ist": "2026-12-31 13:20 IST",
+  "last_checked_utc": "2026-12-31T08:50:00Z",
+  "last_checked_ist": "2026-12-31 14:20 IST",
   "entries": [
+    {
+      "utc": "2026-12-31T08:50:00Z",
+      "ist": "2026-12-31 14:20 IST",
+      "status": "no change",
+      "note": "no change: Telegram @naxalitescyberforce2 public preview 15 messages (ids 50–127), max id 127 (31 Dec 07:21:08 UTC \"Few Minutes from Now Huge Destruction\", already alerted) — no new post as of 08:50 UTC; latest claim post still msg 127 / msg 113 (28 Dec 15:43:08 UTC); preview 91,783 B sha256 b7deac3e526c71f8…; sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still generic 0-widget page (control @durov 20 widgets, max id 585); xforums.st thread checked via prior baseline (not re-fetched this run); no ransomware.live \"naxal*\" or \"coal*\" group (468) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/eastern/western/mahanadi/central/southern coalfields/naxal (all 404 no victims), RansomLook groups 695, no search hit for coalfields/naxalites/coal india/coalindia/naxal/eastern coalfields; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim (news returns CIL/NCL/Ministry knowledge-cards, Chinakuri Day-18 rescue/compensation pieces, Jio Payments Bank vendor-incident items and bank cyber round-ups only); X search since 30 Dec returns no relevant post; pacms.coalindia.in still NXDOMAIN (Google and Cloudflare DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200."
+    },
     {
       "utc": "2026-12-31T07:50:00Z",
       "ist": "2026-12-31 13:20 IST",

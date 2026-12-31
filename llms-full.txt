@@ -12,6 +12,35 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## DCB Bank × cyber security incident disclosure (SEBI LODR Regulation 30, entity filing, 31 Dec 2026) — https://breachverify.cashlessconsumer.in/pages/dcb-bank-cyber-incident.html
+
+31 Dec 2026: DCB Bank Limited (Mumbai; BSE 532772, NSE DCBBANK) filed a SEBI LODR Regulation 30 disclosure
+with BSE and NSE: it had detected a cyber security incident and "promptly initiated necessary precautionary
+and remedial measures"; "A detailed assessment is currently underway. There is no financial impact on any
+customer account. All banking services, including digital banking and payment services are functional"; "This
+disclosure is made as matter of good governance and there is no material impact as of now." The filing did not
+state the nature or origin of the incident, the systems affected, or whether any customer data was involved.
+Aggregator summaries give the filing reference CO:CS:RC:2026-27:219 and a BSE dissemination time of 19:31:40
+IST; the BSE announcements API returned HTTP 403 to this desk (sandbox and Indian vantage ocitwo), so the
+wording is quoted from news reports. @TheThreatWire posted a one-line relay at 15:35:04 UTC (21:05 IST; status
+2138660215151370276; text only, no link, no image; 0 likes, 0 reposts, 0 replies at 20:43 UTC): "India: DCB
+Bank Detects Cybersecurity Incident; Confirms No Customer Account Impact or Service Disruption". Newsrooms
+reporting the filing the same evening: CNBC TV18 20:28 IST (Asmi Saxena; "containment measures"),
+ANI/Economic Times 20:42 IST, IANS 21:13 IST (says the incident was detected internally), NDTV Profit,
+BusinessLine; The Statesman on X 16:55 UTC. Checks 2026-12-31 20:43–21:25 UTC (1 Jan 2027 02:13–02:55 IST):
+www.dcb.bank.in HTTP 200 from ocitwo (224,603 bytes, 203.196.200.184) and /about-us/investor-relations HTTP 200,
+but timed out from the sandbox; www.dcbindia.com and netbanking.dcb.bank.in do not resolve; no incident notice
+in the home or investor-relations HTML; ransomware.live /v2/searchvictims/dcb 6 rows none DCB Bank,
+/v2/searchvictims/dcb%20bank "No victims found", /v2/countryvictims/IN 621 rows and /v2/recentvictims 100 rows
+no DCB Bank; RansomLook /api/search?q=DCB%20Bank empty, /api/recent 100 rows none; Breach House India
+/country/IN (269,221 bytes) no DCB row; no CERT-In advisory, RBI statement or SEBI order found; no leak-site
+card, data sample or ransom demand. Context: Finance Ministry reply in the Rajya Sabha 29 Dec 2026 —
+RBI-regulated entities reported 384 cyber incidents in 2026 to 21 Dec vs 181 in 2025, reported losses
+Rs 419.23 crore vs Rs 76.08 crore; recent bank disclosures include Axis Bank (27 Dec) and Bandhan Bank (28 Dec).
+Rating: L4 corroborated by the entity's own filing (L5 reporting); "no customer impact" and "services
+functional" are entity-stated and not independently verified; no data breach is alleged by the bank or any
+claimant; data breach not established. Watcher log: data/dcb-bank-cyber-incident-watch.json.
+
 ## Chhattisgarh CPS pension portal (cps.cg.gov.in) × open /uploads/ directory claim — 16,112 nominee rows alleged (3 screenshots, 31 Dec 2026) — https://breachverify.cashlessconsumer.in/pages/chhattisgarh-cps-pension-uploads.html
 
 31 Dec 2026: @TheThreatWire posted at 04:45:35 UTC (10:15 IST; status 2138496768774168922, 1 like, 0 replies, 0

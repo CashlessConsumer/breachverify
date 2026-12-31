@@ -1,0 +1,15 @@
+{
+  "claim": "DCB Bank Limited × SEBI Regulation 30 disclosure of a cyber security incident (31 Dec 2026) — accounts and services said unaffected; nature, origin and data impact not disclosed",
+  "page": "https://breachverify.cashlessconsumer.in/pages/dcb-bank-cyber-incident.html",
+  "status": "incident confirmed by entity filing (L4) · no data breach alleged or established · no leak-site card",
+  "last_checked_utc": "2026-12-31T21:20:00Z",
+  "last_checked_ist": "2027-01-01 02:50 IST",
+  "entries": [
+    {
+      "utc": "2026-12-31T21:20:00Z",
+      "ist": "2027-01-01 02:50 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: @TheThreatWire post 2138660215151370276 (31 Dec 2026 15:35:04 UTC / 21:05 IST; text only, no link, no image; 0 likes, 0 reposts, 0 replies at capture 20:43 UTC): 'India: DCB Bank Detects Cybersecurity Incident; Confirms No Customer Account Impact or Service Disruption'. Underlying: DCB Bank SEBI LODR Regulation 30 filing dated 31 Dec 2026 (reported reference CO:CS:RC:2026-27:219) to BSE (532772) and NSE (DCBBANK) — incident detected, precautionary and remedial measures initiated, detailed assessment under way, 'no financial impact on any customer account', all banking services including digital banking and payment services functional, 'no material impact as of now'; nature, origin, systems affected and any data impact not disclosed. Reported by CNBC TV18 20:28 IST, ANI/Economic Times 20:42 IST, IANS 21:13 IST, NDTV Profit, BusinessLine. Checks 20:43–21:25 UTC (1 Jan 02:13–02:55 IST): BSE announcements API HTTP 403 (sandbox and ocitwo); www.dcb.bank.in HTTP 200 from ocitwo (224,603 B, 203.196.200.184) but timed out from sandbox; www.dcbindia.com NXDOMAIN; ransomware.live searchvictims/dcb 6 rows none DCB Bank, searchvictims/dcb bank 'No victims found', countryvictims/IN 621 rows and recentvictims 100 rows no DCB Bank; RansomLook search DCB Bank empty, q=dcb only unrelated, recent 100 rows none; Breach House India /country/IN (269,221 B) no DCB row; no CERT-In/RBI/SEBI statement beyond the filing; no leak-site card, sample or ransom demand."
+    }
+  ]
+}

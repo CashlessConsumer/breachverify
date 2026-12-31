@@ -12,6 +12,31 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## MCA (mca.gov.in) × Cyber Team Indonesia '3.4 MB MCA database' leak claim (card screenshot only, 31 Dec 2026) — https://breachverify.cashlessconsumer.in/pages/mca-cyber-team-indonesia.html
+
+31 Dec 2026: @TheThreatWire posted at 04:55:55 UTC (10:25 IST; status 2138499369208775072, one photo) relaying a
+Cyber Team Indonesia claim to have leaked a database "allegedly belonging to India's Ministry of Corporate Affairs
+(MCA)" — a 3.4 MB ZIP archive said to be shared through MediaFire; the post itself says authenticity, contents, source
+and extent remain unverified. The attached 492x651 card screenshot reads "GOVERNMENT OF INDIA / [+] BY : CYBER TEAM
+INDONESIA / [+] TYPE : LEAKED / [+] TARGET SITE: [blank] / [+] DATABASE : MCA / [+] SIZE FILE: 3,4 MB / [+] DB FILE:"
+and ends there; no MediaFire URL appears in the post text or is legible in the image. The post's t.co link resolves to
+mca.gov.in. The only reply (@d3v_underground, 06:49 UTC) says "you didn't even sensor the link...". No ransom demand,
+file name, file list or record count is stated. Checks 31 Dec 2026 08:27–08:40 UTC: mca.gov.in and /v3/ HTTP 403
+(Akamai bot filtering; also 403 earlier from the Indian vantage ocitwo); updownradar shows 0 reports in the last hour
+and 24 h, 3 in 30 days, last 29 Dec 2026; ransomware.live /v2/searchvictims/mca.gov.in 404, /v2/searchvictims/mca one
+US Technology row dated 2026-12-25 (not MCA India), /v2/countryvictims/IN (621 rows) and /v2/recentvictims (100 rows)
+no MCA row, /v2/group/cyberteamindonesia 404; RansomLook /api/search?q=Cyber+Team+Indonesia and q=mca.gov.in empty,
+/api/group/cyberteamindonesia 404; Breach House India /country/IN (268,883 bytes) no MCA or "corporate affairs" row; no
+MCA statement, CERT-In advisory, PIB note or news report found; no file downloaded, no sample viewed. Group: Cyber Team
+Indonesia — Indonesian hacktivist collective active since ~2021, Telegram-first, low-to-moderate capability (CyberAsia
+dossier; Brandefense ATLAS first seen 20 Jul 2026, last seen 24 Oct 2026, 8 countries incl. India); prior India-linked
+claims include 200,000 alleged ICMR records (4 Aug 2026) and a CSI India database (verification pending). Context: on
+30 Dec 2026 MCA extended the FY2025-26 AOC-4 filing deadline from 31 Dec 2026 to 31 Jan 2027 after ICSI's 28 Dec
+representation on MCA-21 V3 portal glitches (Business Standard); a 21 Dec 2026 Lok Sabha reply recorded 95.99 lakh
+forms filed in FY 2025-26. Rating: L1 captured (tweet + card screenshot); no listing, no link, no sample, no independent
+confirmation — breach not established. 3.4 MB is tiny against a registry used by over two million companies and LLPs,
+and MCA company master data is largely public. Watcher log: data/mca-cyber-team-indonesia-watch.json.
+
 ## Zoho × customer-records incident after two employee accounts were socially engineered (entity notice, 30 Dec 2026) — https://breachverify.cashlessconsumer.in/pages/zoho-security-incident.html
 
 30 Dec 2026: Zoho published a security notice on its blog (17:54 IST, updated 22:44 IST) saying two Zoho employees fell

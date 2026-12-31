@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-31T11:50:00Z",
-  "last_checked_ist": "2026-12-31 17:20 IST",
+  "last_checked_utc": "2026-12-31T12:50:00Z",
+  "last_checked_ist": "2026-12-31 18:20 IST",
   "entries": [
+    {
+      "utc": "2026-12-31T12:50:00Z",
+      "ist": "2026-12-31 18:20 IST",
+      "status": "update",
+      "note": "Update: @naxalitescyberforce2 pivots to a new target — msg 129, 31 Dec 11:56:02 UTC (text + photo): claims Naxalites Cyber Force \"Has Compromised MP Police 112 System\" (MP Police Emergency Response 112), \"2 PB of Data have been Extracted and Ransomware Has been Deployed\", \"Will Be Leaking Calls Recordings soon\", body cams and dashboard cams hacked; the post also carries an alleged government e-mail login credential (not reproduced, not tested); follow-on posts attach Telegram file cards — cdr_ks_BCKUP100IP.sql (12.9 KB), aud_115_470003000603105.wav (15.4 KB), hrms_mp_attendance.sql.gz (1.3 GB), calls_transcripts_2026-12-22.json (1 MB), two files named \"Audio\" and several photos — with texts \"Some recordings More Data Coming\" (msg 135), \"2 PB of Data Backup Fu**ED UP of MP Network is Down\" (msg 161), \"Call 112 and here the Voice\" (msg 163), \"All Crimes Are Legal right Now ... Call To All Criminals\" (msg 172), \"Modi and SHAH a message to you You Cant beat Naxals\" (msg 173); msg 174 (12:50:34 UTC) calls_transcripts_2026-12-22.json 1 MB; no attachment downloaded or opened; preview now 10 messages, max id 174, 135 subscribers, raw 72,191 B sha256 2721101b61235d6f… (redacted extract archived CyberOpsec/artifacts/naxalites-cyberforce2-telegram-2026-12-31-1250/); new claim against a different entity, separate from the Coal India ten-entity claim (unchanged, L1); no MP Police/MP government/CERT-In statement and no mainstream coverage (single X amplification @ved4vyasan status 2138607724086837519, 31 Dec 12:06:29 UTC, 145 views); no ransomware.live (468 groups) or RansomLook (695) row for naxal*/coal*/mp police (all 404 no victims); old @naxalitescyberforce and @naxalitescyberforce1 still generic 0-widget page (control @durov 20 widgets, max id 585); siblings unchanged (3 msgs each, max id 3); pacms.coalindia.in still NXDOMAIN (Google and Cloudflare DoH status 3, SOA ns-1088.awsdns-08.org); xforums.st thread ...721043/ 200 (10,459 B); coal.gov.in 200; www.coalindia.in 403 (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200 (before update)."
+    },
     {
       "utc": "2026-12-31T11:50:00Z",
       "ist": "2026-12-31 17:20 IST",

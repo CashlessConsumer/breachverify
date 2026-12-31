@@ -1,0 +1,15 @@
+{
+  "claim": "Zoho security incident — two employee work accounts socially engineered; one used to copy customer-record information (Zoho notice, 30 Dec 2026)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/zoho-security-incident.html",
+  "status": "confirmed by entity · L4 · no leak-site card or sample",
+  "last_checked_utc": "2026-12-31T02:55:00Z",
+  "last_checked_ist": "2026-12-31 08:25 IST",
+  "entries": [
+    {
+      "utc": "2026-12-31T02:55:00Z",
+      "ist": "2026-12-31 08:25 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: Zoho blog notice 30 Dec 2026 (17:54 IST, updated 22:44 IST) confirms two employee work accounts socially engineered, one used to copy customer-record information (contact, company, subscription/invoice/payment/contract, sales/support interaction data); app data, password hashes/tokens, card and bank numbers not exposed per Zoho; customer count undisclosed. No leak-site card on ransomware.live, RansomLook or Breach House India; no sample, no ransom demand, no CERT-In advisory found; @TheThreatWire post 2138423656913187005 (30 Dec 23:55 UTC) relayed the notice with a screenshot."
+    }
+  ]
+}

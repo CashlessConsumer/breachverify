@@ -2,19 +2,19 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2026-12-31T03:20:49Z",
-  "last_checked_ist": "2026-12-31 08:50 IST",
+  "last_checked_utc": "2026-12-31T04:21:48Z",
+  "last_checked_ist": "2026-12-31 09:51 IST",
   "entries": [
     {
-      "utc": "2026-12-31T03:20:49Z",
-      "ist": "2026-12-31 08:50 IST",
+      "utc": "2026-12-31T04:21:48Z",
+      "ist": "2026-12-31 09:51 IST",
       "from_utc": "2026-12-25T00:20:00Z",
       "from_ist": "2026-12-25 05:50 IST",
-      "range_utc": "2026-12-25T00:20:00Z – 2026-12-31T03:20:49Z",
-      "range_ist": "2026-12-25 05:50 IST – 2026-12-31 08:50 IST",
-      "checks": 112,
+      "range_utc": "2026-12-25T00:20:00Z – 2026-12-31T04:21:48Z",
+      "range_ist": "2026-12-25 05:50 IST – 2026-12-31 09:51 IST",
+      "checks": 113,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-25 05:50 IST to 2026-12-31 08:50 IST (112 probes). Last probe: x_search (since 30 Dec, @UIDAI/@TheThreatWire/@DailyDarkWeb): zero posts on ICMR/100K sample/FracturedShop/resituated. 3 news searches (topic=news, time_range=day): noise only (Aadhaar app deadlines, ESIC Aadhaar auth, ICMR air-pollution study, Taiwan MyData leak). t.me/s/FracturedShop 200 (25,664 B): still only the two service messages (channel created 18:22, renamed 18:28), 8 subscribers, zero posts. icmr.gov.in 200 (182,108 B): 0 breach/leak/aadhaar/fracturedshop/uidai/ransom hits. uidai.gov.in via ocitwo 200 (556,287 B): no breach/ICMR/fracturedshop/ransom notice (3 'leakages' hits are only the 'plug leakages in service delivery' promo). ransomware.live unchanged (single 2025-03-17 babuk2 row icmr.gov.in, data_size null); RansomLook /api/search/ICMR 404. CERT-In PUBVLNOTES01 (53,737 B) and PUBADVLIST (75,391 B) via ocitwo 200, 0 ICMR/UIDAI/Aadhaar/FracturedShop hits. File not downloaded or viewed."
+      "note": "Nothing new found from 2026-12-25 05:50 IST to 2026-12-31 09:51 IST (113 probes). Last probe: x_search (since 30 Dec, @UIDAI/@TheThreatWire/@DailyDarkWeb): zero posts on ICMR/100K sample/FracturedShop/resituated (only UIDAI routine year-end recap 2138485298866876620). 3 news searches (topic=news, time_range=day): noise only (Aadhaar app/email deadline, Aadhaar Housing stock, ICMR Delhi air-pollution study, Taiwan MyData leak). t.me/s/FracturedShop 200 (25,666 B): still only the two service messages (created 18:22, renamed 18:28), 8 subscribers, zero posts. icmr.gov.in 200 (179,457 B): 0 breach/leak/aadhaar/fracturedshop/uidai/ransom hits. uidai.gov.in via ocitwo 200 (555,466 B): no breach/ICMR/fracturedshop/ransom notice (1 'leakages' hit is the service-delivery promo). ransomware.live unchanged (single 2025-03-17 babuk2 row icmr.gov.in, data_size null); RansomLook /api/search/ICMR 404. CERT-In PUBVLNOTES01 (53,737 B) and PUBADVLIST (75,391 B) via ocitwo 200, 0 ICMR/UIDAI/Aadhaar/FracturedShop hits. File not downloaded or viewed."
     },
     {
       "utc": "2026-12-24T23:30:00Z",

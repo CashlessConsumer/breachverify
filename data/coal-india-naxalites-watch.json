@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-31T18:50:00Z",
-  "last_checked_ist": "2027-01-01 00:20 IST",
+  "last_checked_utc": "2026-12-31T19:50:00Z",
+  "last_checked_ist": "2027-01-01 01:20 IST",
   "entries": [
+    {
+      "utc": "2026-12-31T19:50:00Z",
+      "ist": "2027-01-01 01:20 IST",
+      "status": "update",
+      "note": "Update: new post on @naxalitescyberforce2 — msg 187 (31 Dec 19:44:02 UTC, text only, 6 views): \"Call MP Police check if they are accepting or Attending the Call You Verify it NOW those Who wanna Verify\" — a taunt inviting the public to call 112 to test the earlier MP Police 112 claim; no files, samples, file tree, countdown or size attached, and no new data claim; Coal India ten-entity claim unchanged (L1, breach not established) with no new post about it since msg 127; preview 7 messages (ids 165–187), 60,217 B sha256 0ead40719a3b9bb6…, 156 subscribers; sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still generic 0-widget page (control @durov 20 widgets, max id 586); @Naxalites81/@Naxalmodi/@NaxalitesCyber 404 via fxTwitter; @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC, 100 likes, 8,288 views); xforums.st thread ...721043/ 200 (10,459 B); no ransomware.live \"naxal*\" or \"coal*\" group (469) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/naxal/mp police (all 404 no victims), RansomLook 697 groups, no search hit for coalfields/naxalites/coalindia/naxal; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim or the MP Police 112 claim (news returns company knowledge-cards and unrelated items only; X search returns only the known @TheThreatWire and @ved4vyasan relays); pacms.coalindia.in still NXDOMAIN (Google DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200 (before update)."
+    },
     {
       "utc": "2026-12-31T18:50:00Z",
       "ist": "2027-01-01 00:20 IST",

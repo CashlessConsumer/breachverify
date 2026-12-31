@@ -2,19 +2,19 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-31T09:50:00Z",
-  "last_checked_ist": "2026-12-31 15:20 IST",
+  "last_checked_utc": "2026-12-31T10:50:00Z",
+  "last_checked_ist": "2026-12-31 16:20 IST",
   "entries": [
     {
-      "utc": "2026-12-31T09:50:00Z",
-      "ist": "2026-12-31 15:20 IST",
+      "utc": "2026-12-31T10:50:00Z",
+      "ist": "2026-12-31 16:20 IST",
       "from_utc": "2026-12-31T08:50:00Z",
       "from_ist": "2026-12-31 14:20 IST",
-      "range_utc": "2026-12-31T08:50:00Z – 2026-12-31T09:50:00Z",
-      "range_ist": "2026-12-31 14:20 IST – 2026-12-31 15:20 IST",
-      "checks": 2,
+      "range_utc": "2026-12-31T08:50:00Z – 2026-12-31T10:50:00Z",
+      "range_ist": "2026-12-31 14:20 IST – 2026-12-31 16:20 IST",
+      "checks": 3,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-31 14:20 IST to 2026-12-31 15:20 IST (2 probes). Last probe: Telegram @naxalitescyberforce2 public preview 15 messages (ids 50–127), max id 127 (31 Dec 07:21:08 UTC \"Few Minutes from Now Huge Destruction\", already alerted) — no new post as of 09:50 UTC; latest claim post still msg 127 / msg 113 (28 Dec 15:43:08 UTC); preview 91,781 B sha256 446cd6747bfba124…; claim posts unchanged (msg 127, 113, 89, 61); sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still generic 0-widget page (control @durov 20 widgets); @Naxalites81/@Naxalmodi/@NaxalitesCyber 404 via fxTwitter, @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC, 100 likes, 8,244 views); xforums.st thread ...721043/ 200 (10,459 B); no ransomware.live \"naxal*\" or \"coal*\" group (468) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/eastern/western/mahanadi/central/southern coalfields (all 404 no victims), RansomLook groups 695, no search hit for coalfields/naxalites/coal india/coalindia/naxal/eastern coalfields; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim (news returns CIL/NCL/Ministry knowledge-cards, coal gasification, Chinakuri Day-18 rescue/compensation, BCCL leadership post, bank cyber round-ups and CERT-In items only); pacms.coalindia.in still NXDOMAIN (Google DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200."
+      "note": "Nothing new found from 2026-12-31 14:20 IST to 2026-12-31 16:20 IST (3 probes). Last probe: Telegram @naxalitescyberforce2 public preview 16 messages (ids 51–128), max id 128 (31 Dec 10:24:45 UTC, @copyright_infrigment_saverx_bot spam line, 13 views) — no new claim post as of 10:50 UTC; latest claim posts still msg 127 (31 Dec 07:21:08 UTC \"Few Minutes from Now Huge Destruction\", already alerted, 106 views) and msg 113 (28 Dec 15:43:08 UTC \"A Call to All Naxals\" 31 December countdown); preview 96,203 B sha256 a720e5b81e5d0e85…; claim posts unchanged (msg 127, 113, 89, 61); sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, ids 1–3, 18 Dec 13:45–13:46 UTC); old @naxalitescyberforce and @naxalitescyberforce1 still generic 0-widget page (control @durov 20 widgets); @Naxalites81/@Naxalmodi/@NaxalitesCyber 404 via fxTwitter, @TheThreatWire profile 200 and relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC, 100 likes, 8,244 views); xforums.st thread ...721043/ 200 (10,459 B, anti-bot gate); no ransomware.live \"naxal*\" or \"coal*\" group (468) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/eastern/western/mahanadi/central/southern coalfields/naxal (all 404 no victims), RansomLook groups 695, no search hit for coalfields/naxalites/coal india/coalindia/naxal/eastern coalfields; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim (news returns CIL/NCL/Ministry knowledge-cards, coal gasification approvals, Chinakuri rescue/compensation, bank cyber-incident round-ups and CERT-In items only); X search since 30 Dec returns no relevant post; pacms.coalindia.in still NXDOMAIN (Google DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200."
     },
     {
       "utc": "2026-12-31T07:50:00Z",

@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2026-12-31T12:50:00Z",
-  "last_checked_ist": "2026-12-31 18:20 IST",
+  "last_checked_utc": "2026-12-31T13:50:00Z",
+  "last_checked_ist": "2026-12-31 19:20 IST",
   "entries": [
+    {
+      "utc": "2026-12-31T13:50:00Z",
+      "ist": "2026-12-31 19:20 IST",
+      "status": "update",
+      "note": "Update: two new posts on @naxalitescyberforce2 continuing the MP Police 112 claim — msg 175 (31 Dec 12:52:42 UTC, text only, 57 views): \"AND THAN THE POLICE THINKS THEY CAN ARREST ME IN MP ... #lalSalam #Naxals #NexalitesCyberForce ... How is the Radiation Bitches\"; msg 176 (31 Dec 12:55:11 UTC, photo + text, 55 views): \"I was in Your System for More Than a Month\" — claims a month-long presence inside the MP system; no files, samples, file tree or size attached; earlier claim posts unchanged (msg 129 and file cards 139/140/164/174); preview now 6 messages (ids 165–176), max id 176, raw 56,692 B sha256 646ca2eb2aa9aae6…, 135 subscribers; Coal India ten-entity claim unchanged (L1); old @naxalitescyberforce and @naxalitescyberforce1 still the generic 0-widget page (control @durov 20 widgets, max id 585); sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); @Naxalites81/@Naxalmodi/@NaxalitesCyber/@TheThreatWire profile lookups 404 via fxTwitter; @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC, 100 likes, 8,251 views); xforums.st thread ...721043/ 200 (10,459 B); no ransomware.live \"naxal*\" or \"coal*\" group (468) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/naxal/eastern/western/mahanadi/central/southern coalfields/mp police (all 404 no victims), RansomLook groups 695, no search hit for coalfields/naxalites/coal india/coalindia/naxal; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim or of the MP Police claim (news returns CIL/Ministry knowledge-cards, bank cyber round-ups, Chinakuri rescue coverage and CERT-In items only); pacms.coalindia.in still NXDOMAIN (Google and Cloudflare DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200 (before update)."
+    },
     {
       "utc": "2026-12-31T12:50:00Z",
       "ist": "2026-12-31 18:20 IST",

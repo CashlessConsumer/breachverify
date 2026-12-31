@@ -12,6 +12,30 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## Chhattisgarh CPS pension portal (cps.cg.gov.in) × open /uploads/ directory claim — 16,112 nominee rows alleged (3 screenshots, 31 Dec 2026) — https://breachverify.cashlessconsumer.in/pages/chhattisgarh-cps-pension-uploads.html
+
+31 Dec 2026: @TheThreatWire posted at 04:45:35 UTC (10:15 IST; status 2138496768774168922, 1 like, 0 replies, 0
+reposts, three photos) claiming "Unauthenticated Exposure of Chhattisgarh Government Pension Portal Exposes 16,112
+Nominee Records #India". The screenshots show a directory index headed "cps.cg.gov.in - /uploads/" (one image
+redacts the host as "[host-redacted].gov.in") with a "[To Parent Directory]" link and date/size rows whose filenames
+are masked; an overlay reads "autoindex ON - Chhattisgarh CPS/GPF pension working files, latest upload 2026-12-10",
+"Nominee.xlsx 471,083 B", "bank_detail_for_nsdl.xlsx 10,025 B (upload field schema, 7 fields)", "140 files in index:
+128 .xlsx, 10 .xls, 2 .pdf, plus PRAN/", and "cps.cg.gov.in | no authentication | captured 2026-12-15"; a second
+image shows "Nominee.xlsx - structure only", 1 sheet, 2 columns (PRAN | Beneficiary name) with every cell masked and
+the caption "16,112 data rows". The t.co link resolves to the tweet's own photo; no finder, group, ransom demand,
+file list, sample or external source article is given. Checks 31 Dec 2026 14:45–15:05 UTC: cps.cg.gov.in resolves to
+129.154.253.133 but TCP 80/443/8080 time out; HTTPS/HTTP GETs time out from the sandbox, from the Indian vantage
+ocitwo (sibling pension.cg.gov.in answers 302 in 0.05 s from the same box), over Tor and from six check-host.net
+nodes incl. Mumbai (report 655a07e7k792); crt.sh latest cert 27 Oct 2025, valid to 21 Nov 2026; no Wayback snapshot;
+urlscan.io 0 hits in 30 days; ransomware.live /v2/searchvictims/chhattisgarh and cps.cg.gov.in "No victims found";
+RansomLook searches for cps.cg.gov.in and chhattisgarh govt empty (q=chhattisgarh one unrelated 2022 IBC24 News
+row); Breach House India /country/IN (269,005 bytes) no Chhattisgarh/pension/CPS row; no news report, no Government
+of Chhattisgarh/DPPF statement, no CERT-In advisory; no file downloaded or sample viewed. Rating: L1 captured (tweet
++ three hashed screenshots); the listing itself could not be re-fetched, and the 140-file index and 16,112-row
+exposure are asserted by caption only — breach not established. The filename bank_detail_for_nsdl.xlsx suggests data
+prepared for NSDL (NPS central recordkeeper) — an inference from a label. Watcher log:
+data/chhattisgarh-cps-pension-uploads-watch.json.
+
 ## MCA (mca.gov.in) × Cyber Team Indonesia '3.4 MB MCA database' leak claim (card screenshot only, 31 Dec 2026) — https://breachverify.cashlessconsumer.in/pages/mca-cyber-team-indonesia.html
 
 31 Dec 2026: @TheThreatWire posted at 04:55:55 UTC (10:25 IST; status 2138499369208775072, one photo) relaying a

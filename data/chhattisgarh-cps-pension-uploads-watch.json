@@ -1,0 +1,15 @@
+{
+  "claim": "Chhattisgarh CPS pension portal (cps.cg.gov.in) × open /uploads/ directory claim: 140 pension files, 16,112 nominee rows alleged (screenshots)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/chhattisgarh-cps-pension-uploads.html",
+  "status": "unverified claim · L1 captured · listing unreachable at check, no sample · breach not established",
+  "last_checked_utc": "2026-12-31T15:05:00Z",
+  "last_checked_ist": "2026-12-31 20:35 IST",
+  "entries": [
+    {
+      "utc": "2026-12-31T15:05:00Z",
+      "ist": "2026-12-31 20:35 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: @TheThreatWire post 2138496768774168922 (31 Dec 2026 04:45:35 UTC / 10:15 IST, 1 like, 0 replies, 0 reposts) with three masked screenshots claiming cps.cg.gov.in/uploads/ was an unauthenticated autoindex directory — 140 files (128 .xlsx, 10 .xls, 2 .pdf, plus PRAN/), latest upload 2026-12-10, captured 2026-12-15; Nominee.xlsx 471,083 B said to hold 16,112 rows of PRAN + beneficiary name; bank_detail_for_nsdl.xlsx 10,025 B (7-field schema); t.co link resolves to the tweet's own photo. Checks 14:45–15:05 UTC: cps.cg.gov.in A 129.154.253.133, TCP 80/443/8080 timeout; GET timeout from sandbox, ocitwo (Indian vantage; sibling pension.cg.gov.in 302 from the same box), Tor SOCKS 9060, and six check-host.net nodes incl. Mumbai (report 655a07e7k792); crt.sh latest cert 27 Oct 2025 valid to 21 Nov 2026; no Wayback snapshot; urlscan.io 0 hits in 30 days; ransomware.live searchvictims/chhattisgarh and cps.cg.gov.in no victims; RansomLook searches empty (q=chhattisgarh → one unrelated 2022 IBC24 News row); Breach House India /country/IN no Chhattisgarh/pension/CPS row; no news report, no Chhattisgarh government/DPPF statement, no CERT-In advisory; no file downloaded or sample seen."
+    }
+  ]
+}

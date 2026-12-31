@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<!--
+  breachverify.cashlessconsumer.in — verification page template
+  -------------------------------------------------------------
+  Copy this file to pages/<slug>.html and replace every placeholder token.
+  Author it with pages/-relative links (../css, ../js, ../data), as below.
+  The hourly watcher log is a <details> block, closed by default. Its script opens it
+  automatically ONLY when the watch JSON contains an entry whose status is not
+  "no change" and not "baseline". Keep that behaviour: no findings -> collapsed.
+  Registration checklist (also in Skills/breachverify/SKILL.md):
+   1. pages/<slug>.html (this template, filled)
+   2. data/<slug>-watch.json (templates/watcher.json copied; page field = canonical URL)
+   3. index.html: add one row in #claims table
+   4. data/claims.json: add the claim object
+   5. sitemap.xml: add <url>
+   6. llms.txt: add one line under Verifications
+  Never: download victim files beyond a claim sample, publish PII, contact the extortion group,
+  or probe the target. Passive claim review only. See https://cyber.cashlessconsumer.in/about.html
+-->
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="CashlessConsumer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chhattisgarh CPS pension portal (cps.cg.gov.in): screenshots claim an open /uploads/ directory exposed 16,112 nominee records | BreachVerify · CashlessConsumer</title>
+<meta name="description" content="On 31 Dec 2026 @TheThreatWire published three screenshots claiming cps.cg.gov.in/uploads/ was an unauthenticated directory listing of 140 Chhattisgarh CPS/GPF pension files, including a Nominee.xlsx said to hold 16,112 PRAN + beneficiary-name rows, captured 15 Dec 2026. At check the host timed out from India and abroad; no tracker, Breach House India, news or official source corroborates. L1 captured — breach not established.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/chhattisgarh-cps-pension-uploads.html">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CashlessConsumer · BreachVerify">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Chhattisgarh CPS pension portal (cps.cg.gov.in): screenshots claim an open /uploads/ directory exposed 16,112 nominee records">
+<meta property="og:description" content="On 31 Dec 2026 @TheThreatWire published three screenshots claiming cps.cg.gov.in/uploads/ was an unauthenticated directory listing of 140 Chhattisgarh CPS/GPF pension files, including a Nominee.xlsx said to hold 16,112 PRAN + beneficiary-name rows, captured 15 Dec 2026. At check the host timed out from India and abroad; no tracker, Breach House India, news or official source corroborates. L1 captured — breach not established.">
+<meta property="og:url" content="https://breachverify.cashlessconsumer.in/pages/chhattisgarh-cps-pension-uploads.html">
+<meta property="og:image" content="https://breachverify.cashlessconsumer.in/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="breachverify.cashlessconsumer.in — India breach-claim verification by CashlessConsumer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@logic">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Chhattisgarh CPS pension portal (cps.cg.gov.in): screenshots claim an open /uploads/ directory exposed 16,112 nominee records", "description": "On 31 Dec 2026 @TheThreatWire published three screenshots claiming cps.cg.gov.in/uploads/ was an unauthenticated directory listing of 140 Chhattisgarh CPS/GPF pension files, including a Nominee.xlsx said to hold 16,112 PRAN + beneficiary-name rows, captured 15 Dec 2026. At check the host timed out from India and abroad; no tracker, Breach House India, news or official source corroborates. L1 captured — breach not established.", "url": "https://breachverify.cashlessconsumer.in/pages/chhattisgarh-cps-pension-uploads.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "2026-12-31", "dateModified": "2026-12-31"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">◆</span> breachverify<span class="tld">.cashlessconsumer.in</span></a>
+    <span class="folio" aria-hidden="true">India breach-claim verification · CyberOpsec</span>
+    <nav class="links" id="primary-nav" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#claims">All verifications</a>
+      <a href="../index.html#method">Method</a>
+      <a href="https://cyber.cashlessconsumer.in/" target="_blank" rel="noopener">CyberOpsec ↗</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+  </div>
+</header>
+
+<details class="disclosure">
+  <summary>
+    <div class="inner">
+      <span class="ai-badge">Agentic work</span> We use standard / unablated GLM 5.3 Flash / DeepSeek 4.1 Flash with Zero Data Retention for our work <span class="dblink"><span class="chev" aria-hidden="true">▸</span> what this means</span>
+    </div>
+  </summary>
+  <div class="d-body">
+    <div class="inner">
+      <p>Everything on this site is <b>agentic cyber work</b>: AI agents running on
+      <b>Zo Computer</b> plan the probes, execute read-only scans, analyse the results and
+      draft the findings — using <b>standard / unablated GLM 5.3 Flash and DeepSeek 4.1 Flash</b>, run with <b>Zero Data Retention</b>. A human steers and monitors
+      every stage. No scan runs, no finding is disclosed and no text is published without human
+      review and sign-off.</p>
+      <p>The machine does the legwork at speed and scale; the intent, the ethics and the
+      accountability are human.</p>
+    </div>
+  </div>
+</details>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="inner">
+      <div class="crumb"><a href="../index.html">breachverify</a> / Chhattisgarh CPS pension portal · Open-directory exposure claim · 3 screenshots · 16,112 nominee rows alleged</div>
+      <span class="kicker">🛡️ Claim verification · Open directory listing claim &middot; 3 masked screenshots &middot; 16,112 nominee rows alleged</span>
+      <h1>Chhattisgarh CPS pension portal (cps.cg.gov.in): screenshots claim an open /uploads/ directory exposed 16,112 nominee records</h1>
+      <p class="lede">
+        On 31 December 2026, @TheThreatWire published three masked screenshots said to show an unauthenticated directory listing at cps.cg.gov.in/uploads/ &mdash; 140 Chhattisgarh CPS/GPF pension working files, including a Nominee.xlsx said to hold 16,112 rows of PRAN and beneficiary-name pairs, captured 15 December 2026. We archived the three images; the listing itself we could not re-fetch: cps.cg.gov.in timed out from our sandbox, from an Indian vantage, over Tor and from six check-host nodes including Mumbai. No tracker, Breach House India, news report or state statement mentions it. We captured the claim (L1) &mdash; whether the directory was ever publicly open, and what its files held, is not established.
+      </p>
+      <p class="small" style="color:var(--muted);margin-top:14px">
+        <b>Watcher note:</b> an hourly watcher re-checks the trackers, the leak source and
+        official/media channels. Latest result and full log:
+        <a href="#watch">Watcher log</a>.
+      </p>
+      <div class="stats">
+        <div class="stat-card"><div class="num">140</div><div class="label">files the screenshot caption says are in the /uploads/ index &mdash; 128 .xlsx, 10 .xls, 2 .pdf + PRAN/ (claimed)</div></div>
+        <div class="stat-card"><div class="num">16,112</div><div class="label">rows of PRAN + beneficiary name the caption attributes to Nominee.xlsx &mdash; masked, not shown</div></div>
+        <div class="stat-card"><div class="num">0</div><div class="label">tracker, Breach House India, news or official rows at check (31 Dec 2026)</div></div>
+        <div class="stat-card"><div class="num">L1</div><div class="label">captured (3 screenshots) &middot; listing unreachable at check &middot; breach not established</div></div>
+      </div>
+      <div class="cta-row">
+        <a class="cta ghost" href="../index.html#claims">All breach verifications</a>
+        <a class="cta ghost" href="#watch">Hourly watcher log</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block"><div class="inner prose">
+    <div class="callout">
+      <div class="co-title">TL;DR</div>
+      <ul style="margin-bottom:0">
+        <li><strong>The claim:</strong> @TheThreatWire on X, 31 Dec 2026 04:45:35 UTC (10:15 IST; status 2138496768774168922): &ldquo;Unauthenticated Exposure of Chhattisgarh Government Pension Portal Exposes 16,112 Nominee Records #India&rdquo; &mdash; with three screenshots: an /uploads/ directory index said to be cps.cg.gov.in, captured 2026-12-15, latest upload 2026-12-10; 140 files (128 .xlsx, 10 .xls, 2 .pdf, plus PRAN/); a &ldquo;Nominee.xlsx&rdquo; (471,083 B) said to hold 16,112 rows of PRAN + beneficiary name; and &ldquo;bank_detail_for_nsdl.xlsx&rdquo; (10,025 B, 7-field upload schema).</li>
+        <li><strong>What the source actually shows:</strong> Three screenshots with filenames and every data cell masked. Overlaid captions read: &ldquo;autoindex ON - Chhattisgarh CPS/GPF pension working files, latest upload 2026-12-10 &hellip; 140 files in index: 128 .xlsx, 10 .xls, 2 .pdf, plus PRAN/ &hellip; no record value from any file appears in this image or this post&rdquo;; &ldquo;cps.cg.gov.in | no authentication | captured 2026-12-15&rdquo;; and &ldquo;Nominee.xlsx &ndash; structure only &middot; cps.cg.gov.in/uploads/ &middot; 1 sheet &middot; 2 columns &middot; values never rendered &hellip; 16,112 data rows&rdquo;. One image redacts the host as &ldquo;[host-redacted].gov.in&rdquo;; another shows &ldquo;cps.cg.gov.in&rdquo;. The post&rsquo;s t.co link resolves only to its own photo. No external article, paste, leak-site card, file list or sample is linked.</li>
+        <li><strong>What we could not find:</strong> The listing itself: cps.cg.gov.in resolved to 129.154.253.133 but timed out on ports 80/443 from our sandbox, from the Indian vantage ocitwo, over Tor and from six check-host.net nodes including Mumbai. No Wayback snapshot; no urlscan.io hit in 30 days; the last TLS certificate on record expired 21 Nov 2026 (crt.sh). No row on ransomware.live, RansomLook or Breach House India; no news report; no Government of Chhattisgarh, DPPF or CERT-In statement.</li>
+        <li><strong>Our level:</strong> L1 captured &mdash; the claim is archived as one tweet and three hashed screenshots; the directory could not be re-fetched and the exposure the caption describes is not independently shown. Breach not established.</li>
+        <li><strong>If you are a customer:</strong> Chhattisgarh CPS/GPF subscribers should treat calls, SMS or WhatsApp citing a &ldquo;pension nominee data leak&rdquo; as a phishing pretext until the state says otherwise. Do not pay, do not click; check through the official portal, and report on cybercrime.gov.in or 1930.</li>
+      </ul>
+    </div>
+
+    <details class="mini-toc" open>
+      <summary>On this page</summary>
+      <nav aria-label="On this page">
+        <a href="#claim"><span class="toc-n">01</span>The claim, as posted</a>
+        <a href="#source"><span class="toc-n">02</span>What the source actually shows</a>
+        <a href="#verification"><span class="toc-n">03</span>Our verification</a>
+        <a href="#watch"><span class="toc-n">04</span>Hourly watcher log</a>
+        <a href="#limits"><span class="toc-n">05</span>What we did not do</a>
+        <a href="#settle"><span class="toc-n">06</span>What would actually settle it</a>
+        <a href="#advice"><span class="toc-n">07</span>If you are a customer of Chhattisgarh CPS pension portal</a>
+        <a href="#pays"><span class="toc-n">08</span>Who pays</a>
+        <a href="#method"><span class="toc-n">09</span>Method &amp; sources</a>
+      </nav>
+    </details>
+  </div></section>
+
+  <section class="block alt" id="claim">
+    <div class="inner prose">
+      <h2>The claim, as posted</h2>
+      <p>The claim is a single @TheThreatWire post (one like, no replies, no reposts at capture) carrying text and three pictures. The pictures are the claim: a directory-index screenshot at an address shown in one image as &ldquo;[host-redacted].gov.in&rdquo; and in another as &ldquo;cps.cg.gov.in&rdquo;, under &ldquo;/uploads/&rdquo;; a second picture of a two-column &ldquo;Nominee.xlsx&rdquo; structure (PRAN | Beneficiary name) with every cell blacked out and a caption asserting 16,112 data rows; and captions naming two files and giving counts. No finder, researcher or organisation is named, and the post links no article, archive or sample &mdash; its only link resolves to its own photo.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="What the claimant asserts (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Field</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><td>Source</td><td>@TheThreatWire on X &mdash; 31 Dec 2026 04:45:35 UTC (10:15 IST), post <a href="https://x.com/TheThreatWire/status/2138496768774168922" rel="noopener">2138496768774168922</a> (1 like, 0 replies, 0 reposts at capture 14:43 UTC); three photos <a href="https://pbs.twimg.com/media/Ha13UPbWgAAmBci.jpg" rel="noopener">Ha13UPbWgAAmBci.jpg</a> (1200&times;598, 71,632 B, sha256 <code>28590cdf97f5439a9178f1aa56642bb0b8c9d3ffdc38163a8aa3032b2b01c5f2</code>), <a href="https://pbs.twimg.com/media/Ha13X_tWUAAt0Qs.jpg" rel="noopener">Ha13X_tWUAAt0Qs.jpg</a> (1120&times;620, 39,534 B, sha256 <code>3939422b86a7301cad3ec41978f5afd3cf913a654b87d93ac1afb036a9301d8f</code>) and <a href="https://pbs.twimg.com/media/Ha13beMXsAA4SAt.jpg" rel="noopener">Ha13beMXsAA4SAt.jpg</a> (1200&times;598, 69,756 B, sha256 <code>2045e4e0bdc9175aaee9e8137ac411f0eeb9158e122171563c8bac7f9690ea74</code>). t.co/zVgOktPSG7 resolves to twitter.com/TheThreatWire/status/2138496768774168922/photo/1.</td></tr>
+            <tr><td>Victim name on the board</td><td>Chhattisgarh Government CPS/GPF pension portal &mdash; cps.cg.gov.in (state Finance Department; Contributory Pension Scheme / General Provident Fund working files, as the screenshot caption names them)</td></tr>
+            <tr><td>Claim text</td><td>Post text: &ldquo;Unauthenticated Exposure of Chhattisgarh Government Pension Portal Exposes 16,112 Nominee Records #India&rdquo;. Picture captions: &ldquo;autoindex ON - Chhattisgarh CPS/GPF pension working files, latest upload 2026-12-10 / Nominee.xlsx 471,083 B spreadsheet / bank_detail_for_nsdl.xlsx 10,025 B spreadsheet (upload field schema, 7 fields) / 140 files in index: 128 .xlsx, 10 .xls, 2 .pdf, plus PRAN/ / filenames masked, structure sampled (sheet / column / row counts only); / no record value from any file appears in this image or this post&rdquo;; &ldquo;cps.cg.gov.in | no authentication | captured 2026-12-15&rdquo;; &ldquo;Nominee.xlsx &ndash; structure only &middot; cps.cg.gov.in/uploads/ &middot; 1 sheet &middot; 2 columns &middot; values never rendered&rdquo;; &ldquo;16,112 data rows &mdash; PRAN + beneficiary name pairs. Every cell masked before rendering; no subscriber value was displayed, captured or retained.&rdquo;</td></tr>
+            <tr><td>Date claimed / first seen</td><td>Posted 31 Dec 2026 04:45:35 UTC (10:15 IST). The screenshot caption says the directory was captured 2026-12-15 and its latest upload is dated 2026-12-10. Desk check and capture: 31 Dec 2026 14:43&ndash;15:05 UTC (20:13&ndash;20:35 IST).</td></tr>
+            <tr><td>Ransom demand / data size / domain</td><td>Claimed: an unauthenticated (autoindex) /uploads/ directory on cps.cg.gov.in; 140 files &mdash; 128 .xlsx, 10 .xls, 2 .pdf and a PRAN/ folder; Nominee.xlsx 471,083 B with 16,112 rows of PRAN + beneficiary name (1 sheet, 2 columns); bank_detail_for_nsdl.xlsx 10,025 B (7-field upload schema). No file, sample, row value or download link is shown &mdash; every cell is masked. No ransom demand, group name or leak site is involved.</td></tr>
+            <tr><td>Publication state</td><td>One tweet and three screenshots, 31 Dec 2026. No leak-site card, no tracker entry, no paste or archive, no sample. Listing unreachable at check; no statement from the Government of Chhattisgarh / DPPF; no CERT-In advisory; no news report.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="source">
+    <div class="inner prose">
+      <h2>What the source actually shows</h2>
+      <p><p><b>The claim as captured.</b> @TheThreatWire&rsquo;s post of 31 Dec 2026, 04:45:35 UTC carries three pictures and one t.co link that resolves to the first of them. Two of the pictures (Ha13UPbWgAAmBci.jpg and Ha13beMXsAA4SAt.jpg) are the same directory-index view in two renders: a heading reading &ldquo;[host-redacted].gov.in - /uploads/&rdquo; in the first and &ldquo;cps.cg.gov.in - /uploads/&rdquo; in the third, a &ldquo;[To Parent Directory]&rdquo; link, then rows of dates (2024 to 2026), byte sizes and file names covered by a black bar. An overlaid strip reads: &ldquo;autoindex ON - Chhattisgarh CPS/GPF pension working files, latest upload 2026-12-10 / Nominee.xlsx 471,083 B spreadsheet / bank_detail_for_nsdl.xlsx 10,025 B spreadsheet (upload field schema, 7 fields) / 140 files in index: 128 .xlsx, 10 .xls, 2 .pdf, plus PRAN/ / filenames masked, structure sampled (sheet / column / row counts only); / no record value from any file appears in this image or this post&rdquo;, and &ldquo;cps.cg.gov.in | no authentication | captured 2026-12-15&rdquo;. The middle picture is headed &ldquo;Nominee.xlsx &ndash; structure only&rdquo; with the line &ldquo;cps.cg.gov.in/uploads/ &middot; 1 sheet &middot; 2 columns &middot; values never rendered&rdquo;, a two-column table (PRAN | Beneficiary name) where each of the eight visible rows is blacked out, and the footer &ldquo;16,112 data rows &mdash; PRAN + beneficiary name pairs. Every cell masked before rendering; no subscriber value was displayed, captured or retained.&rdquo;</p><p><b>What the source does not show.</b> No file name, no row, no record value, no download URL and no threshold or auth prompt. The caption says the structure was sampled for sheet, column and row counts only. There is no finder credited, no write-up to read, and no archive of the listing itself &mdash; the t.co link opens the photo. So the claim rests on the caption and on the asserted numbers; nothing in the images lets a reader check the 140-file count or the 16,112 rows.</p><p><b>The entity site at check, 31 Dec 2026 14:45&ndash;15:05 UTC (20:15&ndash;20:35 IST).</b> <code>cps.cg.gov.in</code> resolves to 129.154.253.133 (system resolver and Cloudflare DoH, TTL 3600). TCP 80, 443 and 8080 to that address do not answer; HTTPS and HTTP GETs to <code>https://cps.cg.gov.in/</code> and <code>/uploads/</code> time out after 25&ndash;30 s from our sandbox. From the Indian vantage (ocitwo, Oracle Mumbai egress 92.4.86.233) the same GETs time out, while the sibling state pension portal <code>pension.cg.gov.in</code> answers HTTP 302 in 0.05 s from the same box &mdash; so the estate is reachable from there and this host differs. Over the Tor SOCKS proxy (127.0.0.1:9060) the request times out (example.com returns 200 through the proxy, so the proxy is fine). check-host.net put the request to six nodes &mdash; Canada (Vancouver), India (Mumbai), Italy (Milan), Kazakhstan (Karaganda), Portugal (Viana), Russia (Moscow) &mdash; and every one returned &ldquo;Connection timed out&rdquo; (<a href="https://check-host.net/check-report/655a07e7k792" rel="noopener">report 655a07e7k792</a>). Certificate transparency (crt.sh) logs the latest certificate for cps.cg.gov.in and www.cps.cg.gov.in issued 27 Oct 2025 by eMudhra&rsquo;s emSign SSL CA - G1, valid to 21 Nov 2026; no later certificate is logged. Wayback has no snapshot of the host, and urlscan.io&rsquo;s 30-day index has no scan of the domain. Put together: the domain still resolves, but no HTTP service answered our checks from anywhere, and the certificate on record lapsed on 21 Nov 2026. That is consistent with the site being down, moved, or not exposed to the public internet at check &mdash; or with the listing having been closed after the 15 Dec capture. We could not tell which; we did not port-scan the host (not tested).</p><p><b>Trackers and Breach House India, 31 Dec 2026 (~14:50 UTC).</b> ransomware.live v2: <code>/v2/searchvictims/chhattisgarh</code> and <code>/v2/searchvictims/cps.cg.gov.in</code> both answer &ldquo;No victims found for keyword&rdquo;. RansomLook: <code>/api/search?q=cps.cg.gov.in</code> and <code>q=chhattisgarh govt</code> return empty groups, markets, posts, leaks and notes; <code>q=chhattisgarh</code> returns a single post, &ldquo;IBC24 News&rdquo; (group &ldquo;hive&rdquo;, discovered 2022-01-25) &mdash; a Chhattisgarh television channel from an unrelated 2022 listing. Breach House India&rsquo;s India index (<code>breach.house/country/IN</code>, HTTP 200, 269,005 bytes) carries no &ldquo;Chhattisgarh&rdquo;, &ldquo;pension&rdquo; or &ldquo;CPS&rdquo; row. An open-directory misconfiguration is not a ransomware or leak-site event in any case, so trackers would not list it even if real.</p><p><b>News, official channels.</b> Web searches for the claim&rsquo;s terms, for &ldquo;cps.cg.gov.in&rdquo; and for Chhattisgarh pension nominee exposure (past week and month) returned no news report, no Government of Chhattisgarh or Finance Department statement, no CERT-In advisory and no PIB note. What the searches did confirm is that <code>pension.cg.gov.in</code> (the state&rsquo;s Online Pension Management System, AABHAR) is the live pension portal, reached from our sandbox and from the Indian vantage, while <code>cps.cg.gov.in</code> is a separate host in the cg.gov.in domain. The filename &ldquo;bank_detail_for_nsdl.xlsx&rdquo; on the screenshot and the PRAN column suggest the portal holds Contributory Pension Scheme / GPF working files submitted to NSDL, the National Pension System&rsquo;s central recordkeeping agency &mdash; an inference from the labels, not a verified fact.</p><p><b>How to read an &ldquo;open directory&rdquo; claim.</b> An autoindex listing is a server misconfiguration, not a break-in: it usually means a file was uploaded to a web-served folder the operator never meant to expose. Nothing in the post alleges intrusion, theft or ransomware, and no group is named. Claims of that shape can be true and boring &mdash; a wrongly placed spreadsheet &mdash; or mistaken, with the &ldquo;no authentication&rdquo; caption describing a folder that served nothing. The screenshots alone cannot tell the two apart; the missing listing page could, and it would not answer at check. The gap between capture (15 Dec 2026) and publication (31 Dec 2026) is 16 days &mdash; enough time for a notification to have been made and the folder closed, though we found no public notice either way.</p></p>
+    </div>
+  </section>
+
+  <section class="block alt" id="verification">
+    <div class="inner prose">
+      <h2>Our verification</h2>
+      <p>We score claims, not vibes. The rubric is the same on every BreachVerify page:
+      <strong>L0</strong> rumour, <strong>L1</strong> captured (claim archived), <strong>L2</strong>
+      inventory-consistent, <strong>L3</strong> sample-verified, <strong>L4</strong> corroborated by
+      an independent source, <strong>L5</strong> published reporting.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Claim scores (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Claim</th><th scope="col">Asserted by</th><th scope="col">Level</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>cps.cg.gov.in/uploads/ was an unauthenticated autoindex directory serving 140 Chhattisgarh CPS/GPF pension files, latest upload 2026-12-10, captured 2026-12-15</td>
+              <td>@TheThreatWire on X, 31 Dec 2026 04:45 UTC (status 2138496768774168922), three masked screenshots</td>
+              <td><strong>L1 &middot; captured</strong></td>
+              <td>The claim exists as a tweet and three archived images (text, dimensions, bytes, sha256). The directory page itself could not be re-fetched: cps.cg.gov.in (A 129.154.253.133) timed out on 80/443 from the sandbox, the Indian vantage ocitwo, Tor and six check-host.net nodes including Mumbai; no Wayback snapshot; no urlscan.io hit in 30 days; the last certificate on record expired 21 Nov 2026. Filenames and all cells are masked, so the index and its contents cannot be matched to the entity.</td>
+            </tr>
+            <tr>
+              <td>Nominee.xlsx held 16,112 rows of PRAN + beneficiary name, and bank_detail_for_nsdl.xlsx a 7-field upload schema, publicly downloadable without authentication</td>
+              <td>Only the same screenshots &mdash; captions over a fully masked table; no file, sample, download link or archived listing</td>
+              <td><strong>Not established</strong></td>
+              <td>The only evidence is a masked structure screenshot with a caption. No file was downloaded or sampled &mdash; there was no link and the host did not answer &mdash; so row count and columns are unverified. No ransomware.live, RansomLook or Breach House India row, no news report and no Government of Chhattisgarh / DPPF / CERT-In statement mentions a CPS exposure. The filename &lsquo;bank_detail_for_nsdl.xlsx&rsquo; points to data prepared for NSDL, the NPS central recordkeeper &mdash; an inference from a masked label, not a finding.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>One line:</strong> One 31 Dec 2026 tweet with three masked screenshots claims cps.cg.gov.in/uploads/ was an open directory listing of 140 pension files including a 16,112-row Nominee.xlsx &mdash; the host was unreachable at check and no tracker, news or official source corroborates: L1 captured, breach not established.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="watch">
+    <div class="inner prose">
+      <details class="watch-details" id="watch-details">
+        <summary>
+          <span class="watch-title">Hourly watcher log</span>
+          <span class="watch-summary" id="watch-summary">loading…</span>
+        </summary>
+        <div class="watch-body">
+          <p>A watcher re-checks the tracker APIs, the source, and official/news channels every hour,
+          and appends one line to the log below. It stays silent unless something new surfaces. The
+          machine-readable log is
+          <a href="../data/chhattisgarh-cps-pension-uploads-watch.json">chhattisgarh-cps-pension-uploads-watch.json</a>.</p>
+          <p class="small" id="watch-status" style="color:var(--muted)">Loading watcher log…</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Hourly watcher log (table, scrolls horizontally)">
+            <table id="watch-table">
+              <thead><tr><th scope="col">Checked (IST)</th><th scope="col">Checked (UTC)</th><th scope="col">Status</th><th scope="col">What was seen</th></tr></thead>
+              <tbody id="watch-body">
+                <tr><td colspan="4">Loading… If this stays empty, read the <a href="../data/chhattisgarh-cps-pension-uploads-watch.json">JSON log</a>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <noscript><p class="small">JavaScript is off — read the <a href="../data/chhattisgarh-cps-pension-uploads-watch.json">JSON log</a> directly.</p></noscript>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="block" id="limits">
+    <div class="inner prose">
+      <h2>What we did not do</h2>
+      <ul>
+        <li>We did not download any file from the listing beyond a claim sample — no link to a file was present and the host was unreachable, so no sample was viewed; the screenshots mask every cell.</li>
+        <li>We did not contact the group or use any negotiation handle on the board.</li>
+        <li>We did not probe Chhattisgarh CPS pension portal’s systems. This is a claim review of what the source and its
+        mirrors say. We sent ordinary GETs to the public home page only.</li>
+        <li>We published no personal data.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="settle">
+    <div class="inner prose">
+      <h2>What would actually settle it</h2>
+      <ol>
+        <li><strong>A sample, a file tree, or a size.</strong> A live or archived copy of the listing &mdash; a Wayback capture, a cache, or the index HTML with file names &mdash; plus one non-personal sample row showing the header and whether 16,112 rows and two columns are what the caption says. Neither is in the post; its only link points at the photo.</li>
+        <li><strong>A statement from Chhattisgarh CPS pension portal.</strong> A statement from the Government of Chhattisgarh (Finance Department / Directorate of Pension &amp; Provident Fund) or the portal operator confirming an open directory was found and closed, or that /uploads/ was never publicly served &mdash; and any CERT-In note that follows. An RTI asking whether /uploads/ was publicly accessible on 15 Dec 2026 would also settle it.</li>
+        <li><strong>A CERT-In advisory or ministry statement.</strong> Not public by default; if one appears, it will be after remediation.</li>
+        <li><strong>Time.</strong> Placeholder cards either turn into published listings within days or sit as stubs.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="advice">
+    <div class="inner prose">
+      <h2>If you are a customer of Chhattisgarh CPS pension portal</h2>
+      <div class="callout">
+        <div class="co-title">What this claim does and does not mean for you</div>
+        <ul style="margin-bottom:0">
+          <li>What is alleged exposed is narrow but identifying: a scheme-holder&rsquo;s PRAN (the NPS permanent retirement account number) paired with the name of the nominee they named. That is personal data; it is not a password, bank account or OTP, and nobody has shown it circulating. If the listing was real and is now closed, the risk is a targeted &ldquo;pension nominee&rdquo; call or SMS citing details the caller should not know.</li>
+          <li><strong>The harm to watch is the phishing wave.</strong> Expect calls, SMS, WhatsApp or mail citing
+          “the Chhattisgarh CPS pension portal data leak” — fake refunds, fake notices and re-verification requests. Go to the
+          official app or site by typing the address yourself.</li>
+          <li><strong>If one arrives:</strong> don’t click, and report it on
+          <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> or 1930.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="pays">
+    <div class="inner prose">
+      <h2>Who pays</h2>
+      <p>If the listing was real, the people exposed are Chhattisgarh&rsquo;s CPS subscribers and the nominees they named &mdash; state employees, serving and retired, whose PRAN and family names sat in a working file in an upload folder. If it is not established, the cost is the phishing that follows the headline: callers offering to &ldquo;verify your PRAN&rdquo; or &ldquo;update your nominee&rdquo; for a fee. The department pays in remediation and explanation time; the reader pays in worry. Pension portals are a standing lure, and a screenshot alone gives a stranger a reason to sound credible on the next call.</p>
+    </div>
+  </section>
+
+  <section class="block" id="method">
+    <div class="inner prose">
+      <h2>Method &amp; sources</h2>
+      <p>Read-only claim verification, 2026-12-31 (IST). We fetched the tracker APIs and victim
+      records, read the source directly, and searched for official or media coverage. Full desk notes:
+      <code>CyberOpsec/notes/2026-12-31-chhattisgarh-cps-pension-uploads.md</code>.</p>
+      <ul>
+                <li>@TheThreatWire on X: <a href="https://x.com/TheThreatWire/status/2138496768774168922" rel="noopener">status 2138496768774168922</a> (31 Dec 2026 04:45:35 UTC / 10:15 IST; 1 like, 0 replies, 0 reposts at 14:43 UTC); photos <a href="https://pbs.twimg.com/media/Ha13UPbWgAAmBci.jpg" rel="noopener">Ha13UPbWgAAmBci.jpg</a> (1200&times;598, 71,632 B, sha256 <code>28590cdf97f5439a9178f1aa56642bb0b8c9d3ffdc38163a8aa3032b2b01c5f2</code>), <a href="https://pbs.twimg.com/media/Ha13X_tWUAAt0Qs.jpg" rel="noopener">Ha13X_tWUAAt0Qs.jpg</a> (1120&times;620, 39,534 B, sha256 <code>3939422b86a7301cad3ec41978f5afd3cf913a654b87d93ac1afb036a9301d8f</code>), <a href="https://pbs.twimg.com/media/Ha13beMXsAA4SAt.jpg" rel="noopener">Ha13beMXsAA4SAt.jpg</a> (1200&times;598, 69,756 B, sha256 <code>2045e4e0bdc9175aaee9e8137ac411f0eeb9158e122171563c8bac7f9690ea74</code>); t.co/zVgOktPSG7 &rarr; twitter.com/TheThreatWire/status/2138496768774168922/photo/1.</li>
+        <li>Entity host: <a href="https://cps.cg.gov.in/" rel="noopener">https://cps.cg.gov.in/</a> and <code>/uploads/</code> &mdash; DNS A 129.154.253.133 (Cloudflare DoH, 31 Dec 2026), TCP 80/443/8080 timeout; GET timeout from sandbox, ocitwo (Indian vantage), Tor SOCKS 9060; <a href="https://check-host.net/check-report/655a07e7k792" rel="noopener">check-host.net report 655a07e7k792</a> &mdash; six nodes (Canada, India Mumbai, Italy, Kazakhstan, Portugal, Russia) all &ldquo;Connection timed out&rdquo;. Sibling <a href="https://pension.cg.gov.in/" rel="noopener">pension.cg.gov.in</a> &rarr; HTTP 302 (144.24.127.177) from both sandbox and ocitwo.</li>
+        <li>Certificate history: <a href="https://crt.sh/?q=cps.cg.gov.in&amp;output=json" rel="noopener">crt.sh &mdash; cps.cg.gov.in</a> (latest cert 27 Oct 2025, emSign SSL CA - G1, valid to 21 Nov 2026). Archives: <a href="https://archive.org/wayback/available?url=cps.cg.gov.in" rel="noopener">Wayback availability &mdash; no snapshots</a>; <a href="https://urlscan.io/api/v1/search/?q=domain%3Acps.cg.gov.in" rel="noopener">urlscan.io search (30 days)</a> &rarr; 0 results.</li>
+        <li>ransomware.live v2 API (31 Dec 2026 ~14:50 UTC): <code>/v2/searchvictims/chhattisgarh</code> &rarr; &ldquo;No victims found&rdquo;; <code>/v2/searchvictims/cps.cg.gov.in</code> &rarr; &ldquo;No victims found&rdquo;.</li>
+        <li>RansomLook API (31 Dec 2026 ~14:50 UTC): <code>/api/search?q=cps.cg.gov.in</code> and <code>q=chhattisgarh govt</code> &rarr; empty; <code>q=chhattisgarh</code> &rarr; one post &ldquo;IBC24 News&rdquo; (group hive, 2022-01-25).</li>
+        <li>Breach House India, <a href="https://breach.house/country/IN" rel="noopener">breach.house/country/IN</a> (31 Dec 2026, HTTP 200, 269,005 bytes) &mdash; no Chhattisgarh, pension or CPS row.</li>
+        <li>Negative checks, 31 Dec 2026 14:45&ndash;15:05 UTC: web searches for the claim, &ldquo;cps.cg.gov.in&rdquo;, and Chhattisgarh pension nominee exposure &mdash; no news report, no government statement, no CERT-In advisory, no PIB item.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <span class="f-brand"><span class="mark" aria-hidden="true">◆</span> breachverify<span>.cashlessconsumer.in</span> — India breach-claim verification</span>
+    <div class="f-links">
+      <a href="https://cashlessconsumer.in">cashlessconsumer.in</a>
+      <a href="https://x.com/logic" target="_blank" rel="noopener">@logic</a>
+      <a href="../index.html#method">Method &amp; Ethics</a>
+    </div>
+    <span class="f-note">Read-only claim verification · No PII published · Demo stub only, no download · Human-supervised agentic work · Reviewed 2026-12-18</span>
+    <span class="f-note f-privacy">Analytics: cookieless, aggregate-only page counts via self-hosted GoatCounter — no cookies, no stored IP addresses or user agents; country, referrer and page path are kept only as totals.</span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  var src = "../data/chhattisgarh-cps-pension-uploads-watch.json";
+  var body = document.getElementById("watch-body");
+  var status = document.getElementById("watch-status");
+  function cell(text, cls) {
+    var td = document.createElement("td");
+    if (cls) td.className = cls;
+    td.textContent = text;
+    return td;
+  }
+  function pillFor(st) {
+    var s = (st || "").toLowerCase();
+    if (s.indexOf("no change") !== -1) return "no change";
+    if (s.indexOf("baseline") !== -1) return "baseline";
+    return st || "update";
+  }
+  fetch(src)
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) {
+      if (!d || !Array.isArray(d.entries)) throw new Error("bad log");
+      if (status) {
+        while (status.firstChild) status.removeChild(status.firstChild);
+        var lb = document.createElement("b"); lb.textContent = "Last checked: ";
+        status.appendChild(lb);
+        status.appendChild(document.createTextNode((d.last_checked_ist || d.last_checked_utc || "—") + " · "));
+        var sb = document.createElement("b"); sb.textContent = "Status: ";
+        status.appendChild(sb);
+        status.appendChild(document.createTextNode(d.status || "—"));
+      }
+      body.innerHTML = "";
+      d.entries.forEach(function (e) {
+        var tr = document.createElement("tr");
+        tr.appendChild(cell(e.range_ist || e.ist || "", "mono"));
+        tr.appendChild(cell(e.range_utc || e.utc || "", "mono"));
+        var td = document.createElement("td");
+        var span = document.createElement("span");
+        var label = pillFor(e.status);
+        span.className = "pill " + (label === "no change" ? "ok" : label === "baseline" ? "info" : "warn");
+        span.textContent = label;
+        td.appendChild(span);
+        tr.appendChild(td);
+        tr.appendChild(cell(e.note || ""));
+        body.appendChild(tr);
+      });
+      var details = document.getElementById("watch-details");
+      var wsum = document.getElementById("watch-summary");
+      var lastchk = d.last_checked_ist || d.last_checked_utc || "—";
+      var findings = (d.entries || []).filter(function (en) {
+        var st = (en.status || "").toLowerCase();
+        return st.indexOf("no change") === -1 && st.indexOf("baseline") === -1;
+      });
+      if (wsum) {
+        wsum.textContent = findings.length
+          ? findings.length + " finding" + (findings.length > 1 ? "s" : "") + " · last checked " + lastchk
+          : "no findings · last checked " + lastchk;
+      }
+      if (details) { if (findings.length) details.open = true; else details.open = false; }
+    })
+    .catch(function (err) {
+      if (status) status.textContent = "Watcher log unavailable (" + err.message + ") — read chhattisgarh-cps-pension-uploads-watch.json.";
+    });
+})();
+</script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/breachverify/count" async src="https://stats.cashlessconsumer.in/breachverify/count.js"></script>
+</body>
+</html>

@@ -2,14 +2,14 @@
   "claim": "MCA × Cyber Team Indonesia leak claim: 3.4 MB ZIP 'MCA database' shared via MediaFire alleged",
   "page": "https://breachverify.cashlessconsumer.in/pages/mca-cyber-team-indonesia.html",
   "status": "unverified claim · L1 captured · no listing, no sample · breach not established",
-  "last_checked_utc": "2026-12-31T08:40:00Z",
-  "last_checked_ist": "2026-12-31 14:10 IST",
+  "last_checked_utc": "2026-12-31T08:38:00Z",
+  "last_checked_ist": "2026-12-31 14:08 IST",
   "entries": [
     {
-      "utc": "2026-12-31T08:40:00Z",
-      "ist": "2026-12-31 14:10 IST",
+      "utc": "2026-12-31T08:38:00Z",
+      "ist": "2026-12-31 14:08 IST",
       "status": "baseline",
-      "note": "Baseline set from desk verification: @TheThreatWire post 2138499369208775072 (31 Dec 2026 04:55:55 UTC / 10:25 IST) relays a Cyber Team Indonesia claim to have leaked an 'MCA database' as a 3.4 MB ZIP via MediaFire, with one 492x651 card screenshot ('GOVERNMENT OF INDIA ... BY: CYBER TEAM INDONESIA ... TYPE: LEAKED ... TARGET SITE: [blank] ... DATABASE: MCA ... SIZE FILE: 3,4 MB ... DB FILE:') — no MediaFire URL in post or readable in image; t.co link resolves to mca.gov.in. Checks 08:27–08:40 UTC: mca.gov.in and /v3/ HTTP 403 (Akamai bot wall, also from ocitwo vantage; updownradar shows no outage reports on 31 Dec); ransomware.live searchvictims/mca.gov.in 404, countryvictims/IN (621) and recentvictims (100) no MCA row, group/cyberteamindonesia 404; RansomLook search for Cyber Team Indonesia and mca.gov.in empty, group 404; Breach House India country/IN no MCA row; no MCA statement, CERT-In advisory, PIB note or news report found; no file downloaded or sample seen."
+      "note": "Baseline set from desk verification: @TheThreatWire post 2138499369208775072 (31 Dec 2026 04:55:55 UTC / 10:25 IST) relays a Cyber Team Indonesia claim to have leaked an 'MCA database' as a 3.4 MB ZIP via MediaFire, with one 492x651 card screenshot ('GOVERNMENT OF INDIA ... BY: CYBER TEAM INDONESIA ... TYPE: LEAKED ... TARGET SITE: [blank] ... DATABASE: MCA ... SIZE FILE: 3,4 MB ... DB FILE:') — no MediaFire URL in post or readable in image; t.co link resolves to mca.gov.in. Checks 08:27–08:38 UTC: mca.gov.in and /v3/ HTTP 403 (Akamai bot wall, also from ocitwo vantage; updownradar shows no outage reports on 31 Dec); ransomware.live searchvictims/mca.gov.in 404, countryvictims/IN (621) and recentvictims (100) no MCA row, group/cyberteamindonesia 404; RansomLook search for Cyber Team Indonesia and mca.gov.in empty, group 404; Breach House India country/IN no MCA row; no MCA statement, CERT-In advisory, PIB note or news report found; no file downloaded or sample seen."
     }
   ]
 }

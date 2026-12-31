@@ -21,7 +21,7 @@ and extent remain unverified. The attached 492x651 card screenshot reads "GOVERN
 INDONESIA / [+] TYPE : LEAKED / [+] TARGET SITE: [blank] / [+] DATABASE : MCA / [+] SIZE FILE: 3,4 MB / [+] DB FILE:"
 and ends there; no MediaFire URL appears in the post text or is legible in the image. The post's t.co link resolves to
 mca.gov.in. The only reply (@d3v_underground, 06:49 UTC) says "you didn't even sensor the link...". No ransom demand,
-file name, file list or record count is stated. Checks 31 Dec 2026 08:27–08:40 UTC: mca.gov.in and /v3/ HTTP 403
+file name, file list or record count is stated. Checks 31 Dec 2026 08:27–08:38 UTC: mca.gov.in and /v3/ HTTP 403
 (Akamai bot filtering; also 403 earlier from the Indian vantage ocitwo); updownradar shows 0 reports in the last hour
 and 24 h, 3 in 30 days, last 29 Dec 2026; ransomware.live /v2/searchvictims/mca.gov.in 404, /v2/searchvictims/mca one
 US Technology row dated 2026-12-25 (not MCA India), /v2/countryvictims/IN (621 rows) and /v2/recentvictims (100 rows)

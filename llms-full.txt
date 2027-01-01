@@ -12,6 +12,43 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## Shree Transport × cybercrime-forum database-sale claim — 89 MB, ~160,000 records, shreetransport[.]co named by a sibling post (2 X posts, 1 Jan 2027) — https://breachverify.cashlessconsumer.in/pages/shree-transport-corporation-leak.html
+
+1 Jan 2027: @TheThreatWire posted at 16:51:47 UTC (22:21:47 IST; status 2139041911117885893; text only, no link, no media;
+0 likes, 0 replies, 0 reposts at 20:43 UTC capture) that a threat actor on an underground cybercrime forum is allegedly offering
+an 89 MB database dump of approximately 160,000 records linked to Indian logistics company Shree Transport — customer and
+employee information, account credentials, contact details, physical addresses, GSTN identifiers, banking information,
+cheque details and salary records; the listing is labelled 2026 but sample dispatch records reportedly carry timestamps from
+May 2020; the post says authenticity, completeness and source remain unverified. Fifty minutes earlier @TheDarkwebNews posted
+at 16:01:28 UTC (21:31:28 IST; status 2139029249419792680; 2 likes, 1 reply, 1 repost; one photo Ha9bw4oW4AEW8k_.jpg 1188x874,
+not downloaded) naming the domain shreetransport[.]co, saying the data is in CSV, SQL and database export formats, listing
+observed schema fields (names, emails, passwords, mobile numbers, addresses, GSTN tax IDs, bank account numbers, IFSC codes,
+cheque details, staff salary records, branch details, vehicle numbers, agency contacts) and marking the item "Status: Sample
+Observed". Neither post links to a listing, names the forum or the seller, or gives a file count.
+
+Entity: shreetransport.co is the sign-in portal of "SHREE TRANSPORT CORPORATION" — 307 to /login, HTTP 200, 14,240 B,
+sha256 0ef9b308…, Next.js behind Cloudflare, title "Shree Transport", meta description "Shree Transport Corporation ERP",
+heading "SHREE TRANSPORT CORPORATION — Sign in to start your session"; /about HTTP 200, 22,711 B, sha256 9c274b30…, a generic
+logistics blurb and privacy policy; /contact serves the same login page byte-for-byte. No breach or security notice. The domain
+comes from the sibling post, not from @TheThreatWire's text; several unrelated Indian firms are called Shree Transport.
+
+Checks 1 Jan 2027 20:43–20:50 UTC: RansomLook /api/search?q=shree transport returns 0 groups, 0 markets, 0 posts, 0 leaks
+(q=shree returns sai.org.in and infinedi.net only); /api/recent 100 rows (2026-12-30 07:15 UTC – 2027-01-01 20:17 UTC) none.
+ransomware.live v2 searchvictims/shree: 2 rows, sai.org.in (krybit, IN, 2026-10-02) and Nrt India (thegentlemen, IN, 2026-05-06),
+neither Shree Transport; recentvictims 100 rows (2026-12-28 22:09 UTC – 2027-01-01 15:30 UTC) carry India rows Rishabh
+Instruments Pvt (Eclipse) and "Company #436" (N0n), no Shree row. Breach House India /country/IN (269,546 B) has no Shree entry
+(its keyword search redirects to a login and was not used). No company statement, CERT-In advisory, exchange filing or news
+report found (web searches topic=news past week, general past month); analyzer.vecert.io returned HTTP 403 Cloudflare.
+Prior third-party index snippets only: HackNotice 2 Jul 2026 "(Bank information & mobile) shreetransport.co / India/" (page
+HTTP 403 to our GET) and BreachHistory observatory 1 Jul 2026 "Shree Transport Corporation (India) — alleged organizational/
+employee data leak claim (unverified)", Transport & Logistics, Employee data, source shreetransport.co (observatory URL HTTP
+404 to our GET) — a prior claim naming the same domain six months earlier; whether this listing re-advertises the same data is
+not established.
+
+Verdict: L1 captured — a forum-sale claim relayed by two X posts, with one screenshot we did not open; no listing, sample we
+could verify, tracker record, company statement or news; breach not established. Flagged for human review (claimed fields
+include passwords, bank account/IFSC and cheque details, salary records). Evidence over opinion. Harms over hype. You decide.
+
 ## Rishabh Instruments × Eclipse ransomware leak-site card — 200GB claimed, India, countdown to 10 Jan 2027 (1 tweet + 1 live Tor card, 1 Jan 2027) — https://breachverify.cashlessconsumer.in/pages/rishabh-instruments-eclipse.html
 
 1 Jan 2027: @TheThreatWire posted at 13:20:21 UTC (18:50:21 IST; status 2138988699723665508, 0 likes, 0 replies, 0 reposts at

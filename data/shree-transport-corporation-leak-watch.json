@@ -1,0 +1,15 @@
+{
+  "claim": "Shree Transport × cybercrime-forum database-sale claim — 89 MB / ~160,000 records, shreetransport[.]co named by a sibling post",
+  "page": "https://breachverify.cashlessconsumer.in/pages/shree-transport-corporation-leak.html",
+  "status": "unverified claim · L1 captured · forum seller claims an 89 MB, ~160,000-record database linked to Shree Transport (shreetransport[.]co) · no listing, sample we opened, tracker record, company statement or news · breach not established",
+  "last_checked_utc": "2027-01-01T20:50:00Z",
+  "last_checked_ist": "2027-01-02 02:20 IST",
+  "entries": [
+    {
+      "utc": "2027-01-01T20:50:00Z",
+      "ist": "2027-01-02 02:20 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification. Source: @TheDarkwebNews post 2139029249419792680 (1 Jan 2027 16:01:28 UTC; 2 likes, 1 reply, 1 repost; names shreetransport[.]co; one 1188x874 photo not downloaded; 'Status: Sample Observed') and @TheThreatWire post 2139041911117885893 (16:51:47 UTC; 0 likes, 0 replies, 0 reposts; text only, no link or domain). Claim: 89 MB dump, ~160,000 records, listing labelled 2026, sample rows dated May 2020; fields claimed include passwords, emails, mobile numbers, addresses, GSTN identifiers, bank account numbers, IFSC codes, cheque details, salary records. Checks 1 Jan 2027 20:43-20:50 UTC: RansomLook search q='shree transport' 0 posts (q=shree: sai.org.in, infinedi.net), recent 100 rows none; ransomware.live searchvictims/shree 2 rows (sai.org.in krybit, Nrt India thegentlemen) neither Shree Transport, recentvictims 100 rows (28 Dec 2026 22:09 UTC - 1 Jan 2027 15:30 UTC) no Shree row; Breach House India /country/IN (269,546 B) no Shree entry; shreetransport.co 307 -> /login HTTP 200 (14,240 B, sha256 0ef9b308...) 'Shree Transport Corporation ERP' sign-in, /about 200 (22,711 B) no notice, /contact serves the login page; no company statement, CERT-In advisory, exchange filing or news report. Prior third-party index snippets only: HackNotice 2 Jul 2026 '(Bank information & mobile) shreetransport.co / India/' and BreachHistory observatory 1 Jul 2026 unverified organizational/employee data leak claim, source shreetransport.co. Flagged for human review: sensitive fields (passwords, bank/cheque details, salary records) claimed if genuine."
+    }
+  ]
+}

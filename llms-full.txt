@@ -12,6 +12,28 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## Airtel India DLT portal (Airtel Business Commercial Communication Platform) × 500 error exposing raw SQL and table schema claim (2 screenshots, 1 Jan 2027) — https://breachverify.cashlessconsumer.in/pages/airtel-dlt-sql-error.html
+
+1 Jan 2027: @TheThreatWire posted at 06:43:15 UTC (12:13 IST; status 2138888767037751334, 0 likes, 0 replies, 0
+reposts at capture, two photos): "Airtel India DLT Portal Reportedly Exposes Raw SQL Queries and Database Schema
+Information". The two Chrome DevTools screenshots are of
+airtel.in/business/commercial-communication/revamp/auth/sms-template-registration?action=resubmit: the first shows
+a "RESUBMIT REQUEST" page ("Something went wrong") and a selected request with "Status Code: 500 Internal Server
+Error", "Airtel_server: ONLINE", 12 requests; the second shows the response body — a Java/Hibernate–PostgreSQL error
+repeated for three handler names ("Called filterDisplayNameRecord", "Called editDisplayNameRecord", "Called
+removeDisplayNameRecord"): "could not execute statement [ERROR: duplicate key value violates unique constraint
+'ucc_entity_header_template_registration_pkey' Detail: Key (template_id)=(262870605092117) already exists.] [update
+ucc_entity_header_template_registration set entity_airtel_refid=?, brand_dlt_id=?, brand_name=?, ... template_var_count=?,
+verified=?, verified_on=?, dlt_verified_ts=? where id=?]" — about 35 column names. Values are bound placeholders;
+no customer record, sample, leak-site card or ransom demand; the t.co link resolves to the tweet's own photo.
+Checks 1 Jan 2027 08:02–08:25 UTC: airtel.in/business/commercial-communication HTTP 403 Akamai from the sandbox,
+HTTP 200 (4,964 B, title "Commercial Communication Platform") from Indian vantage ocitwo, HEAD to the screenshot path
+503 AkamaiGHost; ransomware.live v2 API returned HTTP 404 at check (lookup incomplete); RansomLook q=airtel one
+unrelated 2025 post, q=airtel dlt / airtel.in empty; Breach House India /country/IN (269,221 B) no airtel or dlt row;
+no news coverage, no Airtel statement, no CERT-In advisory; not logged in, no form submitted, error not reproduced.
+Rating: L1 captured — a verbose SQL error (schema-level information disclosure) claim, not a data breach; no customer
+data shown; breach not established. Watcher log: data/airtel-dlt-sql-error-watch.json.
+
 ## DCB Bank × cyber security incident disclosure (SEBI LODR Regulation 30, entity filing, 31 Dec 2026) — https://breachverify.cashlessconsumer.in/pages/dcb-bank-cyber-incident.html
 
 31 Dec 2026: DCB Bank Limited (Mumbai; BSE 532772, NSE DCBBANK) filed a SEBI LODR Regulation 30 disclosure

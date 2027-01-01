@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<!--
+  breachverify.cashlessconsumer.in — verification page template
+  -------------------------------------------------------------
+  Copy this file to pages/<slug>.html and replace every placeholder token.
+  Author it with pages/-relative links (../css, ../js, ../data), as below.
+  The hourly watcher log is a <details> block, closed by default. Its script opens it
+  automatically ONLY when the watch JSON contains an entry whose status is not
+  "no change" and not "baseline". Keep that behaviour: no findings -> collapsed.
+  Registration checklist (also in Skills/breachverify/SKILL.md):
+   1. pages/<slug>.html (this template, filled)
+   2. data/<slug>-watch.json (templates/watcher.json copied; page field = canonical URL)
+   3. index.html: add one row in #claims table
+   4. data/claims.json: add the claim object
+   5. sitemap.xml: add <url>
+   6. llms.txt: add one line under Verifications
+  Never: download victim files beyond a claim sample, publish PII, contact the extortion group,
+  or probe the target. Passive claim review only. See https://cyber.cashlessconsumer.in/about.html
+-->
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="CashlessConsumer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airtel Business DLT portal: a screenshot claims a 500 error response exposed raw SQL and table schema | BreachVerify · CashlessConsumer</title>
+<meta name="description" content="1 Jan 2027: @TheThreatWire says a 500 error on Airtel's Commercial Communication (DLT) portal exposes raw SQL and table schema. Two DevTools screenshots; not reproduced; L1 captured; breach not established.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/airtel-dlt-sql-error.html">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CashlessConsumer · BreachVerify">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Airtel Business DLT portal: a screenshot claims a 500 error response exposed raw SQL and table schema">
+<meta property="og:description" content="1 Jan 2027: @TheThreatWire says a 500 error on Airtel's Commercial Communication (DLT) portal exposes raw SQL and table schema. Two DevTools screenshots; not reproduced; L1 captured; breach not established.">
+<meta property="og:url" content="https://breachverify.cashlessconsumer.in/pages/airtel-dlt-sql-error.html">
+<meta property="og:image" content="https://breachverify.cashlessconsumer.in/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="breachverify.cashlessconsumer.in — India breach-claim verification by CashlessConsumer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@logic">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Airtel Business DLT portal: a screenshot claims a 500 error response exposed raw SQL and table schema", "description": "1 Jan 2027: @TheThreatWire says a 500 error on Airtel's Commercial Communication (DLT) portal exposes raw SQL and table schema. Two DevTools screenshots; not reproduced; L1 captured; breach not established.", "url": "https://breachverify.cashlessconsumer.in/pages/airtel-dlt-sql-error.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "2027-01-01", "dateModified": "2027-01-01"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">◆</span> breachverify<span class="tld">.cashlessconsumer.in</span></a>
+    <span class="folio" aria-hidden="true">India breach-claim verification · CyberOpsec</span>
+    <nav class="links" id="primary-nav" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#claims">All verifications</a>
+      <a href="../index.html#method">Method</a>
+      <a href="https://cyber.cashlessconsumer.in/" target="_blank" rel="noopener">CyberOpsec ↗</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+  </div>
+</header>
+
+<details class="disclosure">
+  <summary>
+    <div class="inner">
+      <span class="ai-badge">Agentic work</span> We use standard / unablated GLM 5.3 Flash / DeepSeek 4.1 Flash with Zero Data Retention for our work <span class="dblink"><span class="chev" aria-hidden="true">▸</span> what this means</span>
+    </div>
+  </summary>
+  <div class="d-body">
+    <div class="inner">
+      <p>Everything on this site is <b>agentic cyber work</b>: AI agents running on
+      <b>Zo Computer</b> plan the probes, execute read-only scans, analyse the results and
+      draft the findings — using <b>standard / unablated GLM 5.3 Flash and DeepSeek 4.1 Flash</b>, run with <b>Zero Data Retention</b>. A human steers and monitors
+      every stage. No scan runs, no finding is disclosed and no text is published without human
+      review and sign-off.</p>
+      <p>The machine does the legwork at speed and scale; the intent, the ethics and the
+      accountability are human.</p>
+    </div>
+  </div>
+</details>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="inner">
+      <div class="crumb"><a href="../index.html">breachverify</a> / Airtel Business DLT portal · Verbose SQL error claim · 2 screenshots</div>
+      <span class="kicker">🛡️ Claim verification · Verbose SQL error / schema disclosure claim &middot; 2 Chrome DevTools screenshots</span>
+      <h1>Airtel Business DLT portal: a screenshot claims a 500 error response exposed raw SQL and table schema</h1>
+      <p class="lede">
+        On 1 January 2027, @TheThreatWire posted two Chrome DevTools screenshots said to be from Airtel&#8217;s Commercial Communication (DLT) portal, where a &ldquo;Resubmit Request&rdquo; returns HTTP 500 with a Hibernate/PostgreSQL error naming the table <code>ucc_entity_header_template_registration</code>, its columns and a primary-key constraint. We archived and OCR&#8217;d both images. The screenshots show a verbose SQL error response &mdash; not a data dump: no customer records, sample, leak-site card or ransom demand. The portal answers from an Indian vantage (HTTP 200); we did not log in or resubmit a template. Captured at L1; breach not established.
+      </p>
+      <p class="small" style="color:var(--muted);margin-top:14px">
+        <b>Watcher note:</b> an hourly watcher re-checks the trackers, the leak source and
+        official/media channels. Latest result and full log:
+        <a href="#watch">Watcher log</a>.
+      </p>
+      <div class="stats">
+        <div class="stat-card"><div class="num">2</div><div class="label">Chrome DevTools screenshots (1 Jan 2027) showing a 500 Internal Server Error response</div></div>
+        <div class="stat-card"><div class="num">0</div><div class="label">customer records, samples, leak-site cards or ransom demands in the claim</div></div>
+        <div class="stat-card"><div class="num">~35</div><div class="label">column names of one table (ucc_entity_header_template_registration) named in the leaked SQL, plus its PK constraint</div></div>
+        <div class="stat-card"><div class="num">L1</div><div class="label">captured &middot; single-source tweet, error not reproduced &middot; breach not established</div></div>
+      </div>
+      <div class="cta-row">
+        <a class="cta ghost" href="../index.html#claims">All breach verifications</a>
+        <a class="cta ghost" href="#watch">Hourly watcher log</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block"><div class="inner prose">
+    <div class="callout">
+      <div class="co-title">TL;DR</div>
+      <ul style="margin-bottom:0">
+        <li><strong>The claim:</strong> @TheThreatWire on X, 1 Jan 2027 06:43:15 UTC (12:13 IST; status 2138888767037751334): &ldquo;Airtel India DLT Portal Reportedly Exposes Raw SQL Queries and Database Schema Information&rdquo; &mdash; with two Chrome DevTools screenshots.</li>
+        <li><strong>What the source actually shows:</strong> Two DevTools captures over the Airtel Business Commercial Communication (DLT) template-registration page (&hellip;/revamp/auth/sms-template-registration?action=resubmit): a &ldquo;Something went wrong&rdquo; page, and the selected request showing <strong>Status Code 500 Internal Server Error</strong> with a response body that is a Hibernate/PostgreSQL error naming the table <code>ucc_entity_header_template_registration</code>, one primary-key constraint, its column list and one template_id (262870605092117). No customer records, no sample.</li>
+        <li><strong>What we could not find:</strong> No reproduction of the 500 response (it would need a DLT portal login and a resubmit &mdash; we did not log in); no Airtel statement; no CERT-In advisory; no news coverage; no tracker listing, leak-site card or sample.</li>
+        <li><strong>Our level:</strong> L1 captured &mdash; one tweet and two hashed screenshots. The 500 SQL error is the claimant&rsquo;s own capture; breach not established.</li>
+        <li><strong>If you are a customer:</strong> Airtel Business DLT portal account holders: the screenshots show schema-level error leakage, not customer data. No action on this evidence; treat unsolicited &ldquo;Airtel data leak&rdquo; calls or links as phishing.</li>
+      </ul>
+    </div>
+
+    <details class="mini-toc" open>
+      <summary>On this page</summary>
+      <nav aria-label="On this page">
+        <a href="#claim"><span class="toc-n">01</span>The claim, as posted</a>
+        <a href="#source"><span class="toc-n">02</span>What the source actually shows</a>
+        <a href="#verification"><span class="toc-n">03</span>Our verification</a>
+        <a href="#watch"><span class="toc-n">04</span>Hourly watcher log</a>
+        <a href="#limits"><span class="toc-n">05</span>What we did not do</a>
+        <a href="#settle"><span class="toc-n">06</span>What would actually settle it</a>
+        <a href="#advice"><span class="toc-n">07</span>If you are a customer of Airtel Business DLT portal</a>
+        <a href="#pays"><span class="toc-n">08</span>Who pays</a>
+        <a href="#method"><span class="toc-n">09</span>Method &amp; sources</a>
+      </nav>
+    </details>
+  </div></section>
+
+  <section class="block alt" id="claim">
+    <div class="inner prose">
+      <h2>The claim, as posted</h2>
+      <p>The claim is a single @TheThreatWire post (0 likes, 0 replies, 0 reposts at capture 08:05 UTC) carrying text and two pictures. The pictures are the claim: a Chrome DevTools Network panel showing an HTTP 500 response on a DLT portal SMS-template resubmit page, and a response body showing the SQL UPDATE that failed. No finder, researcher or organisation is named, no leak site or sample is linked, and the post&rsquo;s only link resolves to its own photo.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="What the claimant asserts (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Field</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><td>Source</td><td>@TheThreatWire on X &mdash; 1 Jan 2027 06:43:15 UTC (12:13 IST), status 2138888767037751334 (0 likes, 0 replies, 0 reposts at capture 08:05 UTC); two photos Ha7b8umWkAAX852.jpg (1200&times;675, 108,699 B, sha256 e773ee14ff762905d47d14f340632027f8b99aeb31f76b021def889a08e42d8f) and Ha7b-soXwAEYTLM.jpg (1200&times;675, 161,060 B, sha256 ee3f9a1d3f598c5b91bf49e701b15a59d9bc413bddf44241bc3c1c69d82141d5). t.co/9DRYcIzFyv resolves to twitter.com/TheThreatWire/status/2138888767037751334/photo/1.</td></tr>
+            <tr><td>Victim name on the board</td><td>Airtel Business Commercial Communication Platform (Airtel India DLT portal) &mdash; airtel.in/business/commercial-communication; SMS template registration and resubmission for DLT headers and templates, operated by Bharti Airtel Limited</td></tr>
+            <tr><td>Claim text</td><td>Post text: &ldquo;Airtel India DLT Portal Reportedly Exposes Raw SQL Queries and Database Schema Information https://t.co/9DRYcIzFyv&rdquo;. Screenshot 1: Airtel Business Commercial Communication portal page &ldquo;RESUBMIT REQUEST&rdquo; / &ldquo;Something went wrong&rdquo; with DevTools Network response headers &ldquo;Status Code: 500 Internal Server Error&rdquo;, &ldquo;Airtel_server: ONLINE&rdquo;, 12 requests. Screenshot 2: response body &mdash; &ldquo;could not execute statement [ERROR: duplicate key value violates unique constraint &lsquo;ucc_entity_header_template_registration_pkey&rsquo; Detail: Key (template_id)=(262870605092117) already exists.] [update ucc_entity_header_template_registration set &hellip;&rdquo; &mdash; repeated for three handler names (&ldquo;Called filterDisplayNameRecord&rdquo;, &ldquo;Called editDisplayNameRecord&rdquo;, &ldquo;Called removeDisplayNameRecord&rdquo;).</td></tr>
+            <tr><td>Date claimed / first seen</td><td>Posted 1 Jan 2027 06:43:15 UTC (12:13 IST). Desk check and capture: 1 Jan 2027 08:02&ndash;08:25 UTC (13:32&ndash;13:55 IST).</td></tr>
+            <tr><td>Ransom demand / data size / domain</td><td>Claimed: a 500 error response from the Airtel Business Commercial Communication (DLT) portal exposes a raw SQL UPDATE statement and database schema &mdash; table ucc_entity_header_template_registration, about 35 column names, the primary-key constraint ucc_entity_header_template_registration_pkey and one template_id (262870605092117). No record contents, no customer data, no file, no sample, no leak site, no ransom demand.</td></tr>
+            <tr><td>Publication state</td><td>One tweet and two screenshots, 1 Jan 2027. No leak-site card, no tracker entry, no paste or archive, no sample. Error response not reproduced; no Airtel statement; no CERT-In advisory; no news report.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="source">
+    <div class="inner prose">
+      <h2>What the source actually shows</h2>
+      <p>The two pictures are Chrome DevTools on a page at airtel.in/business/commercial-communication/revamp/auth/sms-template-registration?action=resubmit. In the first, the portal page heading reads &ldquo;RESUBMIT REQUEST&rdquo; with &ldquo;Something went wrong&rdquo; and the copy &ldquo;Resubmit Request &mdash; Update and resubmit your SMS template for approval.&rdquo;; the Network panel (12 requests) selects a request whose response headers show <strong>Status Code 500 Internal Server Error</strong>, Remote Address (2600:140f:c00::b854:1871):443, Referrer Policy strict-origin-when-cross-origin, Airtel_server: ONLINE, Access-Control-Allow-Origin: *, 19.9 kB transferred. The second picture is the response Preview: a Java/Hibernate&ndash;PostgreSQL error string repeated for three handler names &mdash; &ldquo;Called filterDisplayNameRecord&rdquo;, &ldquo;Called editDisplayNameRecord&rdquo; and &ldquo;Called removeDisplayNameRecord&rdquo; &mdash; each reading &ldquo;could not execute statement [ERROR: duplicate key value violates unique constraint &lsquo;ucc_entity_header_template_registration_pkey&rsquo; Detail: Key (template_id)=(262870605092117) already exists.] [update ucc_entity_header_template_registration set entity_airtel_refid=?, brand_dlt_id=?, brand_name=?, consent_template_dlt_id=?, created_by=?, created_on=?, dlt_verify_err=?, domain_name=?, dynamic_char_count=?, dynamic_variables=?, error_present=?, error_status=?, error_status_on=?, modified_by=?, modified_on=?, pc_id=?, request_origin=?, status=?, template_alias=?, template_content=?, template_content_changed=?, template_content_type_id=?, template_dlt_id=?, template_header_id=?, template_id=?, template_soc_id=?, template_ref_id=?, template_sample_content=?, template_text_type=?, template_toc_id=?, template_type_id=?, template_type_code=?, template_var_count=?, verified=?, verified_on=?, dlt_verified_ts=? where id=?]&rdquo;. Every value is a bound placeholder (?); the only literal is the duplicate template_id. No customer record, mobile number, email, template text or credential appears in either screenshot. Airtel runs one of the operator DLT portals (alongside Jio, Vi and BSNL) where senders register SMS headers and templates under TRAI&rsquo;s DLT regime.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="verification">
+    <div class="inner prose">
+      <h2>Our verification</h2>
+      <p>We score claims, not vibes. The rubric is the same on every BreachVerify page:
+      <strong>L0</strong> rumour, <strong>L1</strong> captured (claim archived), <strong>L2</strong>
+      inventory-consistent, <strong>L3</strong> sample-verified, <strong>L4</strong> corroborated by
+      an independent source, <strong>L5</strong> published reporting.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Claim scores (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Claim</th><th scope="col">Asserted by</th><th scope="col">Level</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>A 500 error response from the Airtel Business Commercial Communication (DLT) SMS-template portal exposes raw SQL and table schema</td>
+              <td>@TheThreatWire (1 Jan 2027, status 2138888767037751334)</td>
+              <td><strong>L1 captured</strong></td>
+              <td>Two Chrome DevTools screenshots show a 500 response and a Hibernate/PostgreSQL statement naming ucc_entity_header_template_registration, its PK constraint and ~35 column names; single-source and not independently reproduced (needs a portal login and a template resubmit, which we did not do).</td>
+            </tr>
+            <tr>
+              <td>A data breach &mdash; customer or subscriber data exposed</td>
+              <td>Not claimed, not shown</td>
+              <td><strong>Not established</strong></td>
+              <td>No customer records, sample, file list, leak-site card or ransom demand; the error names a schema and one internal template_id only.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>One line:</strong> If the error response is live it is an information-disclosure bug (one table&rsquo;s schema, one template row id), not a data breach &mdash; single-source and not reproduced.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="watch">
+    <div class="inner prose">
+      <details class="watch-details" id="watch-details">
+        <summary>
+          <span class="watch-title">Hourly watcher log</span>
+          <span class="watch-summary" id="watch-summary">loading…</span>
+        </summary>
+        <div class="watch-body">
+          <p>A watcher re-checks the tracker APIs, the source, and official/news channels every hour,
+          and appends one line to the log below. It stays silent unless something new surfaces. The
+          machine-readable log is
+          <a href="../data/airtel-dlt-sql-error-watch.json">airtel-dlt-sql-error-watch.json</a>.</p>
+          <p class="small" id="watch-status" style="color:var(--muted)">Loading watcher log…</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Hourly watcher log (table, scrolls horizontally)">
+            <table id="watch-table">
+              <thead><tr><th scope="col">Checked (IST)</th><th scope="col">Checked (UTC)</th><th scope="col">Status</th><th scope="col">What was seen</th></tr></thead>
+              <tbody id="watch-body">
+                <tr><td colspan="4">Loading… If this stays empty, read the <a href="../data/airtel-dlt-sql-error-watch.json">JSON log</a>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <noscript><p class="small">JavaScript is off — read the <a href="../data/airtel-dlt-sql-error-watch.json">JSON log</a> directly.</p></noscript>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="block" id="limits">
+    <div class="inner prose">
+      <h2>What we did not do</h2>
+      <ul>
+        <li>We did not download any file from the listing beyond a claim sample — none shown &mdash; the claim has no listing, file or sample.</li>
+        <li>We did not contact the group or use any negotiation handle on the board.</li>
+        <li>We did not probe Airtel Business DLT portal’s systems. This is a claim review of what the source and its
+        mirrors say. We sent ordinary GETs to the public home page only.</li>
+        <li>We published no personal data.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="settle">
+    <div class="inner prose">
+      <h2>What would actually settle it</h2>
+      <ol>
+        <li><strong>A sample, a file tree, or a size.</strong> There is no sample here. What would settle it is a reproducible response: a DLT-portal account holder triggering the same resubmit error and capturing the 500 body, or Airtel confirming the error path.</li>
+        <li><strong>A statement from Airtel Business DLT portal.</strong> Airtel should confirm whether the 500 error response leaks SQL, and whether error responses now return generic messages.</li>
+        <li><strong>A CERT-In advisory or ministry statement.</strong> Not public by default; if one appears, it will be after remediation.</li>
+        <li><strong>Time.</strong> Placeholder cards either turn into published listings within days or sit as stubs.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="advice">
+    <div class="inner prose">
+      <h2>If you are a customer of Airtel Business DLT portal</h2>
+      <div class="callout">
+        <div class="co-title">What this claim does and does not mean for you</div>
+        <ul style="margin-bottom:0">
+          <li>The screenshots show a backend error leaking table and column names from the DLT template-registration system &mdash; no customer data. If you hold an Airtel Business DLT portal account you do not need to do anything on this evidence; if you see a 500 error page, note it and report it to Airtel Business support.</li>
+          <li><strong>The harm to watch is the phishing wave.</strong> Expect calls, SMS, WhatsApp or mail citing
+          “the Airtel Business DLT portal data leak” — fake refunds, fake notices and re-verification requests. Go to the
+          official app or site by typing the address yourself.</li>
+          <li><strong>If one arrives:</strong> don’t click, and report it on
+          <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> or 1930.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="pays">
+    <div class="inner prose">
+      <h2>Who pays</h2>
+      <p>Bharti Airtel Limited (Airtel Business), which operates the Commercial Communication (DLT) portal on airtel.in. If the error message is live, the fix is server-side: return a generic 500 body, keep the SQL error in server logs, and suppress Hibernate/JDBC exception text. The portal is fronted by Akamai (server: AkamaiGHost; the screenshot&rsquo;s response headers carry &ldquo;Airtel_server: ONLINE&rdquo;).</p>
+    </div>
+  </section>
+
+  <section class="block" id="method">
+    <div class="inner prose">
+      <h2>Method &amp; sources</h2>
+      <p>Read-only claim verification, 2027-01-01 (IST). We fetched the tracker APIs and victim
+      records, read the source directly, and searched for official or media coverage. Full desk notes:
+      <code>CyberOpsec/notes/2027-01-01-airtel-dlt-sql-error.md</code>.</p>
+      <ul>
+        <li>@TheThreatWire on X, 1 Jan 2027 06:43:15 UTC &mdash; <a href="https://x.com/TheThreatWire/status/2138888767037751334" rel="noopener">status 2138888767037751334</a>; photos <a href="https://pbs.twimg.com/media/Ha7b8umWkAAX852.jpg" rel="noopener">Ha7b8umWkAAX852.jpg</a> and <a href="https://pbs.twimg.com/media/Ha7b-soXwAEYTLM.jpg" rel="noopener">Ha7b-soXwAEYTLM.jpg</a> (OCR, 3&times; upscale; sha256 recorded in the claim table).</li>
+        <li>Airtel Business Commercial Communication Platform &mdash; <a href="https://www.airtel.in/business/commercial-communication" rel="noopener">airtel.in/business/commercial-communication</a>: HTTP 403 Akamai &ldquo;Access Denied&rdquo; from the Zo sandbox; HTTP 200 (4,964 B, title &ldquo;Commercial Communication Platform&rdquo;) from Indian vantage ocitwo; HEAD to the screenshot path &rarr; 503 AkamaiGHost. Not logged in, no form submitted.</li>
+        <li>Trackers at check: <a href="https://www.ransomware.live/v2/searchvictims/airtel" rel="noopener">ransomware.live v2 searchvictims/airtel</a> returned HTTP 404 (endpoint not serving JSON at check, lookup incomplete); <a href="https://www.ransomlook.io/api/search?q=airtel" rel="noopener">RansomLook search q=airtel</a> &rarr; one unrelated post (airtelligence.com, inc ransom, 2025-03-19), q=airtel dlt and q=airtel.in empty; <a href="https://breach.house/country/IN" rel="noopener">Breach House India /country/IN</a> (269,221 B) &mdash; no airtel, no dlt row.</li>
+        <li>News/official search: no coverage of this claim, no Airtel statement, no CERT-In advisory found (1 Jan 2027).</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <span class="f-brand"><span class="mark" aria-hidden="true">◆</span> breachverify<span>.cashlessconsumer.in</span> — India breach-claim verification</span>
+    <div class="f-links">
+      <a href="https://cashlessconsumer.in">cashlessconsumer.in</a>
+      <a href="https://x.com/logic" target="_blank" rel="noopener">@logic</a>
+      <a href="../index.html#method">Method &amp; Ethics</a>
+    </div>
+    <span class="f-note">Read-only claim verification · No PII published · Demo stub only, no download · Human-supervised agentic work · Reviewed 2026-12-18</span>
+    <span class="f-note f-privacy">Analytics: cookieless, aggregate-only page counts via self-hosted GoatCounter — no cookies, no stored IP addresses or user agents; country, referrer and page path are kept only as totals.</span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  var src = "../data/airtel-dlt-sql-error-watch.json";
+  var body = document.getElementById("watch-body");
+  var status = document.getElementById("watch-status");
+  function cell(text, cls) {
+    var td = document.createElement("td");
+    if (cls) td.className = cls;
+    td.textContent = text;
+    return td;
+  }
+  function pillFor(st) {
+    var s = (st || "").toLowerCase();
+    if (s.indexOf("no change") !== -1) return "no change";
+    if (s.indexOf("baseline") !== -1) return "baseline";
+    return st || "update";
+  }
+  fetch(src)
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) {
+      if (!d || !Array.isArray(d.entries)) throw new Error("bad log");
+      if (status) {
+        while (status.firstChild) status.removeChild(status.firstChild);
+        var lb = document.createElement("b"); lb.textContent = "Last checked: ";
+        status.appendChild(lb);
+        status.appendChild(document.createTextNode((d.last_checked_ist || d.last_checked_utc || "—") + " · "));
+        var sb = document.createElement("b"); sb.textContent = "Status: ";
+        status.appendChild(sb);
+        status.appendChild(document.createTextNode(d.status || "—"));
+      }
+      body.innerHTML = "";
+      d.entries.forEach(function (e) {
+        var tr = document.createElement("tr");
+        tr.appendChild(cell(e.range_ist || e.ist || "", "mono"));
+        tr.appendChild(cell(e.range_utc || e.utc || "", "mono"));
+        var td = document.createElement("td");
+        var span = document.createElement("span");
+        var label = pillFor(e.status);
+        span.className = "pill " + (label === "no change" ? "ok" : label === "baseline" ? "info" : "warn");
+        span.textContent = label;
+        td.appendChild(span);
+        tr.appendChild(td);
+        tr.appendChild(cell(e.note || ""));
+        body.appendChild(tr);
+      });
+      var details = document.getElementById("watch-details");
+      var wsum = document.getElementById("watch-summary");
+      var lastchk = d.last_checked_ist || d.last_checked_utc || "—";
+      var findings = (d.entries || []).filter(function (en) {
+        var st = (en.status || "").toLowerCase();
+        return st.indexOf("no change") === -1 && st.indexOf("baseline") === -1;
+      });
+      if (wsum) {
+        wsum.textContent = findings.length
+          ? findings.length + " finding" + (findings.length > 1 ? "s" : "") + " · last checked " + lastchk
+          : "no findings · last checked " + lastchk;
+      }
+      if (details) { if (findings.length) details.open = true; else details.open = false; }
+    })
+    .catch(function (err) {
+      if (status) status.textContent = "Watcher log unavailable (" + err.message + ") — read airtel-dlt-sql-error-watch.json.";
+    });
+})();
+</script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/breachverify/count" async src="https://stats.cashlessconsumer.in/breachverify/count.js"></script>
+</body>
+</html>

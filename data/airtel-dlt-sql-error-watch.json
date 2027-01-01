@@ -1,0 +1,15 @@
+{
+  "claim": "Airtel India DLT portal (Airtel Business Commercial Communication Platform) × 500 error response exposing raw SQL and table schema claim (2 DevTools screenshots)",
+  "page": "https://breachverify.cashlessconsumer.in/pages/airtel-dlt-sql-error.html",
+  "status": "unverified claim · L1 captured · verbose SQL error screenshots only, no data, not reproduced · breach not established",
+  "last_checked_utc": "2027-01-01T08:25:00Z",
+  "last_checked_ist": "2027-01-01 13:55 IST",
+  "entries": [
+    {
+      "utc": "2027-01-01T08:25:00Z",
+      "ist": "2027-01-01 13:55 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification: @TheThreatWire post 2138888767037751334 (1 Jan 2027 06:43:15 UTC / 12:13 IST; 0 likes, 0 replies, 0 reposts at capture 08:05 UTC) claiming the Airtel India DLT portal exposes raw SQL queries and database schema, with two Chrome DevTools screenshots (1200x675; 108,699 B sha256 e773ee14ff762905d47d14f340632027f8b99aeb31f76b021def889a08e42d8f; 161,060 B sha256 ee3f9a1d3f598c5b91bf49e701b15a59d9bc413bddf44241bc3c1c69d82141d5). Screenshots: page 'RESUBMIT REQUEST' at airtel.in/business/commercial-communication/revamp/auth/sms-template-registration?action=resubmit with 'Something went wrong'; selected request Status Code 500 Internal Server Error, Airtel_server: ONLINE, 12 requests; response body a Hibernate/PostgreSQL error naming table ucc_entity_header_template_registration, PK constraint ucc_entity_header_template_registration_pkey, ~35 column names and template_id 262870605092117. No customer records, sample, leak-site card or ransom demand; t.co resolves to its own photo. Checks 08:02-08:25 UTC: airtel.in/business/commercial-communication HTTP 403 Akamai from sandbox, HTTP 200 (4,964 B, 'Commercial Communication Platform') from ocitwo; HEAD to screenshot path 503 AkamaiGHost; ransomware.live v2 API returned 404 at check; RansomLook q=airtel one unrelated post, other queries empty; Breach House India /country/IN no airtel/dlt row; no news coverage, Airtel statement or CERT-In advisory; no login, no form submitted, no sample."
+    }
+  ]
+}

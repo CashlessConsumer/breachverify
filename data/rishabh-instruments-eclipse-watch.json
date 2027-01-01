@@ -1,0 +1,15 @@
+{
+  "claim": "Rishabh Instruments × Eclipse ransomware leak-site card — 200GB claimed, India, countdown to 10 Jan 2027",
+  "page": "https://breachverify.cashlessconsumer.in/pages/rishabh-instruments-eclipse.html",
+  "status": "unverified claim · L1 captured · Eclipse leak-site countdown card claims 200GB for Rishabh Instruments Pvt (www.rishabh.co.in), India · no sample, locked link · no company/SEBI statement · breach not established",
+  "last_checked_utc": "2027-01-01T15:00:00Z",
+  "last_checked_ist": "2027-01-01 20:30 IST",
+  "entries": [
+    {
+      "utc": "2027-01-01T15:00:00Z",
+      "ist": "2027-01-01 20:30 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification. @TheThreatWire 1 Jan 2027 13:20:21 UTC (status 2138988699723665508, 0 likes/0 replies/0 reposts at 14:45 UTC, one photo sha256 bb0e9c2a…d911) relays two new Eclipse listings: Rishabh Instruments Limited, India, and Yusen Terminals LLC, USA. Eclipse Tor blog card /place/0jtipoasmy1jn5gy/ read live 14:52 UTC (HTTP 200, 8,678 B, sha256 b1bd60da…): 'Rishabh Instruments Pvt', www.rishabh.co.in, Manufacturing, India, 200GB, countdown deadline 1799598060 = 2027-01-10 16:21 UTC, 'Data example' category list only, one link 'LINK #1' locked/disabled (not followed), 0 views/0 downloads; board home 33 cards, 27 Published, 6 timers, no DEMO. RansomLook /api/search?q=rishabh: one post, eclipse, discovered 2027-01-01 12:14:50 UTC. ransomware.live v2 searchvictims/rishabh: HTTP 404; recentvictims 100 rows to 2027-01-01 06:53 UTC, no Eclipse row; group/eclipse tracked since 2026-08-11. Breach House India: Rishabh at row #01, source Eclipse, Manufacturing / Engineering, first seen 1 Jan 2027, status Pending (record eclipse-rishabh-instruments-pvt-gpgAZxF8z9Qs; mirrors the same card, one capture, 4 views / 0 downloads). rishabh.co.in HTTP 200 (563,531 B) and investor-documents page 200: no breach notice or filing. No company statement, CERT-In advisory or news report found. Breach not established; flagged for human attention (listed company, countdown to 10 Jan 2027). Sibling India card on the same board not from this post: Simplex Engineering (www.simplexengg.in, 100GB, Published) — logged as a candidate only."
+    }
+  ]
+}

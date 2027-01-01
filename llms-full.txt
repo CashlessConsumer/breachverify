@@ -12,6 +12,32 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## Rishabh Instruments × Eclipse ransomware leak-site card — 200GB claimed, India, countdown to 10 Jan 2027 (1 tweet + 1 live Tor card, 1 Jan 2027) — https://breachverify.cashlessconsumer.in/pages/rishabh-instruments-eclipse.html
+
+1 Jan 2027: @TheThreatWire posted at 13:20:21 UTC (18:50:21 IST; status 2138988699723665508, 0 likes, 0 replies, 0 reposts at
+capture 14:45 UTC, one photo) that "Eclipse ransomware group has added 2 new victims to its dark web portal — Rishabh Instruments
+Limited India / Yusen Terminals LLC USA" (the second listing is a US terminal operator, out of India scope). The claim rests on one
+card on the Eclipse Tor blog, /place/0jtipoasmy1jn5gy/, first indexed by RansomLook at 2027-01-01 12:14:50 UTC; read live over Tor
+through the board's proof-of-work challenge gate at 14:52 UTC (HTTP 200, 8,678 B, sha256 b1bd60da…). Card fields: "Rishabh
+Instruments Pvt"; www.rishabh.co.in; Manufacturing; India; 200GB; countdown "9d 5h 17m" against deadline 1799598060 = 2027-01-10
+16:21 UTC; a company-profile blurb; a "Data example" list of categories only ("Databses" [sic], Finance, Accounting, Employees Data,
+Documents, Contracts, and more); one footer link "LINK #1" marked locked/disabled (/go/0jtipoasmy1jn5gy/1, not followed); 0 views
+and 0 downloads on the card page (RansomLook's 14:03 UTC board snapshot showed 42 views). No file tree, no file names, no record
+count, no sample, no ransom figure. Eclipse board home 14:53 UTC (143,908 B, sha256 cc1874ab…): 33 cards, 27 badged Published, 6 on
+countdown timers, no DEMO text; it also carries a different India-tagged card, Simplex Engineering (www.simplexengg.in, Industrial
+Machinery, 100GB, Published), not from this post.
+Checks 1 Jan 2027: RansomLook /api/search?q=rishabh returns the same single post (group eclipse, no magnet); /api/recent (100 rows)
+includes it and the companion "YTI" (Yusen Terminals, deadline 15 Jan 2027 12:05 UTC); ransomware.live v2 searchvictims/rishabh =
+HTTP 404 "No victims found for keyword 'rishabh'"; recentvictims 100 rows (2026-12-28 12:58 UTC – 2027-01-01 06:53 UTC) carry one IN
+row ("Company #436", N0n, 29 Dec) and no Eclipse row; group/eclipse HTTP 200, tracked since 2026-08-11. Breach House India
+/country/IN (1,048 records): row #01 "Rishabh Instruments Pvt", Ransomware, source Eclipse, Manufacturing / Engineering, first seen
+1 Jan 2027, status Pending; its record (eclipse-rishabh-instruments-pvt-gpgAZxF8z9Qs) says "we had not seen its data published" and
+captures the same page ("9d 5h 8m 2s", 4 views, 0 downloads) — mirrors the group's card, not independent corroboration. Rishabh
+Instruments' public site rishabh.co.in (HTTP 200, 563,531 B; NSE/BSE ticker ₹341.35) and its investor-documents page (HTTP 200) show
+no breach notice and no SEBI LODR disclosure; no company statement, CERT-In advisory or news report found.
+Verdict: L1 captured — one leak-site countdown card, no sample, no published files; breach not established. Flagged for human
+attention (listed company, countdown to 10 Jan 2027). Evidence over opinion. Harms over hype. You decide.
+
 ## DRDO × The BlackH4t / @CuteGhostSec Telegram sale claim — 1.5 TB 'DRDO THE BLACKH4T 2026.pdf' + 3.5-billion-record VIP database (1 screenshot, 1 Jan 2027) — https://breachverify.cashlessconsumer.in/pages/drdo-blackh4t-dataset-claim.html
 
 1 Jan 2027: @TheThreatWire posted at 05:10:51 UTC (10:40:51 IST; status 2138865513673416730, 1 like, 0 replies, 0 reposts at

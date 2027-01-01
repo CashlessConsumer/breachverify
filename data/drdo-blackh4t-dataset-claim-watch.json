@@ -1,0 +1,15 @@
+{
+  "claim": "DRDO × The BlackH4t / @CuteGhostSec Telegram sale claim",
+  "page": "https://breachverify.cashlessconsumer.in/pages/drdo-blackh4t-dataset-claim.html",
+  "status": "unverified claim · L1 captured · Telegram sale of alleged 1.5 TB DRDO dataset and 3.5-billion-record VIP database · breach not established",
+  "last_checked_utc": "2027-01-01T09:05:00Z",
+  "last_checked_ist": "2027-01-01 14:35 IST",
+  "entries": [
+    {
+      "utc": "2027-01-01T09:05:00Z",
+      "ist": "2027-01-01 14:35 IST",
+      "status": "baseline",
+      "note": "@TheThreatWire 1 Jan 2027 05:10:51 UTC (status 2138865513673416730) posts one Telegram screenshot: seller 'The BlackH4t' (@CuteGhostSec) offers 'DRDO THE BLACKH4T 2026.pdf' as '1.5 Terabytes, DRDO' plus a '3.5 BILLION DATABASE' VIP tier, $130–$750; the file card reads '2 Go' (2 GB). No sample, no tracker entry (ransomware.live/RansomLook show only 2025 Babuk rows; Breach House's 11 Dec 2026 'Indian Military DRDO 2026 UNC6783.7z' is a different channel/artefact), no DRDO/MoD statement, no news coverage — breach not established."
+    }
+  ]
+}

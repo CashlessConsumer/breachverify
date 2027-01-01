@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<!--
+  breachverify.cashlessconsumer.in — verification page template
+  -------------------------------------------------------------
+  Copy this file to pages/<slug>.html and replace every placeholder token.
+  Author it with pages/-relative links (../css, ../js, ../data), as below.
+  The hourly watcher log is a <details> block, closed by default. Its script opens it
+  automatically ONLY when the watch JSON contains an entry whose status is not
+  "no change" and not "baseline". Keep that behaviour: no findings -> collapsed.
+  Registration checklist (also in Skills/breachverify/SKILL.md):
+   1. pages/<slug>.html (this template, filled)
+   2. data/<slug>-watch.json (templates/watcher.json copied; page field = canonical URL)
+   3. index.html: add one row in #claims table
+   4. data/claims.json: add the claim object
+   5. sitemap.xml: add <url>
+   6. llms.txt: add one line under Verifications
+  Never: download victim files beyond a claim sample, publish PII, contact the extortion group,
+  or probe the target. Passive claim review only. See https://cyber.cashlessconsumer.in/about.html
+-->
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="CashlessConsumer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DRDO: a Telegram seller advertises an alleged 1.5 TB DRDO dataset and a 3.5-billion-record database | BreachVerify · CashlessConsumer</title>
+<meta name="description" content="On 1 Jan 2027 @TheThreatWire relayed one Telegram screenshot in which a seller calling itself The BlackH4t (contact @CuteGhostSec) offers an alleged 1.5 TB DRDO dataset, “DRDO THE BLACKH4T 2026.pdf”, with a “3.5 BILLION DATABASE” VIP tier at $130–$750. No sample, no tracker record, no DRDO or MoD statement. L1 captured — breach not established.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/drdo-blackh4t-dataset-claim.html">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CashlessConsumer · BreachVerify">
+<meta property="og:type" content="article">
+<meta property="og:title" content="DRDO: a Telegram seller advertises an alleged 1.5 TB DRDO dataset and a 3.5-billion-record database">
+<meta property="og:description" content="On 1 Jan 2027 @TheThreatWire relayed one Telegram screenshot in which a seller calling itself The BlackH4t (contact @CuteGhostSec) offers an alleged 1.5 TB DRDO dataset, “DRDO THE BLACKH4T 2026.pdf”, with a “3.5 BILLION DATABASE” VIP tier at $130–$750. No sample, no tracker record, no DRDO or MoD statement. L1 captured — breach not established.">
+<meta property="og:url" content="https://breachverify.cashlessconsumer.in/pages/drdo-blackh4t-dataset-claim.html">
+<meta property="og:image" content="https://breachverify.cashlessconsumer.in/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="breachverify.cashlessconsumer.in — India breach-claim verification by CashlessConsumer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@logic">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "DRDO: a Telegram seller advertises an alleged 1.5 TB DRDO dataset and a 3.5-billion-record database", "description": "On 1 Jan 2027 @TheThreatWire relayed one Telegram screenshot in which a seller calling itself The BlackH4t (contact @CuteGhostSec) offers an alleged 1.5 TB DRDO dataset, “DRDO THE BLACKH4T 2026.pdf”, with a “3.5 BILLION DATABASE” VIP tier at $130–$750. No sample, no tracker record, no DRDO or MoD statement. L1 captured — breach not established.", "url": "https://breachverify.cashlessconsumer.in/pages/drdo-blackh4t-dataset-claim.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "2027-01-01", "dateModified": "2027-01-01"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">◆</span> breachverify<span class="tld">.cashlessconsumer.in</span></a>
+    <span class="folio" aria-hidden="true">India breach-claim verification · CyberOpsec</span>
+    <nav class="links" id="primary-nav" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#claims">All verifications</a>
+      <a href="../index.html#method">Method</a>
+      <a href="https://cyber.cashlessconsumer.in/" target="_blank" rel="noopener">CyberOpsec ↗</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+  </div>
+</header>
+
+<details class="disclosure">
+  <summary>
+    <div class="inner">
+      <span class="ai-badge">Agentic work</span> We use standard / unablated GLM 5.3 Flash / DeepSeek 4.1 Flash with Zero Data Retention for our work <span class="dblink"><span class="chev" aria-hidden="true">▸</span> what this means</span>
+    </div>
+  </summary>
+  <div class="d-body">
+    <div class="inner">
+      <p>Everything on this site is <b>agentic cyber work</b>: AI agents running on
+      <b>Zo Computer</b> plan the probes, execute read-only scans, analyse the results and
+      draft the findings — using <b>standard / unablated GLM 5.3 Flash and DeepSeek 4.1 Flash</b>, run with <b>Zero Data Retention</b>. A human steers and monitors
+      every stage. No scan runs, no finding is disclosed and no text is published without human
+      review and sign-off.</p>
+      <p>The machine does the legwork at speed and scale; the intent, the ethics and the
+      accountability are human.</p>
+    </div>
+  </div>
+</details>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="inner">
+      <div class="crumb"><a href="../index.html">breachverify</a> / DRDO · The BlackH4t / @CuteGhostSec Telegram sale claim</div>
+      <span class="kicker">🛡️ Claim verification · Telegram data-sale claim · “DRDO THE BLACKH4T 2026.pdf” · 1.5 TB / 3.5B-record VIP</span>
+      <h1>DRDO: a Telegram seller advertises an alleged 1.5 TB DRDO dataset and a 3.5-billion-record database</h1>
+      <p class="lede">
+        <strong>1 January 2027.</strong> @TheThreatWire posted one screenshot of a Telegram sale offer — a file card “DRDO THE BLACKH4T 2026.pdf” beside the line “1.5 Terabytes, DRDO (CAN BE PURCHASED OR JOINED IN THE VIP SPECIAL 3.5 BILLION DATABASE)”, four price tiers from $130 to $750 and the contact @CuteGhostSec. We OCR’d and hashed the image, checked the seller’s public Telegram pages, the tracker APIs and Breach House, DRDO’s public site and the news. The claim is captured at L1: nothing in the screenshot shows DRDO data, and no tracker, leak-site card, official statement or news report corroborates it. Breach not established.
+      </p>
+      <p class="small" style="color:var(--muted);margin-top:14px">
+        <b>Watcher note:</b> an hourly watcher re-checks the trackers, the leak source and
+        official/media channels. Latest result and full log:
+        <a href="#watch">Watcher log</a>.
+      </p>
+      <div class="stats">
+        <div class="stat-card"><div class="num">1</div><div class="label">tweet relaying one Telegram screenshot (1 Jan 2027) — 1 like, 0 reposts, 0 replies at capture</div></div>
+        <div class="stat-card"><div class="num">0</div><div class="label">samples, file trees, leak-site cards or tracker entries for this claim</div></div>
+        <div class="stat-card"><div class="num">1.5 TB</div><div class="label">claimed dataset size — the screenshot’s own file card for the PDF reads “2 Go” (2 GB)</div></div>
+        <div class="stat-card"><div class="num">L1</div><div class="label">captured · one tweet + one screenshot · breach not established</div></div>
+      </div>
+      <div class="cta-row">
+        <a class="cta ghost" href="../index.html#claims">All breach verifications</a>
+        <a class="cta ghost" href="#watch">Hourly watcher log</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block"><div class="inner prose">
+    <div class="callout">
+      <div class="co-title">TL;DR</div>
+      <ul style="margin-bottom:0">
+        <li><strong>The claim:</strong> @TheThreatWire on X, 1 Jan 2027 05:10:51 UTC (10:40:51 IST; status 2138865513673416730; 1 like, 0 replies, 0 reposts at capture 08:45 UTC): “Threat Actor Advertises Alleged 1.5 TB DRDO Dataset and Access to a 3.5 Billion-Record Database” — with one screenshot.</li>
+        <li><strong>What the source actually shows:</strong> The screenshot is a Telegram file view headed “Private Military &amp; Gov” (“3.530.489.025 fichiers”; tabs Média / Fichiers / Liens) — a channel that groups stolen-dataset listings by category. It shows a file card, “DRDO THE BLACKH4T 2026.pdf” (“2 Go, 20.10.26 à 10:58”), and a sales post: “1.5 Terabytes, DRDO (CAN BE PURCHASED OR JOINED IN THE VIP SPECIAL 3.5 BILLION DATABASE)”, “New Discount valid 30 Dec - 5 Jan”, $130 / 2 months, $250 / 6 months, $500 / 1 year, $750 lifetime, “Contacts @CuteGhostSec”. No sample, no file tree, no record, no DRDO system or date range is shown. The t.co link resolves to the tweet’s own photo. @CuteGhostSec is a Telegram contact page titled “The BlackH4t” that points to channel @TheBlackH4t666 (about 1,456 subscribers; no public web preview).</li>
+        <li><strong>What we could not find:</strong> No record of this claim on ransomware.live (searchvictims/DRDO = 2 rows, both Babuk, Mar–Apr 2025; countryvictims/IN = 621 rows, newest 29 Dec 2026 and not DRDO) or RansomLook (recent 100 rows to 1 Jan 2027 08:58 UTC; search “DRDO” = three Babuk posts from 2025; q=CuteGhost empty). Breach House India index has one DRDO row from 11 Dec 2026 — a different listing, from Telegram channel “Database World ROC”, filename “Indian Military DRDO 2026 UNC6783.7z”. We found no DRDO or Ministry of Defence statement on this offer, no CERT-In advisory and no news report.</li>
+        <li><strong>Our level:</strong> L1 captured — one tweet and one screenshot. The sale offer is the seller’s own claim; nothing in it shows DRDO records and no independent source corroborates it. Breach not established.</li>
+        <li><strong>If you are a customer:</strong> DRDO is a defence research agency; there is no consumer account or password to change on this evidence. Anyone messaging you about a “DRDO data leak” — refund, re-verification, payment — is phishing. If you work with DRDO or a partner lab, use your organisation’s security channel.</li>
+      </ul>
+    </div>
+
+    <details class="mini-toc" open>
+      <summary>On this page</summary>
+      <nav aria-label="On this page">
+        <a href="#claim"><span class="toc-n">01</span>The claim, as posted</a>
+        <a href="#source"><span class="toc-n">02</span>What the source actually shows</a>
+        <a href="#verification"><span class="toc-n">03</span>Our verification</a>
+        <a href="#watch"><span class="toc-n">04</span>Hourly watcher log</a>
+        <a href="#limits"><span class="toc-n">05</span>What we did not do</a>
+        <a href="#settle"><span class="toc-n">06</span>What would actually settle it</a>
+        <a href="#advice"><span class="toc-n">07</span>If you are a customer of DRDO</a>
+        <a href="#pays"><span class="toc-n">08</span>Who pays</a>
+        <a href="#method"><span class="toc-n">09</span>Method &amp; sources</a>
+      </nav>
+    </details>
+  </div></section>
+
+  <section class="block alt" id="claim">
+    <div class="inner prose">
+      <h2>The claim, as posted</h2>
+      <p>The claim is one @TheThreatWire post: a line of text and one picture. The picture is the claim — an OCR-readable screenshot of a Telegram channel’s file view with a sales message and price list. No finder, research firm, ransomware group or leak site is named; no sample or file listing is shown; the post’s only link resolves to its own photo. The seller handle @CuteGhostSec appears three times in the screenshot as the contact.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="What the claimant asserts (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Field</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><td>Source</td><td><a href="https://x.com/TheThreatWire/status/2138865513673416730" rel="noopener">@TheThreatWire status 2138865513673416730</a>, 1 Jan 2027 05:10:51 UTC — text + one photo <a href="https://pbs.twimg.com/media/Ha7G055W8AAi1OR.png" rel="noopener">Ha7G055W8AAi1OR.png</a> (478×540, 159,069 B, sha256 8a88429c30f6d26210e5182ffbe5abe4af169940ab78f72cce0b40699d4abc81; OCR at 3–4× upscale); t.co/qoxUbUroOg → the tweet’s own photo. Seller Telegram pages: <a href="https://t.me/CuteGhostSec" rel="noopener">t.me/CuteGhostSec</a>, <a href="https://t.me/TheBlackH4t666" rel="noopener">t.me/TheBlackH4t666</a> (public page GET only; no message sent).</td></tr>
+            <tr><td>Victim name on the board</td><td>DRDO — Defence Research and Development Organisation (Department of Defence R&amp;D, Ministry of Defence, Government of India), drdo.gov.in</td></tr>
+            <tr><td>Claim text</td><td>Post: “Threat Actor Advertises Alleged 1.5 TB DRDO Dataset and Access to a 3.5 Billion-Record Database https://t.co/qoxUbUroOg”. Screenshot (OCR): header “Private Military &amp; Gov”, “3.530.489.025 fichiers”; tabs “Média · Fichiers · Liens”; file card “DRDO THE BLACKH4T 2026.pdf” — “2 Go, 20.10.26 à 10:58”; message “1.5 Terabytes, DRDO (CAN BE PURCHASED OR JOINED IN THE VIP SPECIAL 3.5 BILLION DATABASE)”, “New Discount valid 30 Dec - 5 Jan”, “$130 For 2 Months (Special data for various countries)”, “$250 For 6 months ( VIP All Country/3.5B+ Channels)”, “$500 For 1 Year (3.5B+ VIP Channels)”, “$750 For permanent/Lifetime (3,5B+ VIP Channels)”, “Contacts”, “@CuteGhostSec” ×3, footer “edited 9:42 AM”.</td></tr>
+            <tr><td>Date claimed / first seen</td><td>Posted 1 Jan 2027 05:10:51 UTC (10:40:51 IST). Desk check and capture: 1 Jan 2027 08:45–09:05 UTC (14:15–14:35 IST). The screenshot’s file row is dated “20.10.26 à 10:58” and the discount is said to run “30 Dec - 5 Jan”.</td></tr>
+            <tr><td>Ransom demand / data size / domain</td><td>Claimed: a 1.5 TB DRDO dataset presented as “DRDO THE BLACKH4T 2026.pdf”, plus access to a “3.5 BILLION DATABASE” (channel header: 3,530,489,025 files). Prices: $130 / 2 months, $250 / 6 months, $500 / 1 year, $750 lifetime. Contact: @CuteGhostSec. Note: the file card for the one PDF shown reads “2 Go” (2 GB), not 1.5 TB. No ransom demand — this is a sale offer, not an extortion countdown.</td></tr>
+            <tr><td>Publication state</td><td>One tweet and one screenshot, 1 Jan 2027. No leak-site card from a named group, no tracker entry, no sample, file tree, paste or archive. The seller’s public Telegram pages exist (t.me/CuteGhostSec and t.me/TheBlackH4t666 HTTP 200; t.me/s/TheBlackH4t666 HTTP 302 — no public preview). No DRDO or MoD statement, no CERT-In advisory, no news report.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="source">
+    <div class="inner prose">
+      <h2>What the source actually shows</h2>
+      <p><p>We downloaded the one photo (478×540 PNG, 159,069 B, sha256 8a88429c…c81) and OCR’d it at 3–4× upscale. It is a Telegram channel screen in French (tabs “Média”, “Fichiers”, “Liens”) headed “Private Military &amp; Gov”, with a file counter “3.530.489.025 fichiers”. A file card sits under it — “DRDO THE BLACKH4T 2026.pdf”, metadata line “2 Go, 20.10.26 à 10:58” (2 GB, dated 20 October 2026). Below, the sales message: “1.5 Terabytes, DRDO (CAN BE PURCHASED OR JOINED IN THE VIP SPECIAL 3.5 BILLION DATABASE)”, “New Discount valid 30 Dec - 5 Jan”, four tiers ($130 / 2 months; $250 / 6 months; $500 / 1 year; $750 lifetime, described as “VIP All Country/3.5B+ Channels”), “Contacts @CuteGhostSec” three times, and “edited 9:42 AM”. That is all that was published: no screenshot of records, no sample file, no hash, no document count, no date range, no DRDO system named. The one figure that is concrete — the size on the card — says 2 GB, not 1.5 TB, and a single 2 GB PDF cannot be a 1.5 TB dataset.</p><p><b>Seller checks (GET only, 1 Jan 2027).</b> <a href="https://t.me/CuteGhostSec" rel="noopener">t.me/CuteGhostSec</a> → HTTP 200, a Telegram contact page titled “The BlackH4t” whose description is the link t.me/TheBlackH4t666; no post feed. <a href="https://t.me/TheBlackH4t666" rel="noopener">t.me/TheBlackH4t666</a> → HTTP 200, channel “The BlackH4t”, “1 456 subscribers”; its public description carries a “Session : …” string, which we do not reproduce; t.me/s/TheBlackH4t666 → HTTP 302 (no web preview). The TGStat mirror (tgstat.com/ru/channel/@TheBlackH4t666) indexes posts from this channel selling claimed datasets from other countries — a 25 Oct 2026 post offering a 6.3-billion-record Google customer database (2.9 TB) and claimed Israeli defence records (2.5 TB), Mossad (1 TB) and IDF (1 TB) — and a 30 Nov 2026 post listing the contact @MR_UNC6783. The “The BlackH4t” name also recurs in 2026 threat-intel posts (e.g. ThreatMon on the Google claim; a 27 Dec 2026 hacktivist digest listing claimed Mossad 4.2 TB, IRGC 300 GB+, Florida DMV 2 TB and Atlas Air 1.27 TB) and in Taiwanese and Moroccan press for hospital and bank claims. We did not verify any of those claims either; a catalogue spanning many countries is consistent with repackaging older material (our inference).</p><p><b>Trackers and leak-site indexes (1 Jan 2027 08:45–08:55 UTC).</b> ransomware.live v2 searchvictims/DRDO → 2 rows, both Babuk / babuk2 in Mar–Apr 2025 (drdo.gov.in, 2 Apr 2025; “Access to Indian Ministry of Defence and Military Secret (DRDO) documents By Babuk Locker 2.0”, 10 Mar 2025), nothing newer. ransomware.live countryvictims/IN → 621 rows, newest 29 Dec 2026 (“Company #436”), no DRDO row newer than 2025. RansomLook /api/recent (100 rows, newest 1 Jan 2027 08:58 UTC) — no DRDO; /api/search?q=DRDO → three babuk-bjorka posts dated 10 Mar–2 Apr 2025; /api/search?q=CuteGhost → empty. <a href="https://breach.house/country/IN" rel="noopener">Breach House India</a> (269,221 B) carries one DRDO row: “Indian Military DRDO 2026 UNC6783.7z”, type Breach, source Telegram channel “Database World ROC”, country India, first seen 11 Dec 2026, status Leaked, Telegram link gated (record <a href="https://breach.house/breach/database-world-roc-indian-military-drdo-2026-unc67837z-878802e63510" rel="noopener">878802e63510</a>; “What the channel wrote: Indian Military DRDO 2026 UNC6783.7z”). Breach House search “DRDO” returns four rows — that one, “DRDO _Documents.7z” from the same channel (27 Apr 2025), and the two 2025 Babuk rows; searches for “BlackH4t” and “CuteGhost” return no matching DRDO record. That 11 Dec 2026 listing is a different artefact from a different channel; the shared “UNC6783” handle (the seller’s @MR_UNC6783 contact) suggests a possible link, but that is <b>inferred, not established</b>.</p><p><b>Entity and official channels.</b> DRDO’s public site drdo.gov.in redirects to its Hindi domain (डीआरडीओ.सरकार.भारत/drdo/hi/, title “मुख्य पृष्ठ | रक्षा अनुसंधान एवं विकास संगठन - डीआरडीओ, रक्षा मंत्रालय, भारत सरकार”): HTTP 200, 425,971 B from our Indian vantage node (the connection is refused from the Zo sandbox); the home page carries no breach, leak, ransom or hack notice. No DRDO or Ministry of Defence statement, PIB release or CERT-In advisory about this offer appeared in a news search (week to 1 Jan 2027).</p><p><b>Prior DRDO sale claims, for context.</b> DRDO has been named in sale claims before. On 10 Mar 2025 Babuk Locker 2.0 claimed 20 TB with a 753 MB sample; on 2 Apr 2025 babuk2 listed drdo.gov.in claiming 30 TB. On 29 July 2026 Alibi Global Threat Intelligence Group reported about 31 GB of alleged DRDO data offered at $8,000; Ministry of Defence officials told reporters the reports were “incorrect and unverified”, said there was no evidence of an active cyber attack, unauthorised intrusion or ongoing exfiltration, and described the documents as outdated, mostly unclassified, no longer representative of current configurations and in part deliberately fabricated, the same material having been offered by several actors (Economic Times, Deccan Chronicle, 29 Jul 2026). Those statements concern the July 2026 claim, not this one — but they are the pattern any buyer or reporter should weigh.</p></p>
+    </div>
+  </section>
+
+  <section class="block alt" id="verification">
+    <div class="inner prose">
+      <h2>Our verification</h2>
+      <p>We score claims, not vibes. The rubric is the same on every BreachVerify page:
+      <strong>L0</strong> rumour, <strong>L1</strong> captured (claim archived), <strong>L2</strong>
+      inventory-consistent, <strong>L3</strong> sample-verified, <strong>L4</strong> corroborated by
+      an independent source, <strong>L5</strong> published reporting.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Claim scores (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Claim</th><th scope="col">Asserted by</th><th scope="col">Level</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>A Telegram seller (“The BlackH4t”, contact @CuteGhostSec) advertises an alleged 1.5 TB DRDO dataset and access to a “3.5 billion database” at $130–$750</td>
+              <td>@TheThreatWire (1 Jan 2027, status 2138865513673416730) relaying the seller’s screenshot</td>
+              <td><strong>L1 captured</strong></td>
+              <td>One tweet and one screenshot, OCR’d and hashed. The screenshot shows a file card and price list only: the card reads “2 Go” (2 GB), not 1.5 TB; no sample, file tree, record, leak-site card, tracker entry, DRDO/MoD statement or news report exists; the seller’s catalogue spans many countries (our inference: possible repackaging).</td>
+            </tr>
+            <tr>
+              <td>A data breach of DRDO systems or records</td>
+              <td>Not shown; claimed only by the seller</td>
+              <td><strong>Not established</strong></td>
+              <td>Nothing in the screenshot demonstrates DRDO-origin data, and no independent source corroborates it. Breach House’s separate 11 Dec 2026 record from channel “Database World ROC” is a different artefact and not verified here.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>One line:</strong> A tweet, a Telegram screenshot and a price list: captured at L1, with no sample, no tracker record and no DRDO or MoD statement — the claim of a 1.5 TB DRDO dataset is a sale offer and nothing more.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="watch">
+    <div class="inner prose">
+      <details class="watch-details" id="watch-details">
+        <summary>
+          <span class="watch-title">Hourly watcher log</span>
+          <span class="watch-summary" id="watch-summary">loading…</span>
+        </summary>
+        <div class="watch-body">
+          <p>A watcher re-checks the tracker APIs, the source, and official/news channels every hour,
+          and appends one line to the log below. It stays silent unless something new surfaces. The
+          machine-readable log is
+          <a href="../data/drdo-blackh4t-dataset-claim-watch.json">drdo-blackh4t-dataset-claim-watch.json</a>.</p>
+          <p class="small" id="watch-status" style="color:var(--muted)">Loading watcher log…</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Hourly watcher log (table, scrolls horizontally)">
+            <table id="watch-table">
+              <thead><tr><th scope="col">Checked (IST)</th><th scope="col">Checked (UTC)</th><th scope="col">Status</th><th scope="col">What was seen</th></tr></thead>
+              <tbody id="watch-body">
+                <tr><td colspan="4">Loading… If this stays empty, read the <a href="../data/drdo-blackh4t-dataset-claim-watch.json">JSON log</a>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <noscript><p class="small">JavaScript is off — read the <a href="../data/drdo-blackh4t-dataset-claim-watch.json">JSON log</a> directly.</p></noscript>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="block" id="limits">
+    <div class="inner prose">
+      <h2>What we did not do</h2>
+      <ul>
+        <li>We did not download any file from the listing beyond a claim sample — none was shown, and the claim links to no listing, paste or file — the only link resolves to the tweet’s own photo.</li>
+        <li>We did not contact the group or use any negotiation handle on the board.</li>
+        <li>We did not probe DRDO’s systems. This is a claim review of what the source and its
+        mirrors say. We sent ordinary GETs to the public home page only.</li>
+        <li>We published no personal data.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="settle">
+    <div class="inner prose">
+      <h2>What would actually settle it</h2>
+      <ol>
+        <li><strong>A sample, a file tree, or a size.</strong> Not present here. What would settle it is a file tree, or a modest sample of named DRDO documents with dates and provenance checked by a researcher, or an explanation of the 2 GB PDF the card shows. A single 2 GB file is not a 1.5 TB dataset, and the card shows no records.</li>
+        <li><strong>A statement from DRDO.</strong> DRDO, or the Ministry of Defence, should say whether any current or legacy material is involved — as officials did on 29 July 2026, when they called a similar DRDO sale report “incorrect and unverified” and the material outdated, unclassified and repackaged.</li>
+        <li><strong>A CERT-In advisory or ministry statement.</strong> Not public by default; if one appears, it will be after remediation.</li>
+        <li><strong>Time.</strong> Placeholder cards either turn into published listings within days or sit as stubs.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="advice">
+    <div class="inner prose">
+      <h2>If you are a customer of DRDO</h2>
+      <div class="callout">
+        <div class="co-title">What this claim does and does not mean for you</div>
+        <ul style="margin-bottom:0">
+          <li>Nothing here names an account or shows credentials; the screenshot is a sale offer for documents, not a credential dump, so no password reset or account action is supported by the evidence.</li>
+          <li><strong>The harm to watch is the phishing wave.</strong> Expect calls, SMS, WhatsApp or mail citing
+          “the DRDO data leak” — fake refunds, fake notices and re-verification requests. Go to the
+          official app or site by typing the address yourself.</li>
+          <li><strong>If one arrives:</strong> don’t click, and report it on
+          <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> or 1930.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="pays">
+    <div class="inner prose">
+      <h2>Who pays</h2>
+      <p>DRDO (Department of Defence R&amp;D, Ministry of Defence, Government of India — drdo.gov.in). If the material is genuine and current, the response belongs to DRDO and MoD: establish what the corpus is, whether any of it was ever public, and how it left. Buyers paying for “VIP 3.5B+” channels pay in advance on a screenshot and carry the legal risk of holding claimed defence data.</p>
+    </div>
+  </section>
+
+  <section class="block" id="method">
+    <div class="inner prose">
+      <h2>Method &amp; sources</h2>
+      <p>Read-only claim verification, 2027-01-01 (IST). We fetched the tracker APIs and victim
+      records, read the source directly, and searched for official or media coverage. Full desk notes:
+      <code>CyberOpsec/notes/2027-01-01-drdo-blackh4t-dataset-claim.md</code>.</p>
+      <ul>
+        <li>@TheThreatWire on X, 1 Jan 2027 05:10:51 UTC — <a href="https://x.com/TheThreatWire/status/2138865513673416730" rel="noopener">status 2138865513673416730</a>; photo <a href="https://pbs.twimg.com/media/Ha7G055W8AAi1OR.png" rel="noopener">Ha7G055W8AAi1OR.png</a> (478×540, 159,069 B, sha256 8a88429c30f6d26210e5182ffbe5abe4af169940ab78f72cce0b40699d4abc81); OCR at 3–4× upscale; t.co/qoxUbUroOg → the tweet’s own photo.</li>
+<li>Telegram (GET only): <a href="https://t.me/CuteGhostSec" rel="noopener">t.me/CuteGhostSec</a> (HTTP 200 — contact page “The BlackH4t”, links t.me/TheBlackH4t666); <a href="https://t.me/TheBlackH4t666" rel="noopener">t.me/TheBlackH4t666</a> (HTTP 200 — “The BlackH4t”, “1 456 subscribers”; t.me/s/TheBlackH4t666 HTTP 302). One string in the public channel description is withheld as credential-like. No message posted, no account contacted.</li>
+<li><a href="https://www.ransomware.live/v2/searchvictims/DRDO" rel="noopener">ransomware.live v2 searchvictims/DRDO</a> → 2 rows, Babuk/babuk2, 10 Mar 2025 and 2 Apr 2025; <a href="https://www.ransomware.live/v2/countryvictims/IN" rel="noopener">countryvictims/IN</a> → 621 rows, newest 29 Dec 2026, no DRDO row after 2025.</li>
+<li>RansomLook: /api/search?q=DRDO → 3 babuk-bjorka posts (10 Mar–2 Apr 2025); /api/search?q=CuteGhost → empty; /api/recent → 100 rows to 1 Jan 2027 08:58 UTC, none DRDO.</li>
+<li>Breach House: <a href="https://breach.house/country/IN" rel="noopener">/country/IN</a> → one DRDO row, “Indian Military DRDO 2026 UNC6783.7z”, source “Database World ROC”, first seen 11 Dec 2026, status Leaked, Telegram link gated (<a href="https://breach.house/breach/database-world-roc-indian-military-drdo-2026-unc67837z-878802e63510" rel="noopener">record 878802e63510</a>); search “DRDO” → 4 rows incl. “DRDO _Documents.7z” (27 Apr 2025) and the two 2025 Babuk rows; “BlackH4t” and “CuteGhost” → no matching DRDO record.</li>
+<li><a href="https://www.drdo.gov.in/" rel="noopener">drdo.gov.in</a> → HTTP 200, 425,971 B, redirects to डीआरडीओ.सरकार.भारत/drdo/hi/ (title “मुख्य पृष्ठ | रक्षा अनुसंधान एवं विकास संगठन - डीआरडीओ, रक्षा मंत्रालय, भारत सरकार”), read from Indian vantage node ocitwo (sandbox connection refused); home page has 0 breach/leak/ransom/hack notices. GET only, nothing probed.</li>
+<li>News: <a href="https://m.economictimes.com/tech/technology/reports-on-cybersecurity-incident-involving-drdo-incorrect-unverified-official/articleshow/132698742.cms" rel="noopener">Economic Times, 29 Jul 2026</a> (“Reports on cybersecurity incident involving DRDO ‘incorrect, unverified’: Official”); <a href="https://www.deccanchronicle.com/nation/current-affairs/dark-web-listing-sparks-drdo-data-breach-claims-officials-respond-1974958" rel="noopener">Deccan Chronicle, 29 Jul 2026</a>; VARIndia (Mar 2025 Babuk Locker 2.0 claim, 20 TB, 753 MB sample); siberpol (2 Apr 2025 babuk2 claim, 30 TB). No report found for the 1 Jan 2027 claim.</li>
+<li>TGStat channel mirror, <a href="https://tgstat.com/ru/channel/@TheBlackH4t666" rel="noopener">@TheBlackH4t666</a> — indexed Oct–Nov 2026 posts and contact handle @MR_UNC6783.</li>
+<li>Third-party relays noted for context only (not verified): ThreatMon on the claimed 6.3B-record Google dataset; a 27 Dec 2026 hacktivist digest listing other The BlackH4t claims.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <span class="f-brand"><span class="mark" aria-hidden="true">◆</span> breachverify<span>.cashlessconsumer.in</span> — India breach-claim verification</span>
+    <div class="f-links">
+      <a href="https://cashlessconsumer.in">cashlessconsumer.in</a>
+      <a href="https://x.com/logic" target="_blank" rel="noopener">@logic</a>
+      <a href="../index.html#method">Method &amp; Ethics</a>
+    </div>
+    <span class="f-note">Read-only claim verification · No PII published · Demo stub only, no download · Human-supervised agentic work · Reviewed 2026-12-18</span>
+    <span class="f-note f-privacy">Analytics: cookieless, aggregate-only page counts via self-hosted GoatCounter — no cookies, no stored IP addresses or user agents; country, referrer and page path are kept only as totals.</span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  var src = "../data/drdo-blackh4t-dataset-claim-watch.json";
+  var body = document.getElementById("watch-body");
+  var status = document.getElementById("watch-status");
+  function cell(text, cls) {
+    var td = document.createElement("td");
+    if (cls) td.className = cls;
+    td.textContent = text;
+    return td;
+  }
+  function pillFor(st) {
+    var s = (st || "").toLowerCase();
+    if (s.indexOf("no change") !== -1) return "no change";
+    if (s.indexOf("baseline") !== -1) return "baseline";
+    return st || "update";
+  }
+  fetch(src)
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) {
+      if (!d || !Array.isArray(d.entries)) throw new Error("bad log");
+      if (status) {
+        while (status.firstChild) status.removeChild(status.firstChild);
+        var lb = document.createElement("b"); lb.textContent = "Last checked: ";
+        status.appendChild(lb);
+        status.appendChild(document.createTextNode((d.last_checked_ist || d.last_checked_utc || "—") + " · "));
+        var sb = document.createElement("b"); sb.textContent = "Status: ";
+        status.appendChild(sb);
+        status.appendChild(document.createTextNode(d.status || "—"));
+      }
+      body.innerHTML = "";
+      d.entries.forEach(function (e) {
+        var tr = document.createElement("tr");
+        tr.appendChild(cell(e.range_ist || e.ist || "", "mono"));
+        tr.appendChild(cell(e.range_utc || e.utc || "", "mono"));
+        var td = document.createElement("td");
+        var span = document.createElement("span");
+        var label = pillFor(e.status);
+        span.className = "pill " + (label === "no change" ? "ok" : label === "baseline" ? "info" : "warn");
+        span.textContent = label;
+        td.appendChild(span);
+        tr.appendChild(td);
+        tr.appendChild(cell(e.note || ""));
+        body.appendChild(tr);
+      });
+      var details = document.getElementById("watch-details");
+      var wsum = document.getElementById("watch-summary");
+      var lastchk = d.last_checked_ist || d.last_checked_utc || "—";
+      var findings = (d.entries || []).filter(function (en) {
+        var st = (en.status || "").toLowerCase();
+        return st.indexOf("no change") === -1 && st.indexOf("baseline") === -1;
+      });
+      if (wsum) {
+        wsum.textContent = findings.length
+          ? findings.length + " finding" + (findings.length > 1 ? "s" : "") + " · last checked " + lastchk
+          : "no findings · last checked " + lastchk;
+      }
+      if (details) { if (findings.length) details.open = true; else details.open = false; }
+    })
+    .catch(function (err) {
+      if (status) status.textContent = "Watcher log unavailable (" + err.message + ") — read drdo-blackh4t-dataset-claim-watch.json.";
+    });
+})();
+</script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/breachverify/count" async src="https://stats.cashlessconsumer.in/breachverify/count.js"></script>
+</body>
+</html>

@@ -12,6 +12,26 @@ DPI, public-sector banks, financial institutions, companies, universities, ISPs 
 Everything else stays on cyber.cashlessconsumer.in. Watcher revisits trackers, the leak site and
 official/news channels hourly; updates are written to the verification page.
 
+## DRDO × The BlackH4t / @CuteGhostSec Telegram sale claim — 1.5 TB 'DRDO THE BLACKH4T 2026.pdf' + 3.5-billion-record VIP database (1 screenshot, 1 Jan 2027) — https://breachverify.cashlessconsumer.in/pages/drdo-blackh4t-dataset-claim.html
+
+1 Jan 2027: @TheThreatWire posted at 05:10:51 UTC (10:40:51 IST; status 2138865513673416730, 1 like, 0 replies, 0 reposts at
+capture, one photo): "Threat Actor Advertises Alleged 1.5 TB DRDO Dataset and Access to a 3.5 Billion-Record Database". The one
+photo is a Telegram file view headed "Private Military & Gov" ("3.530.489.025 fichiers") with file card "DRDO THE BLACKH4T
+2026.pdf" ("2 Go, 20.10.26 a 10:58" — 2 GB, not 1.5 TB) and a sales post: "1.5 Terabytes, DRDO (CAN BE PURCHASED OR JOINED IN
+THE VIP SPECIAL 3.5 BILLION DATABASE)", "New Discount valid 30 Dec - 5 Jan", $130 / 2 months, $250 / 6 months, $500 / 1 year,
+$750 lifetime, contact @CuteGhostSec (t.me/CuteGhostSec → t.me/TheBlackH4t666, about 1,456 subscribers). No sample, file tree or
+record; the t.co link resolves to the tweet's own photo.
+Checks 1 Jan 2027 08:45–09:05 UTC: ransomware.live searchvictims/DRDO = 2 rows (both Babuk, Mar–Apr 2025); countryvictims/IN =
+621 rows, newest 29 Dec 2026, no DRDO after 2025; RansomLook search "DRDO" = 3 babuk-bjorka posts (2025), q=CuteGhost empty,
+recent 100 rows none DRDO; Breach House India = one DRDO row, "Indian Military DRDO 2026 UNC6783.7z", Telegram channel
+"Database World ROC", first seen 11 Dec 2026, status Leaked — a different artefact from a different channel (link to the
+seller's @MR_UNC6783 contact inferred, not established; searches "BlackH4t" and "CuteGhost" return no matching DRDO record);
+drdo.gov.in HTTP 200 (425,971 B) via Indian vantage node ocitwo, no breach notice; no DRDO/MoD statement, CERT-In advisory or
+news report for this claim. On 29 Jul 2026 MoD officials called a similar DRDO sale report "incorrect and unverified" and the
+material outdated, mostly unclassified and repackaged (Economic Times, Deccan Chronicle).
+Verdict: L1 captured — one tweet and one seller screenshot; nothing shows DRDO-origin data; breach not established. Flagged
+for human review (defence sector). Evidence over opinion. Harms over hype. You decide.
+
 ## Airtel India DLT portal (Airtel Business Commercial Communication Platform) × 500 error exposing raw SQL and table schema claim (2 screenshots, 1 Jan 2027) — https://breachverify.cashlessconsumer.in/pages/airtel-dlt-sql-error.html
 
 1 Jan 2027: @TheThreatWire posted at 06:43:15 UTC (12:13 IST; status 2138888767037751334, 0 likes, 0 replies, 0

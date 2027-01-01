@@ -2,9 +2,15 @@
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
   "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established · LockBit 3.0 family attribution disputed (InternalTool2M analysis, 29 Dec) · ransomware.live news-feed record with Hudson Rock stealer-log block (added 28 Dec) — not a group claim",
-  "last_checked_utc": "2027-01-01T20:05:37Z",
-  "last_checked_ist": "2027-01-02 01:35 IST",
+  "last_checked_utc": "2027-01-01T20:57:45Z",
+  "last_checked_ist": "2027-01-02 02:27 IST",
   "entries": [
+    {
+      "utc": "2027-01-01T20:57:45Z",
+      "ist": "2027-01-02 02:27 IST",
+      "status": "no change",
+      "note": "Nothing new found. ransomware.live searchvictims/BESCOM 404 ('No victims found'), RansomLook /api/search/BESCOM 404, group/BESCOM 404; recentvictims 100 rows and RansomLook /api/recent 100 rows carry no BESCOM row; recentcyberattacks 100 rows (added 2026-12-17 to 12-31) still hold the single 28 Dec BESCOM row with claim_gang false — no new card. bescom.org and srtpv.bescom.org still time out (000, 20 s) from ocitwo, control example.com 200. New observation: alternate host bescom.co.in (and www.bescom.co.in) answers 200 via ocitwo — a 4,774-byte Angular app shell, base href /bescom/, Last-Modified 24 Dec 2026 06:49 UTC, DigiCert RapidSSL cert CN=www.bescom.co.in; /home, /login and /srtpv all 404. A static shell, not a portal-restoration notice. CERT-In home (447 B) and AdvisoryHomePage (938 B) via ocitwo carry no BESCOM/LockBit string. Google News RSS x3: newest BESCOM/LockBit item 27 Dec 2026 13:08 UTC (Siasat); nothing new. web_search (news, day) x2 returned only the Tavily company page and off-topic items; (news, week) x1 only 26 Dec restatements/aggregators (dugganusa, ThreatCluster, pwn.watch, Mathrubhumi, BusinessLine) — no new evidence or statement. x_search since 1 Jan: no BESCOM/LockBit post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @TheThreatWire. No FIR/complaint copy, BESCOM press release, portal-restoration notice or police/state statement."
+    },
     {
       "utc": "2027-01-01T20:05:37Z",
       "ist": "2027-01-02 01:35 IST",

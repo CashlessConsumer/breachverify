@@ -2,19 +2,19 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2027-01-01T03:52:00Z",
-  "last_checked_ist": "2027-01-01 09:22 IST",
+  "last_checked_utc": "2027-01-01T04:50:00Z",
+  "last_checked_ist": "2027-01-01 10:20 IST",
   "entries": [
     {
-      "utc": "2027-01-01T03:52:00Z",
-      "ist": "2027-01-01 09:22 IST",
+      "utc": "2027-01-01T04:50:00Z",
+      "ist": "2027-01-01 10:20 IST",
       "from_utc": "2026-12-31T20:50:00Z",
       "from_ist": "2027-01-01 02:20 IST",
-      "range_utc": "2026-12-31T20:50:00Z – 2027-01-01T03:52:00Z",
-      "range_ist": "2027-01-01 02:20 IST – 2027-01-01 09:22 IST",
-      "checks": 8,
+      "range_utc": "2026-12-31T20:50:00Z – 2027-01-01T04:50:00Z",
+      "range_ist": "2027-01-01 02:20 IST – 2027-01-01 10:20 IST",
+      "checks": 9,
       "status": "no change",
-      "note": "Nothing new found from 2027-01-01 02:20 IST to 2027-01-01 09:22 IST (8 probes). Last probe: Telegram @naxalitescyberforce2 public preview 7 messages (ids 165–187), max id 187 (31 Dec 19:44:02 UTC, MP Police 112 taunt, already alerted) — no new post since; MP Police claim posts unchanged (msg 176 12:55:11 UTC, msg 175 12:52:42 UTC, msg 129 + file cards 139/140/164/174); Coal India ten-entity claim unchanged (L1, breach not established), no new post on it since msg 127; preview 60,218 B sha256 ae5f6e7c345246a9…, 160 subscribers; sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still generic 0-widget page (control @durov 20 widgets, max id 586); @Naxalites81/@Naxalmodi/@NaxalitesCyber/@TheThreatWire profile lookups 404 via fxTwitter; @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC, 98 likes, 8,291 views), MP Police 112 relay 2138664435459780639 200 (31 Dec 15:51:50 UTC, 6 likes, 725 views) — separate entity; xforums.st thread ...721043/ 200 (10,459 B, anti-bot gate); no ransomware.live \"naxal*\" or \"coal*\" group (470) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/naxal (all 404 no victims), RansomLook groups 697, no search hit for coalfields/naxalites/coal india/coalindia/naxal/mp police; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim or the MP Police 112 claim (news searches return company knowledge-cards and unrelated items only; X search since 31 Dec returns only the known MP Police relays @ved4vyasan/@TheThreatWire/@crypto_dev49347); pacms.coalindia.in still NXDOMAIN (Google and Cloudflare DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200."
+      "note": "Nothing new found from 2027-01-01 02:20 IST to 2027-01-01 10:20 IST (9 probes). Last probe: Telegram @naxalitescyberforce2 public preview 7 messages (ids 165–187), max id 187 (31 Dec 19:44:02 UTC, MP Police 112 taunt, already alerted) — no new post since; MP Police claim posts unchanged (msg 176 12:55:11 UTC, msg 175 12:52:42 UTC, msg 129 + file cards 139/140/164/174); Coal India ten-entity claim unchanged (L1, breach not established), no new post on it since msg 127; preview 60,426 B sha256 be2f2d985a9146a1…, 160 subscribers; sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still generic 0-widget page (control @durov 20 widgets, max id 586); @Naxalites81/@Naxalmodi/@NaxalitesCyber/@TheThreatWire profile lookups 404 via fxTwitter; @TheThreatWire relay 2133693709677982018 200 unchanged (17 Dec 22:39:57 UTC, 98 likes, 8,291 views), MP Police 112 relay 2138664435459780639 200 (31 Dec 15:51:50 UTC, 6 likes, 740 views) — separate entity; xforums.st thread ...721043/ 200 (10,459 B, anti-bot gate); no ransomware.live \"naxal*\" or \"coal*\" group (470) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/naxal/mp police (all 404 no victims), RansomLook groups 697, no search hit for coalfields/naxalites/coal india/coalindia/naxal/mp police; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim or the MP Police 112 claim (news searches return company knowledge-cards, CERT-In/Ministry of Coal cards and unrelated items only; X search since 31 Dec returns only the known MP Police relays @TheThreatWire/@ved4vyasan); pacms.coalindia.in still NXDOMAIN (Google and Cloudflare DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200."
     },
     {
       "utc": "2026-12-31T19:50:00Z",

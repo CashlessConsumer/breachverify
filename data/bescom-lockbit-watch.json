@@ -1,10 +1,16 @@
 {
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
-  "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established · LockBit 3.0 family attribution disputed (InternalTool2M analysis, 29 Dec)",
-  "last_checked_utc": "2027-01-01T18:59:32Z",
-  "last_checked_ist": "2027-01-02 00:29 IST",
+  "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established · LockBit 3.0 family attribution disputed (InternalTool2M analysis, 29 Dec) · ransomware.live news-feed record with Hudson Rock stealer-log block (added 28 Dec) — not a group claim",
+  "last_checked_utc": "2027-01-01T20:05:37Z",
+  "last_checked_ist": "2027-01-02 01:35 IST",
   "entries": [
+    {
+      "utc": "2027-01-01T20:05:37Z",
+      "ist": "2027-01-02 01:35 IST",
+      "status": "update",
+      "note": "Update — tracker record found, not a leak-site card: ransomware.live's news-linked /v2/recentcyberattacks feed carries one BESCOM row, added 2026-12-28 (incident date 24 Dec, country IN, domain bescom.co.in, victim 'Bengaluru Electricity Supply Company (BESCOM)', linked to the Deccan Herald report of 26 Dec), with claim_gang false and claim_url false — no group, ransom figure, data size, sample or deadline. Attached: a Hudson Rock infostealer enrichment block for domain bescom.co.in — users 4,667 (100 credential URLs), employees 30 (8 URLs), third parties 8, updated 2026-12-28 13:30:09 UTC; automated stealer-log domain matching, not an attacker claim, no capture dates, does not establish that files were taken from BESCOM's server. First catch on this feed — earlier probes used recentvictims only. Victim endpoints unchanged: ransomware.live searchvictims/BESCOM 404 ('No victims found'), RansomLook /api/search/BESCOM 404, group/BESCOM 404; recentvictims 100 rows (newest activity 2027-01-01T15:30Z) and RansomLook /api/recent 100 rows carry no BESCOM row. bescom.org and srtpv.bescom.org still time out (000, 15–20 s) from sandbox and ocitwo, control example.com 200. CERT-In home (457 B) and AdvisoryHomePage (948 B) via ocitwo carry no BESCOM/LockBit string. Google News RSS x3: newest BESCOM item still varindia 2026-12-31 03:11 UTC. web_search (news, day) x2 returned only the Tavily company page and off-topic items. x_search: no BESCOM/LockBit post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @TheThreatWire; no FIR/complaint copy, BESCOM press release, portal-restoration notice or police/state statement. Page corrected (the blanket 'no tracker entry' line), dated 2027-01-02."
+    },
     {
       "utc": "2027-01-01T18:59:32Z",
       "ist": "2027-01-02 00:29 IST",

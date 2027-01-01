@@ -327,8 +327,17 @@ whether any data was taken is not established. Update 30 Dec 2026: OALABS Resear
 "InternalTool2M (LockBit 3.0 Imposter)" (29 Dec) says the public BESCOM details fit
 InternalTool2M, a LockBit-3.0-impersonating family, better than original LockBit 3.0 —
 explicitly not proof (no sample, hash or note text published). Family attribution disputed;
-no leak-site card, BESCOM statement or CERT-In advisory as of 30 Dec. Hourly watcher log:
-data/bescom-lockbit-watch.json.
+no leak-site card, BESCOM statement or CERT-In advisory as of 30 Dec. Update 2 Jan 2027 (IST):
+ransomware.live's news-linked recentcyberattacks feed returns one BESCOM row (added 28 Dec 2026,
+incident date 24 Dec, domain bescom.co.in, linked to the Deccan Herald report) with claim_gang
+false and claim_url false — no group, ransom figure, data size, sample or deadline — carrying a
+Hudson Rock infostealer block for bescom.co.in (users 4,667 / 100 URLs; employees 30 / 8 URLs;
+third parties 8; updated 28 Dec 13:30 UTC). That block is automated stealer-log domain matching,
+not an attacker claim, carries no capture dates and does not establish that data left BESCOM's
+server. Victim-list searches stay empty (ransomware.live searchvictims/BESCOM and group/BESCOM
+404; RansomLook api/search/BESCOM 404; recent 100-row lists clean, 1 Jan 2027 20:05 UTC);
+bescom.org and srtpv.bescom.org still time out from India; CERT-In pages carry no BESCOM entry.
+Hourly watcher log: data/bescom-lockbit-watch.json.
 
 ## ICMR × "FracturedShop" Telegram claim — https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html
 

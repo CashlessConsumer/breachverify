@@ -2,19 +2,19 @@
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
   "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established · LockBit 3.0 family attribution disputed (InternalTool2M analysis, 29 Dec)",
-  "last_checked_utc": "2027-01-01T09:58:32Z",
-  "last_checked_ist": "2027-01-01 15:28 IST",
+  "last_checked_utc": "2027-01-01T12:00:10Z",
+  "last_checked_ist": "2027-01-01 17:30 IST",
   "entries": [
     {
-      "utc": "2027-01-01T09:58:32Z",
-      "ist": "2027-01-01 15:28 IST",
+      "utc": "2027-01-01T12:00:10Z",
+      "ist": "2027-01-01 17:30 IST",
       "from_utc": "2026-12-30T06:56:46Z",
       "from_ist": "2026-12-30 12:26 IST",
-      "range_utc": "2026-12-30T06:56:46Z – 2027-01-01T09:58:32Z",
-      "range_ist": "2026-12-30 12:26 IST – 2027-01-01 15:28 IST",
-      "checks": 49,
+      "range_utc": "2026-12-30T06:56:46Z – 2027-01-01T12:00:10Z",
+      "range_ist": "2026-12-30 12:26 IST – 2027-01-01 17:30 IST",
+      "checks": 50,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-30 12:26 IST to 2027-01-01 15:28 IST (49 probes). Last probe: ransomware.live searchvictims/BESCOM 404 ('No victims found'), recentvictims 100 rows 0 BESCOM (newest 'Carter Ledyard & Milburn', discovered 2027-01-01T01:28Z); RansomLook /api/search/BESCOM 404, /api/recent 100 rows no BESCOM (only the 'mccabes.com' false positive, group '2027 dataleaks'); bescom.org and srtpv.bescom.org 000 at 20 s from ocitwo, control example.com 200; CERT-In home (447 B) and AdvisoryHomePage (938 B) 200 JS stubs, no BESCOM/LockBit/ransomware item from ocitwo; Google News RSS (BESCOM ransomware / BESCOM LockBit) 54 and 26 items, newest 31 Dec 03:11 UTC VARINDIA restatement, nothing newer; web_search (news, day) x3 off-topic/aggregator only; x_search since 30 Dec: no qualifying post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @TheThreatWire, @blrcitypolice; no FIR/complaint copy, BESCOM press release or police/state statement."
+      "note": "Nothing new found from 2026-12-30 12:26 IST to 2027-01-01 17:30 IST (50 probes). Last probe: ransomware.live searchvictims/BESCOM 404 ('No victims found'), recentvictims 100 rows 0 BESCOM (newest 'Carter Ledyard & Milburn', discovered 2027-01-01T01:28Z); RansomLook /api/search/BESCOM 404, /api/recent 100 rows no BESCOM (only the 'mccabes.com' false positive, group '2027 dataleaks'); bescom.org and srtpv.bescom.org 000 at 20 s from ocitwo, control example.com 200; CERT-In home (447 B) and AdvisoryHomePage (938 B) 200 JS stubs from ocitwo, no BESCOM/LockBit/ransomware item; Google News RSS (BESCOM ransomware 54, BESCOM LockBit 54, BESCOM+FIR/press-release 46 items) newest 31 Dec 03:11 UTC VARINDIA restatement, nothing newer; web_search (news, day) x4 off-topic/aggregator only; x_search since 31 Dec: no post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @TheThreatWire; only @rst_cloud restating the InternalTool2M report (31 Dec 12:12 UTC) and @CAAnurag_ year-in-review list naming BESCOM (31 Dec 16:45 UTC), nothing on 1 Jan; no FIR/complaint copy, BESCOM press release or police/state statement."
     },
     {
       "utc": "2026-12-30T06:02:46Z",

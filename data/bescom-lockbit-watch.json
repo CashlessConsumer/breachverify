@@ -2,19 +2,19 @@
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
   "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established · LockBit 3.0 family attribution disputed (InternalTool2M analysis, 29 Dec) · ransomware.live news-feed record with Hudson Rock stealer-log block (added 28 Dec) — not a group claim",
-  "last_checked_utc": "2027-01-01T21:57:52Z",
-  "last_checked_ist": "2027-01-02 03:27 IST",
+  "last_checked_utc": "2027-01-01T22:57:17Z",
+  "last_checked_ist": "2027-01-02 04:27 IST",
   "entries": [
     {
-      "utc": "2027-01-01T21:57:52Z",
-      "ist": "2027-01-02 03:27 IST",
+      "utc": "2027-01-01T22:57:17Z",
+      "ist": "2027-01-02 04:27 IST",
       "from_utc": "2027-01-01T20:57:45Z",
       "from_ist": "2027-01-02 02:27 IST",
-      "range_utc": "2027-01-01T20:57:45Z – 2027-01-01T21:57:52Z",
-      "range_ist": "2027-01-02 02:27 IST – 2027-01-02 03:27 IST",
-      "checks": 2,
+      "range_utc": "2027-01-01T20:57:45Z – 2027-01-01T22:57:17Z",
+      "range_ist": "2027-01-02 02:27 IST – 2027-01-02 04:27 IST",
+      "checks": 3,
       "status": "no change",
-      "note": "Nothing new found from 2027-01-02 02:27 IST to 2027-01-02 03:27 IST (2 probes). Last probe: Nothing new. ransomware.live searchvictims/BESCOM 404 ('No victims found'), group/BESCOM 404 ('Group not found'), RansomLook /api/search/BESCOM 404; recentvictims 100 rows (newest discovered 2027-01-01T15:30Z) and RansomLook /api/recent 100 rows (newest 2027-01-01 20:17Z) carry no BESCOM row; recentcyberattacks 100 rows (added 2026-12-17 to 12-31) still hold the single 28 Dec BESCOM row with claim_gang false — no new card, no group, ransom figure, sample or deadline. bescom.org and srtpv.bescom.org still time out (000, 15 s sandbox / 20 s ocitwo), control example.com 200 and bescom.co.in 200 via ocitwo; bescom.co.in unchanged — same 4,774-byte Angular shell, Last-Modified 24 Dec 2026 06:49 UTC, /srtpv 404 (no restoration notice). CERT-In home (447 B) and AdvisoryHomePage (938 B) via ocitwo carry no BESCOM/LockBit string. Google News RSS x4 queries + a 2-day query: newest BESCOM item still varindia 2026-12-31 03:11 UTC (nothing newer than 28 Dec reporting). web_search (news, day) x3 returned only the Tavily BESCOM/LockBit company pages and off-topic items. x_search since 1 Jan 2027: no BESCOM/LockBit post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @TheThreatWire. No FIR/complaint copy, BESCOM press release, portal-restoration notice or police/state statement."
+      "note": "Nothing new found from 2027-01-02 02:27 IST to 2027-01-02 04:27 IST (3 probes). Last probe: Nothing new. ransomware.live searchvictims/BESCOM 404 ('No victims found'), group/BESCOM 404 ('Group not found'), RansomLook /api/search/BESCOM 404; recentvictims 100 rows (newest discovered 2027-01-01T17:39Z) and RansomLook /api/recent 100 rows (newest 2027-01-01 23:18Z) carry no BESCOM row; recentcyberattacks 100 rows still hold the single 28 Dec BESCOM news-feed row with claim_gang false (no group, ransom figure, sample or deadline). bescom.org and srtpv.bescom.org still time out (000, 15 s sandbox / 20 s ocitwo), control example.com 200 and bescom.co.in 200 via ocitwo; bescom.co.in unchanged — same 4,774-byte shell, Last-Modified 24 Dec 2026 06:49 UTC, /srtpv 404 (no restoration notice). CERT-In home (447 B) and AdvisoryHomePage (938 B) via ocitwo carry no BESCOM/LockBit/ransomware string. Google News RSS x4 queries: newest BESCOM item still varindia 2026-12-31 03:11 UTC. web_search (news, day) x3 returned only Tavily BESCOM/LockBit company pages and off-topic items. x_search since 1 Jan 2027: no BESCOM/LockBit post from @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice or @TheThreatWire (@SQLInterstellar's 1 Jan impostor-strain thread unchanged). No FIR/complaint copy, BESCOM press release, portal-restoration notice or police/state statement."
     },
     {
       "utc": "2027-01-01T20:05:37Z",

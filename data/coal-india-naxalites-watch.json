@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2027-01-02T13:50:00Z",
-  "last_checked_ist": "2027-01-02 19:20 IST",
+  "last_checked_utc": "2027-01-02T14:50:00Z",
+  "last_checked_ist": "2027-01-02 20:20 IST",
   "entries": [
+    {
+      "utc": "2027-01-02T14:50:00Z",
+      "ist": "2027-01-02 20:20 IST",
+      "status": "no change",
+      "note": "Telegram @naxalitescyberforce2 public preview 11 messages (ids 173–203), max id 203 (2 Jan 12:52:42 UTC \"something Big\" teaser, already alerted 13:50 UTC) — no new post since 12:52 UTC; msg 202 audio sample (Dial 112 operator claim) unchanged; preview 73,334 B sha256 310c8795fb222f28…, 193 subscribers; Coal India ten-entity claim unchanged (L1, breach not established), no new post on it since msg 127; sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still generic 0-widget page (control @durov 20 widgets, max id 586); @Naxalites81 and @Naxalmodi 404 via fxTwitter; @TheThreatWire relays 2133693709677982018 (17 Dec 22:39:57 UTC, 98 likes, 8,304 views) and 2138664435459780639 (31 Dec 15:51:50 UTC, 13 likes, 1,107 views, MP Police 112, separate entity) unchanged; xforums.st thread ...721043/ 200 (10,459 B, anti-bot gate); no ransomware.live \"naxal*\"/\"coal*\" group (472) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/naxal/mp police (all 404 no victims), RansomLook 702 groups, no search hit for coalfields/naxalites/coal india/coalindia/naxal/mp police; no new official statement, advisory or exchange filing; no new mainstream coverage of the ten-entity claim (news returns CIL nine-month supply record, SBI breach arrests, Bank of Maharashtra heist, Eclipse/Wasp listings and company/Ministry knowledge-cards only; X search returns MP Police Dial 112 coverage from IBC24/News24 MP-CG/Nava Bharat/Kesari, no Coal India or CERT-In item); pacms.coalindia.in still NXDOMAIN (Google DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200."
+    },
     {
       "utc": "2027-01-02T13:50:00Z",
       "ist": "2027-01-02 19:20 IST",

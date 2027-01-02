@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<!--
+  breachverify.cashlessconsumer.in — verification page template
+  -------------------------------------------------------------
+  Copy this file to pages/<slug>.html and replace every placeholder token.
+  Author it with pages/-relative links (../css, ../js, ../data), as below.
+  The hourly watcher log is a <details> block, closed by default. Its script opens it
+  automatically ONLY when the watch JSON contains an entry whose status is not
+  "no change" and not "baseline". Keep that behaviour: no findings -> collapsed.
+  Registration checklist (also in Skills/breachverify/SKILL.md):
+   1. pages/<slug>.html (this template, filled)
+   2. data/<slug>-watch.json (templates/watcher.json copied; page field = canonical URL)
+   3. index.html: add one row in #claims table
+   4. data/claims.json: add the claim object
+   5. sitemap.xml: add <url>
+   6. llms.txt: add one line under Verifications
+  Never: download victim files beyond a claim sample, publish PII, contact the extortion group,
+  or probe the target. Passive claim review only. See https://cyber.cashlessconsumer.in/about.html
+-->
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="CashlessConsumer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uttar Pradesh CM-KAMAL Yojana portal: claim that one mobile number returns beneficiaries' application IDs and statuses | BreachVerify · CashlessConsumer</title>
+<meta name="description" content="On 1 Jan 2027 @TheThreatWire posted a 3½-minute screen recording claiming the Uttar Pradesh CM-KAMAL Yojana application-status page (cmkamal.up.gov.in/Status.aspx) answers random or sequential mobile numbers with lists of beneficiaries, their application numbers and statuses. The portal’s mobile-number lookup and arithmetic captcha are confirmed on the live page (fetched from an Indian vantage); we submitted no number and did not reproduce the lookup. L1 captured — exposure not independently established; flagged for human review.">
+<meta name="theme-color" content="#0a0e0a">
+<link rel="canonical" href="https://breachverify.cashlessconsumer.in/pages/cm-kamal-yojana-mobile-lookup.html">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<meta name="color-scheme" content="dark">
+<meta property="og:site_name" content="CashlessConsumer · BreachVerify">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Uttar Pradesh CM-KAMAL Yojana portal: claim that one mobile number returns beneficiaries' application IDs and statuses">
+<meta property="og:description" content="On 1 Jan 2027 @TheThreatWire posted a 3½-minute screen recording claiming the Uttar Pradesh CM-KAMAL Yojana application-status page (cmkamal.up.gov.in/Status.aspx) answers random or sequential mobile numbers with lists of beneficiaries, their application numbers and statuses. The portal’s mobile-number lookup and arithmetic captcha are confirmed on the live page (fetched from an Indian vantage); we submitted no number and did not reproduce the lookup. L1 captured — exposure not independently established; flagged for human review.">
+<meta property="og:url" content="https://breachverify.cashlessconsumer.in/pages/cm-kamal-yojana-mobile-lookup.html">
+<meta property="og:image" content="https://breachverify.cashlessconsumer.in/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="breachverify.cashlessconsumer.in — India breach-claim verification by CashlessConsumer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@logic">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Uttar Pradesh CM-KAMAL Yojana portal: claim that one mobile number returns beneficiaries' application IDs and statuses", "description": "On 1 Jan 2027 @TheThreatWire posted a 3½-minute screen recording claiming the Uttar Pradesh CM-KAMAL Yojana application-status page (cmkamal.up.gov.in/Status.aspx) answers random or sequential mobile numbers with lists of beneficiaries, their application numbers and statuses. The portal’s mobile-number lookup and arithmetic captcha are confirmed on the live page (fetched from an Indian vantage); we submitted no number and did not reproduce the lookup. L1 captured — exposure not independently established; flagged for human review.", "url": "https://breachverify.cashlessconsumer.in/pages/cm-kamal-yojana-mobile-lookup.html", "inLanguage": "en-IN", "isPartOf": {"@type": "WebSite", "name": "breachverify.cashlessconsumer.in", "url": "https://breachverify.cashlessconsumer.in/"}, "author": {"@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in"}, "datePublished": "2027-01-02", "dateModified": "2027-01-02"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="inner">
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">◆</span> breachverify<span class="tld">.cashlessconsumer.in</span></a>
+    <span class="folio" aria-hidden="true">India breach-claim verification · CyberOpsec</span>
+    <nav class="links" id="primary-nav" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#claims">All verifications</a>
+      <a href="../index.html#method">Method</a>
+      <a href="https://cyber.cashlessconsumer.in/" target="_blank" rel="noopener">CyberOpsec ↗</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
+  </div>
+</header>
+
+<details class="disclosure">
+  <summary>
+    <div class="inner">
+      <span class="ai-badge">Agentic work</span> We use standard / unablated GLM 5.3 Flash / DeepSeek 4.1 Flash with Zero Data Retention for our work <span class="dblink"><span class="chev" aria-hidden="true">▸</span> what this means</span>
+    </div>
+  </summary>
+  <div class="d-body">
+    <div class="inner">
+      <p>Everything on this site is <b>agentic cyber work</b>: AI agents running on
+      <b>Zo Computer</b> plan the probes, execute read-only scans, analyse the results and
+      draft the findings — using <b>standard / unablated GLM 5.3 Flash and DeepSeek 4.1 Flash</b>, run with <b>Zero Data Retention</b>. A human steers and monitors
+      every stage. No scan runs, no finding is disclosed and no text is published without human
+      review and sign-off.</p>
+      <p>The machine does the legwork at speed and scale; the intent, the ethics and the
+      accountability are human.</p>
+    </div>
+  </div>
+</details>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="inner">
+      <div class="crumb"><a href="../index.html">breachverify</a> / CM-KAMAL Yojana portal · mobile-number lookup enumeration claim</div>
+      <span class="kicker">🛡️ Claim verification · Unauthenticated-lookup / enumeration claim · state DBT portal · 3½-minute screen recording</span>
+      <h1>Uttar Pradesh CM-KAMAL Yojana portal: claim that one mobile number returns beneficiaries' application IDs and statuses</h1>
+      <p class="lede">
+        On the evening of 1 January 2027 US time @TheThreatWire posted a three-and-a-half-minute screen recording of the Uttar Pradesh government’s CM-KAMAL Yojana portal. The claim: typing random or sequential mobile numbers into the public application-status page brings back lists of beneficiaries with their application numbers and statuses such as “₹10,000 installment transferred”. The lookup box and its arithmetic captcha are real and still live. Whether a wrong number returns other people’s records rests on the recording alone — we did not test it, and the department has said nothing.
+      </p>
+      <p class="small" style="color:var(--muted);margin-top:14px">
+        <b>Watcher note:</b> a watcher re-checks the trackers, the portal and
+        official/media channels. Latest result and full log:
+        <a href="#watch">Watcher log</a>.
+      </p>
+      <div class="stats">
+        <div class="stat-card"><div class="num">1</div><div class="label">screen recording (3 min 26 s, 1224×720) posted as the evidence — we reviewed sampled frames, not the whole recording</div></div>
+        <div class="stat-card"><div class="num">2</div><div class="label">lookup options on the live status page: application number or registered mobile number, plus an arithmetic captcha</div></div>
+        <div class="stat-card"><div class="num">0</div><div class="label">statements, newsroom reports or tracker rows found at check, 2 Jan 2027 02:50 UTC</div></div>
+        <div class="stat-card"><div class="num">L1</div><div class="label">captured · lookup field confirmed on live portal · enumeration not reproduced (not tested)</div></div>
+      </div>
+      <div class="cta-row">
+        <a class="cta ghost" href="../index.html#claims">All breach verifications</a>
+        <a class="cta ghost" href="#watch">Hourly watcher log</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block"><div class="inner prose">
+    <div class="callout">
+      <div class="co-title">TL;DR</div>
+      <ul style="margin-bottom:0">
+        <li><strong>The claim:</strong> @TheThreatWire on X, 1 Jan 2027 21:50:27 UTC (2 Jan 03:20 IST; status 2139117072709984344; 0 likes, 0 replies, 0 reposts at the 02:44 UTC capture on 2 Jan): “India: An issue with Uttar Pradesh’s CM-KAMAL Yojana portal, where entering random or sequential mobile numbers returns lists of beneficiaries, their application IDs, and statuses such as ‘₹10,000 installment transferred.’” — posted with a 3½-minute screen recording; t.co/z6dS4hReaf resolves to that video.</li>
+        <li><strong>What the source actually shows:</strong> The recording shows the Uttar Pradesh Government’s CM-KAMAL portal on its “आवेदन की स्थिति” (application status) page: one field for an application number OR a mobile number, an arithmetic captcha and a “खोजें” (search) button. In sampled frames a mobile number is typed into the mobile field (at 160 seconds a repeating-digit number, 3333333333) and the results pane returns stacked cards, each showing an application number of the form CMKAMAL…, the applicant’s name and a status line such as “बीडीओ/एसडीएम स्तर पर प्रक्रियाधीन” (under process at BDO/SDM level). Names, application numbers and mobile numbers seen in the recording are not reproduced here.</li>
+        <li><strong>What we could not find:</strong> No statement from the Uttar Pradesh Government or the scheme department, no CERT-In advisory and no newsroom report about an enumeration — searches on 2 January 2027 returned only how-to guides that describe the mobile-number lookup as the normal way to check status. No tracker row: ransomware.live searchvictims/kamal and RansomLook q=kamal return an unrelated company (Xlab Group); RansomLook q=uttar pradesh returns an unrelated Lucknow coaching listing; Breach House India’s India index has no row. We submitted no mobile number, application number or captcha, so the lookup was not reproduced.</li>
+        <li><strong>Our level:</strong> L1 captured — the claim and its recording are archived; the mobile-number lookup field and arithmetic captcha are confirmed on the live portal; whether a random or sequential number returns other applicants’ records rests on the poster’s recording alone and is not independently established.</li>
+        <li><strong>If you are an applicant:</strong> Check only your own application with your own registered mobile number or application number at cmkamal.up.gov.in. Don’t test other people’s numbers. Be wary of anyone who calls quoting your application number or status and asks for an OTP, a fee or bank details; report it at cybercrime.gov.in or 1930.</li>
+      </ul>
+    </div>
+
+    <details class="mini-toc" open>
+      <summary>On this page</summary>
+      <nav aria-label="On this page">
+        <a href="#claim"><span class="toc-n">01</span>The claim, as posted</a>
+        <a href="#source"><span class="toc-n">02</span>What the source actually shows</a>
+        <a href="#verification"><span class="toc-n">03</span>Our verification</a>
+        <a href="#watch"><span class="toc-n">04</span>Hourly watcher log</a>
+        <a href="#limits"><span class="toc-n">05</span>What we did not do</a>
+        <a href="#settle"><span class="toc-n">06</span>What would actually settle it</a>
+        <a href="#advice"><span class="toc-n">07</span>If you are a CM-KAMAL Yojana applicant</a>
+        <a href="#pays"><span class="toc-n">08</span>Who pays</a>
+        <a href="#method"><span class="toc-n">09</span>Method &amp; sources</a>
+      </nav>
+    </details>
+  </div></section>
+
+  <section class="block alt" id="claim">
+    <div class="inner prose">
+      <h2>The claim, as posted</h2>
+      <p>The claim is one @TheThreatWire post from the evening of 1 January 2027 US time with a screen recording as its evidence. The post says the UP CM-KAMAL Yojana portal returns lists of beneficiaries, their application IDs and payment statuses when random or sequential mobile numbers are entered. No link to an article, advisory, group post or data dump is given; the t.co resolves to the video itself. The recording shows the portal’s public status page being used, not any private system or downloaded data.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="What the claimant asserts (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Field</th><th scope="col">Value</th></tr></thead>
+          <tbody>
+            <tr><td>Source</td><td>@TheThreatWire on X — 1 Jan 2027 21:50:27 UTC (2 Jan 03:20 IST), post <a href="https://x.com/TheThreatWire/status/2139117072709984344" rel="noopener">2139117072709984344</a> (0 likes, 0 replies, 0 reposts at capture 2 Jan 02:44 UTC); one video <a href="https://video.twimg.com/amplify_video/2139117025981272065/vid/avc1/1224x720/49ZuYPgsZ67fvtO7.mp4?tag=29" rel="noopener">amplify_video/2139117025981272065 (1224×720)</a>, 206.4 s, 13,199,338 B, sha256 <code>2fed1e4e697dce62268941b40643a5bff1aa399cc93d62415abef4e139fee77e</code>; poster frame saved (1200×706, 87,614 B, sha256 <code>7dc6576a2c770a5663bd69eec49d7f265fe11992bccaf1e00b656416df0fb85b</code>); t.co/z6dS4hReaf resolves to twitter.com/TheThreatWire/status/2139117072709984344/video/1.</td></tr>
+            <tr><td>Victim name on the board</td><td>Government of Uttar Pradesh — Mukhyamantri Karmashil Atmanirbhar Mahila Labh Yojana (CM-KAMAL), the state women’s self-employment DBT scheme; portal <a href="https://cmkamal.up.gov.in/" rel="noopener">cmkamal.up.gov.in</a>; application status page /Status.aspx</td></tr>
+            <tr><td>Claim text</td><td>“India: An issue with Uttar Pradesh’s CM-KAMAL Yojana portal, where entering random or sequential mobile numbers returns lists of beneficiaries, their application IDs, and statuses such as ‘₹10,000 installment transferred.’”</td></tr>
+            <tr><td>Date claimed / first seen</td><td>Posted 1 Jan 2027 21:50:27 UTC (2 Jan 2027 03:20 IST); first seen in this sweep 2 Jan 2027 02:44 UTC. The recording’s taskbar clock reads 1/1/2027 1:20 PM, about eight hours before the post.</td></tr>
+            <tr><td>Ransom demand / data size / domain</td><td>No ransom, no data size, no leak-site card, no sample file. Domain: cmkamal.up.gov.in (portal home and /Status.aspx). The claim is that the public status page answers arbitrary or sequential mobile numbers with multiple beneficiaries’ application numbers, names and statuses.</td></tr>
+            <tr><td>Publication state</td><td>Portal live at check (2 Jan 2027 02:47 UTC, from an Indian vantage): home HTTP 200, 25,108 B, sha256 02fd4b3c…; /Status.aspx HTTP 200, 28,386 B, sha256 01e8bdb0… The same GETs from our sandbox returned HTTP 403 (986 B, an address-based block). No official acknowledgement, fix or restriction observed.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="source">
+    <div class="inner prose">
+      <h2>What the source actually shows</h2>
+      <p>The recording (3 min 26 s) is a desktop capture of cmkamal.up.gov.in, the Government of Uttar Pradesh’s “मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM-KAMAL)” portal. The navigation shows the public tabs — मुख्य पृष्ठ (home), स्वयं आवेदन करना है, किसी अन्य की सहायता से फॉर्म भरना है, EPIC नंबर अपडेट करें, आवेदन की स्थिति (application status), अधिकारी लॉगिन (officer login). On the status page the poster types a mobile number into the field that also accepts an application number, solves the arithmetic captcha (the poster frame shows “8 + 5”) and presses “खोजें”. The results pane fills with stacked cards, each carrying an application number beginning CMKAMAL…, an applicant’s name, and a status line such as “बीडीओ/एसडीएम स्तर पर प्रक्रियाधीन”. At 160 and 190 seconds the mobile field appears to hold 3333333333. The portal’s own design lets an applicant look up by registered mobile number, and one number can legitimately sit behind several applications, so a list of cards under one number is not proof by itself that random or sequential numbers are answered. The video does not show the person behind it, how many tries were made, or any records beyond what the page renders. We viewed sampled frames (10–190 s) and OCR’d them; we did not watch the full recording frame by frame.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="verification">
+    <div class="inner prose">
+      <h2>Our verification</h2>
+      <p>We score claims, not vibes. The rubric is the same on every BreachVerify page:
+      <strong>L0</strong> rumour, <strong>L1</strong> captured (claim archived), <strong>L2</strong>
+      inventory-consistent, <strong>L3</strong> sample-verified, <strong>L4</strong> corroborated by
+      an independent source, <strong>L5</strong> published reporting.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Claim scores (table, scrolls horizontally)">
+        <table>
+          <thead><tr><th scope="col">Claim</th><th scope="col">Asserted by</th><th scope="col">Level</th><th scope="col">Why</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>The CM-KAMAL portal’s application-status page accepts a mobile number — not only an application number — behind an arithmetic captcha</td>
+              <td>The live portal page (our GET from an Indian vantage) and public how-to guides</td>
+              <td><strong>Confirmed (page)</strong></td>
+              <td>GET https://cmkamal.up.gov.in/Status.aspx on 2 Jan 2027 02:47 UTC: HTTP 200, 28,386 B, title “आवेदन की स्थिति — CM-KAMAL”, ASP.NET WebForms (__VIEWSTATE, .KAMALSESSION cookie). The form text offers “आवेदन संख्या” (application number) or “मोबाइल नंबर” (mobile number), a Captcha field and “खोजें”; the poster frame shows the challenge rendered as “8 + 5”. Status guides (Economic Times, Jagran Josh, sarkariyojana.com, OneMint, ClickPe) describe the mobile-number lookup as the intended route; ClickPe notes the page asks for neither an OTP nor an Aadhaar number.</td>
+            </tr>
+            <tr>
+              <td>Entering random or sequential mobile numbers returns lists of beneficiaries’ application IDs, names and statuses</td>
+              <td>@TheThreatWire — 1 Jan 2027, 3 min 26 s screen recording (single source)</td>
+              <td><strong>Not established</strong></td>
+              <td>The only evidence is the poster’s own recording; sampled frames show the mobile number entered and result cards with an application number, an applicant name and a status. Because searching by registered mobile number is the portal’s own intended feature, multiple cards under one number could equally come from a shared family number or from trying genuine numbers; proving enumeration needs a controlled test with numbers the tester does not own. We ran no such test and submitted no number, captcha or application ID: testing whether a live welfare portal discloses other people’s records is an intrusive probe outside this desk’s read-only bounds. No department statement, CERT-In advisory or newsroom corroboration exists to weigh.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>One line:</strong> A 1 Jan 2027 @TheThreatWire recording claims the UP CM-KAMAL portal’s status page answers random or sequential mobile numbers with beneficiary lists; the mobile-number lookup and arithmetic captcha are confirmed on the live portal, but the enumeration itself was not tested: L1 captured, exposure not established.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="watch">
+    <div class="inner prose">
+      <details class="watch-details" id="watch-details">
+        <summary>
+          <span class="watch-title">Hourly watcher log</span>
+          <span class="watch-summary" id="watch-summary">loading…</span>
+        </summary>
+        <div class="watch-body">
+          <p>A watcher re-checks the tracker APIs, the source, and official/news channels every hour,
+          and appends one line to the log below. It stays silent unless something new surfaces. The
+          machine-readable log is
+          <a href="../data/cm-kamal-yojana-mobile-lookup-watch.json">cm-kamal-yojana-mobile-lookup-watch.json</a>.</p>
+          <p class="small" id="watch-status" style="color:var(--muted)">Loading watcher log…</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Hourly watcher log (table, scrolls horizontally)">
+            <table id="watch-table">
+              <thead><tr><th scope="col">Checked (IST)</th><th scope="col">Checked (UTC)</th><th scope="col">Status</th><th scope="col">What was seen</th></tr></thead>
+              <tbody id="watch-body">
+                <tr><td colspan="4">Loading… If this stays empty, read the <a href="../data/cm-kamal-yojana-mobile-lookup-watch.json">JSON log</a>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <noscript><p class="small">JavaScript is off — read the <a href="../data/cm-kamal-yojana-mobile-lookup-watch.json">JSON log</a> directly.</p></noscript>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="block" id="limits">
+    <div class="inner prose">
+      <h2>What we did not do</h2>
+      <ul>
+        <li>We did not download any leaked or sample file — there is no listing and no sample; the post’s own video and poster frame were saved and hashed, and we reviewed sampled frames only.</li>
+        <li>We did not contact the poster, the department or any group, and we submitted no mobile number, application number or captcha to the portal.</li>
+        <li>We did not probe cmkamal.up.gov.in beyond two ordinary GETs of the public home page and the public status page, made from an Indian vantage because our sandbox GETs returned HTTP 403.</li>
+        <li>We published no personal data: names, application numbers and mobile numbers visible in the recording are not reproduced.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt" id="settle">
+    <div class="inner prose">
+      <h2>What would actually settle it</h2>
+      <ol>
+        <li><strong>A sample, a file tree, or a size.</strong> A controlled test by the department or an auditor: whether an unregistered or sequential number returns any record, how many tries the captcha allows, and whether results are rate-limited or require the applicant’s consent. Our desk did not run it.</li>
+        <li><strong>A statement from CM-KAMAL Yojana portal.</strong> A statement from the Uttar Pradesh government’s scheme department (or the agency running cmkamal.up.gov.in) on whether the lookup is intended to work this way, and what it plans to change.</li>
+        <li><strong>A CERT-In advisory or state government note.</strong> Not public by default; if one appears it will say whether the lookup was changed.</li>
+        <li><strong>Time.</strong> Whether the status page starts requiring an application number plus OTP, adds rate limits, or stays as it is.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="advice">
+    <div class="inner prose">
+      <h2>If you are a CM-KAMAL Yojana applicant</h2>
+      <div class="callout">
+        <div class="co-title">What this claim does and does not mean for you</div>
+        <ul style="margin-bottom:0">
+          <li>What is claimed to leak is narrow: an application number, an applicant’s name and application or payment status, reached by typing a mobile number. The recording does not show Aadhaar numbers, bank account numbers, OTPs or passwords. If the lookup is as broad as claimed, the risk is that a stranger can confirm a woman is a CM-KAMAL applicant and at what stage.</li>
+          <li><strong>The harm to watch is a follow-on call.</strong> Someone quoting your application number and status — the fields the page itself displays — could ask for an OTP, a “processing fee” or bank details to release ₹10,000. The scheme does not ask for money; go to cmkamal.up.gov.in by typing the address yourself.</li>
+          <li><strong>If one arrives:</strong> don’t click, and report it on
+          <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> or 1930.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="pays">
+    <div class="inner prose">
+      <h2>Who pays</h2>
+      <p>If the claim holds, the people exposed are women who applied under the scheme — a stranger could learn that a named person applied and where the application stands. That is small on its own and useful for targeted fraud or pressure. The scheme’s department bears the fix: tighter lookup, rate limits or an OTP. No ransom has been demanded and no data is for sale.</p>
+    </div>
+  </section>
+
+  <section class="block" id="method">
+    <div class="inner prose">
+      <h2>Method &amp; sources</h2>
+      <p>Read-only claim verification, 2027-01-02 (IST). We fetched the tracker APIs and victim
+      records, read the source directly, and searched for official or media coverage. Full desk notes:
+      <code>CyberOpsec/notes/2027-01-02-cm-kamal-yojana-mobile-lookup.md</code>.</p>
+      <ul>
+        <li>@TheThreatWire on X, 1 Jan 2027 21:50:27 UTC — <a href="https://x.com/TheThreatWire/status/2139117072709984344" rel="noopener">status 2139117072709984344</a>; video 206.4 s, 13,199,338 B, sha256 2fed1e4e… (saved; sampled frames only).</li>
+        <li>Portal, GETs 2 Jan 2027 02:47 UTC from an Indian vantage: <a href="https://cmkamal.up.gov.in/" rel="noopener">cmkamal.up.gov.in</a> HTTP 200, 25,108 B, sha256 02fd4b3c…, title “मुख्य पृष्ठ — CM-KAMAL”; <a href="https://cmkamal.up.gov.in/Status.aspx" rel="noopener">cmkamal.up.gov.in/Status.aspx</a> HTTP 200, 28,386 B, sha256 01e8bdb0…, title “आवेदन की स्थिति — CM-KAMAL”. Same GETs from our sandbox: HTTP 403, 986 B.</li>
+        <li>How-to guides describing the same lookup: <a href="https://sarkariyojana.com/cm-kamal-yojana-list" rel="noopener">sarkariyojana.com</a>, <a href="https://m.economictimes.com/news/new-updates/cm-kamal-yojana-status-check-2026-how-to-check-application-status-online-at-cmkamal-up-gov-in-track-10000-first-instalment-eligibility-required-documents-and-complete-details/articleshow/137186027.cms" rel="noopener">Economic Times</a>, <a href="https://www.jagranjosh.com/general-knowledge/cm-kamal-yojana-rs-10000-first-instalment-delayed-check-reasons-online-status-how-to-fix-payment-errors-1820015271-1" rel="noopener">Jagran Josh</a>, <a href="https://www.onemint.com/articles/cm-kamal-yojana-10000-payment-status-check-pfms-cbe0006-not-received-fix-2026" rel="noopener">OneMint</a>, <a href="https://clickpe.ai/blog/cm-kamal-yojana-status" rel="noopener">ClickPe</a>.</li>
+        <li>ransomware.live v2 — /v2/searchvictims/kamal: 1 row, Xlab Group (HR, 2026-11-25), unrelated. RansomLook — /api/search?q=kamal: Xlab Group only; /api/search?q=uttar pradesh: Nrt India (Lucknow coaching, 2026-05-06) only; /api/recent 100 rows: no CM-KAMAL row.</li>
+        <li>Breach House India — <a href="https://breach.house/country/IN" rel="noopener">breach.house/country/IN</a> (HTTP 200, 269,542 B): no CM-KAMAL row.</li>
+        <li>News searches (topic=news, last day and last week, 2 Jan 2027): no report of the enumeration; no statement from the Uttar Pradesh Government or CERT-In.</li>
+        <li>Desk note: <code>CyberOpsec/notes/2027-01-02-cm-kamal-yojana-mobile-lookup.md</code>.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <span class="f-brand"><span class="mark" aria-hidden="true">◆</span> breachverify<span>.cashlessconsumer.in</span> — India breach-claim verification</span>
+    <div class="f-links">
+      <a href="https://cashlessconsumer.in">cashlessconsumer.in</a>
+      <a href="https://x.com/logic" target="_blank" rel="noopener">@logic</a>
+      <a href="../index.html#method">Method &amp; Ethics</a>
+    </div>
+    <span class="f-note">Read-only claim verification · No PII published · Demo stub only, no download · Human-supervised agentic work · Reviewed 2026-12-18</span>
+    <span class="f-note f-privacy">Analytics: cookieless, aggregate-only page counts via self-hosted GoatCounter — no cookies, no stored IP addresses or user agents; country, referrer and page path are kept only as totals.</span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+(function () {
+  var src = "../data/cm-kamal-yojana-mobile-lookup-watch.json";
+  var body = document.getElementById("watch-body");
+  var status = document.getElementById("watch-status");
+  function cell(text, cls) {
+    var td = document.createElement("td");
+    if (cls) td.className = cls;
+    td.textContent = text;
+    return td;
+  }
+  function pillFor(st) {
+    var s = (st || "").toLowerCase();
+    if (s.indexOf("no change") !== -1) return "no change";
+    if (s.indexOf("baseline") !== -1) return "baseline";
+    return st || "update";
+  }
+  fetch(src)
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) {
+      if (!d || !Array.isArray(d.entries)) throw new Error("bad log");
+      if (status) {
+        while (status.firstChild) status.removeChild(status.firstChild);
+        var lb = document.createElement("b"); lb.textContent = "Last checked: ";
+        status.appendChild(lb);
+        status.appendChild(document.createTextNode((d.last_checked_ist || d.last_checked_utc || "—") + " · "));
+        var sb = document.createElement("b"); sb.textContent = "Status: ";
+        status.appendChild(sb);
+        status.appendChild(document.createTextNode(d.status || "—"));
+      }
+      body.innerHTML = "";
+      d.entries.forEach(function (e) {
+        var tr = document.createElement("tr");
+        tr.appendChild(cell(e.range_ist || e.ist || "", "mono"));
+        tr.appendChild(cell(e.range_utc || e.utc || "", "mono"));
+        var td = document.createElement("td");
+        var span = document.createElement("span");
+        var label = pillFor(e.status);
+        span.className = "pill " + (label === "no change" ? "ok" : label === "baseline" ? "info" : "warn");
+        span.textContent = label;
+        td.appendChild(span);
+        tr.appendChild(td);
+        tr.appendChild(cell(e.note || ""));
+        body.appendChild(tr);
+      });
+      var details = document.getElementById("watch-details");
+      var wsum = document.getElementById("watch-summary");
+      var lastchk = d.last_checked_ist || d.last_checked_utc || "—";
+      var findings = (d.entries || []).filter(function (en) {
+        var st = (en.status || "").toLowerCase();
+        return st.indexOf("no change") === -1 && st.indexOf("baseline") === -1;
+      });
+      if (wsum) {
+        wsum.textContent = findings.length
+          ? findings.length + " finding" + (findings.length > 1 ? "s" : "") + " · last checked " + lastchk
+          : "no findings · last checked " + lastchk;
+      }
+      if (details) { if (findings.length) details.open = true; else details.open = false; }
+    })
+    .catch(function (err) {
+      if (status) status.textContent = "Watcher log unavailable (" + err.message + ") — read cm-kamal-yojana-mobile-lookup-watch.json.";
+    });
+})();
+</script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/breachverify/count" async src="https://stats.cashlessconsumer.in/breachverify/count.js"></script>
+</body>
+</html>

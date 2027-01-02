@@ -1,0 +1,15 @@
+{
+  "claim": "Indian Coast Guard × Instagram account-compromise claim — @TheThreatWire post 2139114751821296045, one screenshot showing a crypto “Withdrawal success!” post on the verified indiancoastguard_official account",
+  "page": "https://breachverify.cashlessconsumer.in/pages/indian-coast-guard-instagram-compromise.html",
+  "status": "unverified claim · L1 captured · social-media account takeover claimed via one screenshot · no official statement, no newsroom report, no tracker row · no data breach claimed · takeover not established",
+  "last_checked_utc": "2027-01-02T02:50:00Z",
+  "last_checked_ist": "2027-01-02 08:20 IST",
+  "entries": [
+    {
+      "utc": "2027-01-02T02:50:00Z",
+      "ist": "2027-01-02 08:20 IST",
+      "status": "baseline",
+      "note": "Baseline set from desk verification. Source: @TheThreatWire post 2139114751821296045 (1 Jan 2027 21:41:14 UTC = 2 Jan 03:11 IST; 0 likes, 0 replies, 0 reposts at 02:44 UTC capture; text only plus one photo Ha-phn6WAAAUD2F.jpg 1230x692, 79,308 B, sha256 d74c010b1d03a784b421c5068cf17bf311fce41f26443891d12fccf2e8d3dfe1; t.co/GXan64MKcx resolves to the same photo): “Indian Coast Guard official instagram account has been compromised”. Screenshot read: Instagram desktop view of verified account indiancoastguard_official; post marked “20m” showing crypto platform “Withdrawal success! SUCCESSFUL — Your withdrawal of $3,700.00 was successful…” and phone panel “Received ≈ $3,696.30 USDC”, date January 01, 2027 9:27 AM, status Completed, sender 0x0974…22a10 (full address not recorded here); 61 likes; comments (handles not recorded) say “ICG account got hacked”, “Clearly Hacked”, “Account Hacked”. Secondary social echo only: Instagram page Uncut Updates, 1 Jan 2027 20:04 UTC, states the page has been compromised and that no Coast Guard statement has been issued. Checks 2 Jan 2027 02:44–02:50 UTC: instagram.com/indiancoastguard_official logged-out GET HTTP 200, 478,300 B, login wall (no timeline in public HTML) so post live-state not tested; indiancoastguard.gov.in via Indian vantage (ocitwo) HTTP 200, 201,042 B, sha256 3aba64c2ac4029a8adbb87e1cb8b3cdc859f26fac8ce8ca27e2ad09e7825a9f2, title “Official Website of Indian Coast Guard | Ministry of Defence | Government of India”, no notice or advisory (sandbox GET failed TLS, curl exit 60); ransomware.live v2 /v2/searchvictims/coast%20guard 1 row National Chimney (US, Manufacturing, 2026-12-16) unrelated; RansomLook /api/search?q=coast%20guard 1 post National Chimney; /api/recent 100 rows to 2 Jan 03:18 UTC none; Breach House India /country/IN (269,542 B) no Coast Guard row; no statement from Indian Coast Guard, Ministry of Defence, PIB or CERT-In; no newsroom report in searches 1–2 Jan 2027; @IndiaCoastGuard handle returns no posts (not conclusive). Flagged for human review: defence force official account; scam-lure pattern. No data breach claimed."
+    }
+  ]
+}

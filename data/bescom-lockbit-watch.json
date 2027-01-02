@@ -2,19 +2,19 @@
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
   "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established · LockBit 3.0 family attribution disputed (InternalTool2M analysis, 29 Dec) · ransomware.live news-feed record with Hudson Rock stealer-log block (added 28 Dec) — not a group claim",
-  "last_checked_utc": "2027-01-02T08:59:57Z",
-  "last_checked_ist": "2027-01-02 14:29 IST",
+  "last_checked_utc": "2027-01-02T09:56:00Z",
+  "last_checked_ist": "2027-01-02 15:26 IST",
   "entries": [
     {
-      "utc": "2027-01-02T08:59:57Z",
-      "ist": "2027-01-02 14:29 IST",
+      "utc": "2027-01-02T09:56:00Z",
+      "ist": "2027-01-02 15:26 IST",
       "from_utc": "2027-01-01T20:57:45Z",
       "from_ist": "2027-01-02 02:27 IST",
-      "range_utc": "2027-01-01T20:57:45Z – 2027-01-02T08:59:57Z",
-      "range_ist": "2027-01-02 02:27 IST – 2027-01-02 14:29 IST",
-      "checks": 13,
+      "range_utc": "2027-01-01T20:57:45Z – 2027-01-02T09:56:00Z",
+      "range_ist": "2027-01-02 02:27 IST – 2027-01-02 15:26 IST",
+      "checks": 14,
       "status": "no change",
-      "note": "Nothing new found from 2027-01-02 02:27 IST to 2027-01-02 14:29 IST (13 probes). Last probe: Nothing new: ransomware.live searchvictims/BESCOM 404 ('No victims found'), group/BESCOM 404 ('Group not found'); RansomLook /api/search/BESCOM 404; recentvictims 100 rows (newest attackdate 2027-01-02T01:51Z) and RansomLook /api/recent 100 rows (newest discovered 2027-01-02 08:17Z) carry no BESCOM row; recentcyberattacks 100 rows (newest added 2026-12-31) show only the same 28 Dec news-linked record (claim_gang false, claim_url false, bescom.co.in Hudson Rock stealer-log block: users 4,667, employees 30, third parties 8). bescom.org and srtpv.bescom.org time out (000, 20 s) from ocitwo, control example.com 200; bescom.co.in unchanged (Last-Modified 24 Dec 2026 06:49:15 GMT). CERT-In home (447 B) and AdvisoryHomePage (938 B) via ocitwo carry no BESCOM/LockBit/ransomware string. Google News RSS x3: newest BESCOM item still varindia 2026-12-31 03:11 UTC. web_search (news, day) x2: custommapposter aggregator posts, the 1 Jan Instagram New Year recap, off-topic items (LockBit-Poste Italiane, Yucatán, BOAD). x_search since 1 Jan on @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice, @TheThreatWire: no BESCOM/LockBit post; @SQLInterstellar's 1 Jan thread (same impostor-strain analysis, 'possible but not confirmed') unchanged. No FIR/complaint copy, BESCOM press release, portal-restoration notice or police/state statement."
+      "note": "Nothing new found from 2027-01-02 02:27 IST to 2027-01-02 15:26 IST (14 probes). Last probe: Nothing new: ransomware.live searchvictims/BESCOM 404 ('No victims found'), group/BESCOM 404 ('Group not found'); RansomLook /api/search/BESCOM 404; recentvictims 100 rows (newest attackdate 2027-01-02T01:51Z) and RansomLook /api/recent 100 rows (newest discovered 2027-01-02 10:17Z) carry no BESCOM row; recentcyberattacks 100 rows (newest added 2026-12-31) show only the same 28 Dec news-linked record (claim_gang false, claim_url false, bescom.co.in Hudson Rock stealer-log block: users 4,667, employees 30, third parties 8). bescom.org and srtpv.bescom.org time out (000, 20 s) from ocitwo, control example.com 200; bescom.co.in unchanged (Last-Modified 24 Dec 2026 06:49:15 GMT). CERT-In home (447 B) and AdvisoryHomePage (938 B) via ocitwo carry no BESCOM/LockBit/ransomware string. Google News RSS x3: newest BESCOM item still varindia 2026-12-31 03:11 UTC. web_search (news, day) x2: custommapposter aggregator posts, the 1 Jan Instagram New Year recap, off-topic items (LockBit-Poste Italiane, Yucatán, BOAD). x_search since 1 Jan on @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice, @TheThreatWire: no BESCOM/LockBit post; @SQLInterstellar's 1 Jan thread unchanged. No FIR/complaint copy, BESCOM press release, portal-restoration notice or police/state statement."
     },
     {
       "utc": "2027-01-01T20:05:37Z",

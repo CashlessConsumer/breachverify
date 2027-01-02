@@ -2,19 +2,19 @@
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
   "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established · LockBit 3.0 family attribution disputed (InternalTool2M analysis, 29 Dec) · ransomware.live news-feed record with Hudson Rock stealer-log block (added 28 Dec) — not a group claim",
-  "last_checked_utc": "2027-01-02T12:59:28Z",
-  "last_checked_ist": "2027-01-02 18:29 IST",
+  "last_checked_utc": "2027-01-02T13:57:00Z",
+  "last_checked_ist": "2027-01-02 19:27 IST",
   "entries": [
     {
-      "utc": "2027-01-02T12:59:28Z",
-      "ist": "2027-01-02 18:29 IST",
+      "utc": "2027-01-02T13:57:00Z",
+      "ist": "2027-01-02 19:27 IST",
       "from_utc": "2027-01-01T20:57:45Z",
       "from_ist": "2027-01-02 02:27 IST",
-      "range_utc": "2027-01-01T20:57:45Z – 2027-01-02T12:59:28Z",
-      "range_ist": "2027-01-02 02:27 IST – 2027-01-02 18:29 IST",
-      "checks": 17,
+      "range_utc": "2027-01-01T20:57:45Z – 2027-01-02T13:57:00Z",
+      "range_ist": "2027-01-02 02:27 IST – 2027-01-02 19:27 IST",
+      "checks": 18,
       "status": "no change",
-      "note": "Nothing new found from 2027-01-02 02:27 IST to 2027-01-02 18:29 IST (17 probes). Last probe: Nothing new: ransomware.live searchvictims/BESCOM 404 ('No victims found'), group/BESCOM 404, groupvictims/lockbit 5 rows no BESCOM; RansomLook /api/search/BESCOM 404; recentvictims 100 rows (newest attackdate 2027-01-02T01:51Z) and RansomLook /api/recent 100 rows (newest discovered 2027-01-02 10:17Z) carry no BESCOM row; recentcyberattacks 100 rows (newest added 2026-12-31) show only the same 28 Dec news-linked record (claim_gang false, claim_url false, bescom.co.in Hudson Rock block). bescom.org and srtpv.bescom.org time out (000, 15 s sandbox / 20 s ocitwo), control example.com 200; bescom.co.in unchanged (Last-Modified 24 Dec 2026 06:49:15 GMT). CERT-In home (447 B) and AdvisoryHomePage (938 B) via ocitwo carry no BESCOM/LockBit/ransomware string. Google News RSS x3: newest BESCOM item still varindia 2026-12-31 03:11 UTC. web_search (news, day) x2: custommapposter aggregator post, Tavily company pages, off-topic items (LockBit/Poste Italiane, BOAD, CDSL, ASOS). x_search since 1 Jan on @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice, @TheThreatWire: no BESCOM/LockBit post; @TheThreatWire 2 Jan post is Craftsman Automation ransomware. No FIR/complaint copy, BESCOM press release, portal-restoration notice or police/state statement."
+      "note": "Nothing new found from 2027-01-02 02:27 IST to 2027-01-02 19:27 IST (18 probes). Last probe: Nothing new: ransomware.live searchvictims/BESCOM 404 ('No victims found'), group/BESCOM 404, groupvictims/lockbit 5 rows no BESCOM; RansomLook /api/search/BESCOM 404; recentvictims 100 rows (newest attackdate 2027-01-02T01:51Z) and RansomLook /api/recent 100 rows (newest discovered 2027-01-02 10:17Z) carry no BESCOM row; recentcyberattacks 100 rows (added 2026-12-17 to 2026-12-31) carry only the same 28 Dec news-linked record (claim_gang false, claim_url false, bescom.co.in Hudson Rock block, added 2026-12-28). bescom.org and srtpv.bescom.org time out (000, 15 s sandbox / 20 s ocitwo), control example.com 200; bescom.co.in unchanged (Last-Modified 24 Dec 2026 06:49:15 GMT). CERT-In home (447 B) and AdvisoryHomePage (938 B) via ocitwo carry no BESCOM/LockBit/ransomware string. Google News RSS x4: newest BESCOM item still varindia 2026-12-31 03:11 UTC. web_search (news, day) x2: custommapposter aggregator post, Tavily company page, off-topic items (LockBit/Poste Italiane, BOAD, Mexico). x_search since 1 Jan on @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice, @TheThreatWire: no BESCOM/LockBit post; @SQLInterstellar's 1 Jan thread and @MalwareBibleJP's InternalTool2M note are the same analysis as before. No FIR/complaint copy, BESCOM press release, portal-restoration notice or police/state statement."
     },
     {
       "utc": "2027-01-01T20:05:37Z",

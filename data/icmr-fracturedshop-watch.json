@@ -2,19 +2,19 @@
   "claim": "Indian Council of Medical Research (ICMR) × FracturedShop Telegram claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/icmr-fracturedshop.html",
   "status": "unverified claim · 2023 claim re-listed (seller: 'Indian Data is back') · breach not established",
-  "last_checked_utc": "2027-01-02T10:21:04Z",
-  "last_checked_ist": "2027-01-02 15:51 IST",
+  "last_checked_utc": "2027-01-02T11:18:10Z",
+  "last_checked_ist": "2027-01-02 16:48 IST",
   "entries": [
     {
-      "utc": "2027-01-02T10:21:04Z",
-      "ist": "2027-01-02 15:51 IST",
+      "utc": "2027-01-02T11:18:10Z",
+      "ist": "2027-01-02 16:48 IST",
       "from_utc": "2026-12-25T00:20:00Z",
       "from_ist": "2026-12-25 05:50 IST",
-      "range_utc": "2026-12-25T00:20:00Z – 2027-01-02T10:21:04Z",
-      "range_ist": "2026-12-25 05:50 IST – 2027-01-02 15:51 IST",
-      "checks": 165,
+      "range_utc": "2026-12-25T00:20:00Z – 2027-01-02T11:18:10Z",
+      "range_ist": "2026-12-25 05:50 IST – 2027-01-02 16:48 IST",
+      "checks": 166,
       "status": "no change",
-      "note": "Nothing new found from 2026-12-25 05:50 IST to 2027-01-02 15:51 IST (165 probes). Last probe: x_search since 1 Jan (@UIDAI/@TheThreatWire/@DailyDarkWeb; ICMR/Aadhaar/100K sample/FracturedShop/resituated): @UIDAI routine posts only (Udai first birthday, GITS2027), none on ICMR/FracturedShop; @TheThreatWire and @DailyDarkWeb recent posts unrelated (audio/MMS allegations, KBank test-infra, Argentina university DB). 3 news searches (topic=news, time_range=day): noise only (UIDAI free email-update waiver extended to 31 Dec 2027, ICMR colorectal-cancer study, Bangladesh NID leak). t.me/s/FracturedShop 200 (25,665 B): still only the two service messages (created/renamed 7 Jun 2026), zero posts, no ICMR string. icmr.gov.in 200 (180,501 B) and press-release.html 200 (114,504 B): 0 breach/leak/aadhaar/aadhar/fracturedshop/uidai/ransom hits. uidai.gov.in direct curl failed again (SSL handshake, exit 35); via ocitwo 200 (557,212 B, redirect to /hi): 0 breach/icmr/fracturedshop/ransom hits, 3 leak hits same as baseline. ransomware.live unchanged (single 2025-03-17 babuk2 row icmr.gov.in, data_size null); RansomLook /api/search/ICMR 404. CERT-In PUBVLNOTES01 200 (53,737 B): 0 icmr/uidai/aadhaar/fracturedshop hits. File not downloaded or viewed."
+      "note": "Nothing new found from 2026-12-25 05:50 IST to 2027-01-02 16:48 IST (166 probes). Last probe: x_search (@UIDAI/@TheThreatWire/@DailyDarkWeb; ICMR/Aadhaar/100K sample/FracturedShop/resituated) — @UIDAI routine only (Udai first birthday 2139262940884901906, GITS2027 2139210097247310325), nothing on ICMR; @TheThreatWire and @DailyDarkWeb no matching posts. 3 news searches (topic=news, time_range=day): noise only (UIDAI free email-update waiver, ICMR colorectal-cancer study, Bangladesh NID leak). t.me/s/FracturedShop 200 (25,667 B): still only the two service messages (created/renamed 7 Jun 2026), zero posts, no ICMR string. icmr.gov.in 200 (180,501 B) and press-release.html 200 (114,504 B): 0 breach/leak/aadhaar/aadhar/fracturedshop/uidai/ransom hits. uidai.gov.in direct curl failed again (SSL handshake, exit 35); via ocitwo 200 (557,212 B, /en): 0 breach/icmr/fracturedshop/ransom hits, 3 leak hits same as baseline. ransomware.live unchanged (single 2025-03-17 babuk2 row icmr.gov.in, data_size null); RansomLook /api/search/ICMR 404. CERT-In PUBVLNOTES01 200 (53,737 B): 0 icmr/uidai/aadhaar/fracturedshop hits. File not downloaded or viewed."
     },
     {
       "utc": "2026-12-24T23:30:00Z",

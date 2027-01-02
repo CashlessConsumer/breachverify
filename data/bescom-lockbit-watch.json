@@ -2,19 +2,19 @@
   "claim": "Bangalore Electricity Supply Company Limited (BESCOM) × LockBit 3.0 ransomware (relayed by @TheThreatWire)",
   "page": "https://breachverify.cashlessconsumer.in/pages/bescom-lockbit.html",
   "status": "incident corroborated (L5 reporting) · no leak-site card · data theft not established · LockBit 3.0 family attribution disputed (InternalTool2M analysis, 29 Dec) · ransomware.live news-feed record with Hudson Rock stealer-log block (added 28 Dec) — not a group claim",
-  "last_checked_utc": "2027-01-02T05:56:41Z",
-  "last_checked_ist": "2027-01-02 11:26 IST",
+  "last_checked_utc": "2027-01-02T06:57:08Z",
+  "last_checked_ist": "2027-01-02 12:27 IST",
   "entries": [
     {
-      "utc": "2027-01-02T05:56:41Z",
-      "ist": "2027-01-02 11:26 IST",
+      "utc": "2027-01-02T06:57:08Z",
+      "ist": "2027-01-02 12:27 IST",
       "from_utc": "2027-01-01T20:57:45Z",
       "from_ist": "2027-01-02 02:27 IST",
-      "range_utc": "2027-01-01T20:57:45Z – 2027-01-02T05:56:41Z",
-      "range_ist": "2027-01-02 02:27 IST – 2027-01-02 11:26 IST",
-      "checks": 10,
+      "range_utc": "2027-01-01T20:57:45Z – 2027-01-02T06:57:08Z",
+      "range_ist": "2027-01-02 02:27 IST – 2027-01-02 12:27 IST",
+      "checks": 11,
       "status": "no change",
-      "note": "Nothing new found from 2027-01-02 02:27 IST to 2027-01-02 11:26 IST (10 probes). Last probe: Nothing new: ransomware.live searchvictims/BESCOM 404 ('No victims found'), group/BESCOM 404 ('Group not found'); RansomLook /api/search/BESCOM 404. recentvictims 100 rows (newest attackdate 2027-01-01T22:55Z) and RansomLook /api/recent 100 rows (newest discovered 2027-01-02 03:18Z) carry no BESCOM row; recentcyberattacks 100 rows (newest added 2026-12-31) show only the same 28 Dec news-linked record (claim_gang false, claim_url false, bescom.co.in Hudson Rock stealer-log block) — unchanged. bescom.org and srtpv.bescom.org time out (000, 15 s sandbox / 20 s ocitwo), control example.com 200; bescom.co.in without change — Last-Modified 24 Dec 2026 06:49:15 GMT. CERT-In home (447 B) and AdvisoryHomePage (938 B) via ocitwo carry no BESCOM/LockBit/ransomware string. Google News RSS x4: newest BESCOM item still varindia 2026-12-31 03:11 UTC. web_search (news, day) x2: only custommapposter/smartcitiesmission aggregator posts, the 1 Jan Instagram New Year recap and off-topic items (LockBit claim on Poste Italiane, BOAD, Yucatán). x_search since 1 Jan on @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice, @TheThreatWire, @DFIR_Radar: no BESCOM/LockBit post; the only BESCOM thread is @SQLInterstellar's unchanged 1 Jan impostor-strain analysis. No FIR/complaint copy, BESCOM press release, portal-restoration notice or police/state statement."
+      "note": "Nothing new found from 2027-01-02 02:27 IST to 2027-01-02 12:27 IST (11 probes). Last probe: Nothing new: ransomware.live searchvictims/BESCOM 404 ('No victims found'), group/BESCOM 404 ('Group not found'), LockBit group listing has no BESCOM row; RansomLook /api/search/BESCOM 404. recentvictims 100 rows (newest attackdate 2027-01-02T01:51Z) and RansomLook /api/recent 100 rows (newest discovered 2027-01-02 03:18Z) carry no BESCOM row; recentcyberattacks 100 rows (newest added 2026-12-31) show only the same 28 Dec news-linked record (claim_gang false, claim_url false, bescom.co.in Hudson Rock stealer-log block), record id URL still 404. bescom.org and srtpv.bescom.org time out (000, 20 s) from ocitwo, control example.com 200; bescom.co.in unchanged (Last-Modified 24 Dec 2026 06:49:15 GMT). CERT-In home (447 B) and AdvisoryHomePage (938 B) via ocitwo carry no BESCOM/LockBit/ransomware string. Google News RSS x4: newest BESCOM item still varindia 2026-12-31 03:11 UTC. web_search (news, day) x2: custommapposter/smartcitiesmission aggregator posts, the 1 Jan Instagram New Year recap, off-topic items (LockBit-Poste Italiane, BOAD, Yucatán). x_search since 1 Jan on @NammaBESCOM, @mdbescom, @thekjgeorge, @IndianCERT, @blrcitypolice, @TheThreatWire: no BESCOM/LockBit post; new since last probe only @MalwareBibleJP's 2 Jan 03:52 UTC Japanese restatement of the OALABS InternalTool2M analysis (not new) and @SQLInterstellar's unchanged 1 Jan impostor-strain thread. No FIR/complaint copy, BESCOM press release, portal-restoration notice or police/state statement."
     },
     {
       "utc": "2027-01-01T20:05:37Z",

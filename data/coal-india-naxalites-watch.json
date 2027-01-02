@@ -2,9 +2,15 @@
   "claim": "Coal India group × Naxalites Cyber Force claim",
   "page": "https://breachverify.cashlessconsumer.in/pages/coal-india-naxalites.html",
   "status": "unverified claim · breach not established",
-  "last_checked_utc": "2027-01-02T11:50:00Z",
-  "last_checked_ist": "2027-01-02 17:20 IST",
+  "last_checked_utc": "2027-01-02T13:50:00Z",
+  "last_checked_ist": "2027-01-02 19:20 IST",
   "entries": [
+    {
+      "utc": "2027-01-02T13:50:00Z",
+      "ist": "2027-01-02 19:20 IST",
+      "status": "update",
+      "note": "Update: @naxalitescyberforce2 msg 202 (2 Jan 12:46:27 UTC, 32 views) — audio file (document, titled \"Audio\") captioned \"This is the Response of The Dial 112 Operator … MP police is so Fu*cked UP they can't even help there citizens\" — a new audio sample for the MP Police 112 claim (not downloaded, not listened to, not transcribed) — and msg 203 (12:52:42 UTC, 30 views, text only): \"And the Modi Bakhts were Saying they Will Arrest me in MP … I control the Police … Wait For My Next Activity Now To all the Journalist Some thing Big is going to happen Soon Working on Something Big Stay Alert\" — a teaser for an unnamed upcoming release: no target named, no date or countdown, no file tree, no Coal India reference; msg 199/201 unchanged (now 86/77 views), msg 192 (1 Jan 14:39:02 UTC 25000-call-recording promise) 129 views, msg 193 127 views; Coal India ten-entity claim unchanged (L1, breach not established), no new post on it since msg 127; preview 11 messages (ids 173–203), 73,334 B sha256 1dccd58be262cae8…, 192 subscribers; sibling channels NaxaCyberWin/nexalismcyberwing/Nexalitescyebrarmy unchanged (3 msgs each, max id 3); old @naxalitescyberforce and @naxalitescyberforce1 still generic 0-widget page; xforums.st thread ...721043/ 200 (10,459 B, anti-bot gate); no ransomware.live \"naxal*\"/\"coal*\" group (472) or victim rows for coal india/northern coalfields/coalfields/coalindia/naxalites/mp police (all 404 no victims), RansomLook 702 groups, no search hit for coalfields/naxalites/coal india/coalindia/naxal/mp police; no new official statement, advisory or exchange filing; no new mainstream coverage (news searches return CIL December production/offtake results, CERT-In items and company/Ministry knowledge-cards only); pacms.coalindia.in still NXDOMAIN (Google DoH status 3, SOA ns-1088.awsdns-08.org); coal.gov.in 200; www.coalindia.in 403 to sandbox this run (baseline WAF block); www.nclcil.in 403 (baseline); breachverify page 200."
+    },
     {
       "utc": "2027-01-02T11:50:00Z",
       "ist": "2027-01-02 17:20 IST",
